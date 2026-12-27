@@ -377,7 +377,7 @@
   }
  },
  "astro": {
-  "stars": 64931,
+  "stars": 64932,
   "forks": 4013,
   "language": "TypeScript",
   "archived": false,
@@ -427,7 +427,7 @@
    "date": "2026-12-22",
    "url": "https://github.com/audiobookshelf/audiobookshelf/releases/tag/v3.0.1"
   },
-  "stars": 15470,
+  "stars": 15471,
   "forks": 1364,
   "language": "JavaScript",
   "archived": false,
@@ -438,7 +438,7 @@
  },
  "authentik": {
   "stars": 26786,
-  "forks": 2208,
+  "forks": 2209,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -542,7 +542,7 @@
   }
  },
  "bleachbit": {
-  "stars": 7906,
+  "stars": 7907,
   "forks": 499,
   "language": "Python",
   "archived": false,
@@ -557,7 +557,7 @@
   }
  },
  "blender": {
-  "stars": 24409,
+  "stars": 24411,
   "forks": 4039,
   "language": "C++",
   "archived": false,
@@ -620,7 +620,7 @@
   }
  },
  "breezy-weather": {
-  "stars": 12565,
+  "stars": 12566,
   "forks": 475,
   "language": "Kotlin",
   "archived": false,
@@ -635,7 +635,7 @@
   }
  },
  "bruno": {
-  "stars": 49030,
+  "stars": 49031,
   "forks": 3305,
   "language": "JavaScript",
   "archived": false,
@@ -781,7 +781,7 @@
   }
  },
  "comfyui": {
-  "stars": 153282,
+  "stars": 153286,
   "forks": 18514,
   "language": "Python",
   "archived": false,
@@ -796,7 +796,7 @@
   }
  },
  "coolify": {
-  "stars": 68726,
+  "stars": 68727,
   "forks": 6345,
   "language": "PHP",
   "archived": false,
@@ -811,7 +811,7 @@
   }
  },
  "copyparty": {
-  "stars": 47752,
+  "stars": 47753,
   "forks": 1946,
   "language": "Python",
   "archived": false,
@@ -1023,7 +1023,7 @@
   "checkedAt": "2026-12-27"
  },
  "docmost": {
-  "stars": 22747,
+  "stars": 22748,
   "forks": 1764,
   "language": "TypeScript",
   "archived": false,
@@ -1223,7 +1223,7 @@
     "caption": "Import codes and access your saved 2FA tokens across devices"
    }
   ],
-  "stars": 31390,
+  "stars": 31391,
   "forks": 2040,
   "language": "Dart",
   "archived": false,
@@ -1237,7 +1237,7 @@
  },
  "erpnext": {
   "stars": 42530,
-  "forks": 13928,
+  "forks": 13929,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-26",
@@ -1306,8 +1306,8 @@
   "checkedAt": "2026-12-27"
  },
  "ffmpeg": {
-  "stars": 70692,
-  "forks": 15223,
+  "stars": 70693,
+  "forks": 15224,
   "language": "C",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -1421,7 +1421,7 @@
   ]
  },
  "flutter": {
-  "stars": 181866,
+  "stars": 181865,
   "forks": 31538,
   "language": "Dart",
   "archived": false,
@@ -1803,7 +1803,7 @@
   }
  },
  "gnucash": {
-  "stars": 4468,
+  "stars": 4469,
   "forks": 1021,
   "language": "C",
   "archived": false,
@@ -1845,7 +1845,7 @@
   }
  },
  "godot": {
-  "stars": 122941,
+  "stars": 122943,
   "forks": 28141,
   "language": "C++",
   "archived": false,
@@ -1887,8 +1887,8 @@
   }
  },
  "grafana": {
-  "stars": 78601,
-  "forks": 15127,
+  "stars": 78602,
+  "forks": 15128,
   "language": "Go",
   "archived": false,
   "pushedAt": "2026-12-26",
@@ -1983,7 +1983,7 @@
   }
  },
  "handy": {
-  "stars": 44010,
+  "stars": 44009,
   "forks": 4286,
   "language": "Rust",
   "archived": false,
@@ -2052,7 +2052,7 @@
   }
  },
  "helix": {
-  "stars": 47443,
+  "stars": 47444,
   "forks": 4034,
   "language": "Rust",
   "archived": false,
@@ -2199,7 +2199,7 @@
   }
  },
  "immich": {
-  "stars": 124353,
+  "stars": 124356,
   "forks": 8112,
   "language": "TypeScript",
   "archived": false,
@@ -2641,7 +2641,7 @@
   }
  },
  "keepassxc": {
-  "stars": 30890,
+  "stars": 30892,
   "forks": 2175,
   "language": "C++",
   "archived": false,
@@ -2857,7 +2857,7 @@
   }
  },
  "koreader": {
-  "stars": 32082,
+  "stars": 32083,
   "forks": 2144,
   "language": "Lua",
   "archived": false,
@@ -2986,8 +2986,8 @@
    "date": "2025-07-24",
    "url": "https://github.com/LibreChat-AI/LibreChat/releases/tag/librechat-1.8.9"
   },
-  "stars": 48640,
-  "forks": 10030,
+  "stars": 48641,
+  "forks": 10029,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -3110,7 +3110,7 @@
   }
  },
  "llama-cpp": {
-  "stars": 140899,
+  "stars": 140900,
   "forks": 27945,
   "language": "C++",
   "archived": false,
@@ -3124,7 +3124,7 @@
  },
  "lmms": {
   "stars": 10893,
-  "forks": 1373,
+  "forks": 1374,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-21",
@@ -3150,7 +3150,7 @@
   ]
  },
  "localsend": {
-  "stars": 106594,
+  "stars": 106595,
   "forks": 6277,
   "language": "Dart",
   "archived": false,
@@ -3192,7 +3192,7 @@
   }
  },
  "logseq": {
-  "stars": 46089,
+  "stars": 46090,
   "forks": 2935,
   "language": "Clojure",
   "archived": false,
@@ -3340,7 +3340,7 @@
  },
  "mariadb": {
   "stars": 8869,
-  "forks": 2326,
+  "forks": 2325,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -3357,7 +3357,7 @@
   }
  },
  "mastodon": {
-  "stars": 50941,
+  "stars": 50942,
   "forks": 7591,
   "language": "Ruby",
   "archived": false,
@@ -3477,7 +3477,7 @@
   }
  },
  "mixxx": {
-  "stars": 7612,
+  "stars": 7613,
   "forks": 2220,
   "language": "C++",
   "archived": false,
@@ -3525,7 +3525,7 @@
   }
  },
  "mlflow": {
-  "stars": 30565,
+  "stars": 30566,
   "forks": 6863,
   "language": "Python",
   "archived": false,
@@ -3540,8 +3540,8 @@
   }
  },
  "mole": {
-  "stars": 79172,
-  "forks": 2922,
+  "stars": 79173,
+  "forks": 2923,
   "language": "Shell",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -3625,7 +3625,7 @@
   ]
  },
  "musescore": {
-  "stars": 15685,
+  "stars": 15687,
   "forks": 3516,
   "language": "C++",
   "archived": false,
@@ -3673,7 +3673,7 @@
   }
  },
  "mypaint": {
-  "stars": 3039,
+  "stars": 3040,
   "forks": 458,
   "language": "Python",
   "archived": false,
@@ -3700,7 +3700,7 @@
   ]
  },
  "navidrome": {
-  "stars": 25577,
+  "stars": 25578,
   "forks": 1927,
   "language": "Go",
   "archived": false,
@@ -3761,7 +3761,7 @@
  },
  "newpipe": {
   "stars": 41649,
-  "forks": 4155,
+  "forks": 4156,
   "language": "Java",
   "archived": false,
   "pushedAt": "2026-12-22",
@@ -3776,7 +3776,7 @@
  },
  "nextcloud": {
   "stars": 38052,
-  "forks": 5547,
+  "forks": 5548,
   "language": "PHP",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -3835,7 +3835,7 @@
   "checkedAt": "2026-12-27"
  },
  "nuclear": {
-  "stars": 19223,
+  "stars": 19224,
   "forks": 1366,
   "language": "TypeScript",
   "archived": false,
@@ -3865,7 +3865,7 @@
   }
  },
  "obs-studio": {
-  "stars": 81794,
+  "stars": 81795,
   "forks": 11736,
   "language": "C",
   "archived": false,
@@ -3935,8 +3935,8 @@
   "checkedAt": "2026-12-27"
  },
  "ollama": {
-  "stars": 191555,
-  "forks": 19921,
+  "stars": 191557,
+  "forks": 19920,
   "language": "Go",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -4043,8 +4043,8 @@
   }
  },
  "openclaw": {
-  "stars": 396899,
-  "forks": 83306,
+  "stars": 396897,
+  "forks": 83307,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -4058,8 +4058,8 @@
   }
  },
  "opencode": {
-  "stars": 236690,
-  "forks": 32772,
+  "stars": 236689,
+  "forks": 32773,
   "language": "Rust",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -4076,7 +4076,7 @@
   }
  },
  "opencut": {
-  "stars": 101167,
+  "stars": 101168,
   "forks": 10163,
   "language": "TypeScript",
   "archived": false,
@@ -4299,7 +4299,7 @@
   "checkedAt": "2026-12-27"
  },
  "organic-maps": {
-  "stars": 16459,
+  "stars": 16458,
   "forks": 1824,
   "language": "C++",
   "archived": false,
@@ -4344,7 +4344,7 @@
   ]
  },
  "paperless-ngx": {
-  "stars": 49797,
+  "stars": 49798,
   "forks": 3601,
   "language": "Python",
   "archived": false,
@@ -4488,7 +4488,7 @@
   }
  },
  "photocraft": {
-  "stars": 86212,
+  "stars": 86211,
   "forks": 14879,
   "language": "Rust",
   "archived": false,
@@ -4578,8 +4578,8 @@
   ]
  },
  "plane": {
-  "stars": 64713,
-  "forks": 6825,
+  "stars": 64715,
+  "forks": 6826,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-25",
@@ -4608,7 +4608,7 @@
   }
  },
  "playwright": {
-  "stars": 103550,
+  "stars": 103552,
   "forks": 7328,
   "language": "TypeScript",
   "archived": false,
@@ -4671,7 +4671,7 @@
   }
  },
  "polars": {
-  "stars": 40914,
+  "stars": 40915,
   "forks": 3353,
   "language": "Rust",
   "archived": false,
@@ -4702,7 +4702,7 @@
  },
  "postgresql": {
   "stars": 23366,
-  "forks": 6127,
+  "forks": 6128,
   "language": "C",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -4804,7 +4804,7 @@
   }
  },
  "pytorch": {
-  "stars": 106442,
+  "stars": 106441,
   "forks": 30384,
   "language": "Python",
   "archived": false,
@@ -4906,7 +4906,7 @@
   ]
  },
  "rapidraw": {
-  "stars": 11723,
+  "stars": 11724,
   "forks": 748,
   "language": "Rust",
   "archived": false,
@@ -5002,7 +5002,7 @@
   }
  },
  "restic": {
-  "stars": 38254,
+  "stars": 38255,
   "forks": 2075,
   "language": "Go",
   "archived": false,
@@ -5197,7 +5197,7 @@
   }
  },
  "scrcpy": {
-  "stars": 159285,
+  "stars": 159287,
   "forks": 14560,
   "language": "C",
   "archived": false,
@@ -5294,7 +5294,7 @@
  },
  "seaweedfs": {
   "stars": 36780,
-  "forks": 3195,
+  "forks": 3196,
   "language": "Go",
   "archived": false,
   "pushedAt": "2026-12-27",
@@ -5326,7 +5326,7 @@
   }
  },
  "sharex": {
-  "stars": 42730,
+  "stars": 42731,
   "forks": 4199,
   "language": "C#",
   "archived": false,
@@ -5407,7 +5407,7 @@
   }
  },
  "siyuan": {
-  "stars": 47858,
+  "stars": 47859,
   "forks": 3184,
   "language": "TypeScript",
   "archived": false,
@@ -5470,7 +5470,7 @@
   }
  },
  "sqlitebrowser": {
-  "stars": 24947,
+  "stars": 24946,
   "forks": 2404,
   "language": "C++",
   "archived": false,
@@ -5680,8 +5680,8 @@
   ]
  },
  "strix": {
-  "stars": 82464,
-  "forks": 9715,
+  "stars": 82467,
+  "forks": 9717,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-24",
@@ -5710,7 +5710,7 @@
   }
  },
  "supabase": {
-  "stars": 116459,
+  "stars": 116462,
   "forks": 14813,
   "language": "TypeScript",
   "archived": false,
@@ -5725,7 +5725,7 @@
   }
  },
  "super-productivity": {
-  "stars": 24958,
+  "stars": 24960,
   "forks": 2512,
   "language": "TypeScript",
   "archived": false,
@@ -5918,7 +5918,7 @@
   "checkedAt": "2026-12-27"
  },
  "tasks-org": {
-  "stars": 5910,
+  "stars": 5909,
   "forks": 703,
   "language": "Kotlin",
   "archived": false,
@@ -5933,11 +5933,11 @@
   }
  },
  "tauri": {
-  "stars": 114272,
+  "stars": 114271,
   "forks": 4347,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2019-07-13",
   "detectedLicense": "Apache-2.0",
   "checkedAt": "2026-12-27",
@@ -6112,7 +6112,7 @@
   }
  },
  "uptime-kuma": {
-  "stars": 95961,
+  "stars": 95962,
   "forks": 9000,
   "language": "JavaScript",
   "archived": false,
@@ -6160,7 +6160,7 @@
   }
  },
  "ventoy": {
-  "stars": 82557,
+  "stars": 82558,
   "forks": 5193,
   "language": "C",
   "archived": false,
@@ -6221,7 +6221,7 @@
   }
  },
  "vlc": {
-  "stars": 20964,
+  "stars": 20965,
   "forks": 6549,
   "language": "C",
   "archived": false,
@@ -6263,7 +6263,7 @@
   }
  },
  "voicebox": {
-  "stars": 63825,
+  "stars": 63826,
   "forks": 8113,
   "language": "Python",
   "archived": false,
@@ -6374,7 +6374,7 @@
   }
  },
  "whisper-cpp": {
-  "stars": 56496,
+  "stars": 56497,
   "forks": 6469,
   "language": "C++",
   "archived": false,
@@ -6484,7 +6484,7 @@
   }
  },
  "zed": {
-  "stars": 97684,
+  "stars": 97685,
   "forks": 12255,
   "language": "Rust",
   "archived": false,
@@ -6532,7 +6532,7 @@
   }
  },
  "zen-browser": {
-  "stars": 46627,
+  "stars": 46629,
   "forks": 2160,
   "language": "C++",
   "archived": false,
