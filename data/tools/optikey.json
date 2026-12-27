@@ -1,0 +1,37 @@
+{
+  "name": "OptiKey",
+  "tagline": "Type, click and speak with your eyes",
+  "overview": "OptiKey gives people with motor and speech limitations full control of a Windows computer through an eye tracker or webcam.",
+  "features": [
+    "Eye-controlled keyboard",
+    "Mouse control",
+    "Text to speech",
+    "Many languages"
+  ],
+  "limitations": "For good precision you need a dedicated eye tracker. Windows only.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/OptiKey/OptiKey",
+  "website": "https://www.optikey.org",
+  "docs": "https://github.com/OptiKey/OptiKey/wiki",
+  "categories": [
+    "accessibility"
+  ],
+  "tags": [
+    "eye tracking",
+    "on-screen keyboard",
+    "speech",
+    "assistive"
+  ],
+  "integrations": [
+    "Tobii eye trackers"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

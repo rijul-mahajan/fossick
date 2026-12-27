@@ -1,0 +1,42 @@
+{
+  "name": "JASP",
+  "tagline": "Friendly statistics for students and researchers",
+  "overview": "Drop in a dataset, tick the analysis you need and get clean tables and plots that update as you change options.",
+  "features": [
+    "Classical and Bayesian tests",
+    "Live-updating results",
+    "Publication-ready tables",
+    "Annotated output"
+  ],
+  "limitations": "Heavy data cleaning is better done elsewhere first.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/jasp-stats/jasp-desktop",
+  "website": "https://jasp-stats.org",
+  "docs": "https://jasp-stats.org/how-to-use-jasp/",
+  "categories": [
+    "science",
+    "data",
+    "education"
+  ],
+  "tags": [
+    "statistics",
+    "bayesian",
+    "spss"
+  ],
+  "integrations": [
+    "R"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.jaspstats.JASP",
+  "brew": "cask:jasp",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "OpenSCAD",
+  "tagline": "Describe 3D objects in code",
+  "overview": "Write a short script and get a solid, exactly dimensioned model. Popular for customisable 3D-printed parts.",
+  "features": [
+    "Fully scripted geometry",
+    "Parameters panel",
+    "Exact dimensions",
+    "STL and 3MF export"
+  ],
+  "limitations": "No mouse modelling, so it suits people who enjoy programming.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/openscad/openscad",
+  "website": "https://openscad.org",
+  "docs": "https://openscad.org/documentation.html",
+  "categories": [
+    "3d"
+  ],
+  "tags": [
+    "cad",
+    "3d printing",
+    "code"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.openscad.OpenSCAD",
+  "brew": "cask:openscad",
+  "added": "2026-12-27",
+  "licenseNote": "Source is GPL-2.0 or later. Builds that include the CGAL library are distributed as GPL-3.0 or later."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "KDE Connect",
+  "tagline": "Your phone and computer, finally on speaking terms",
+  "overview": "See phone notifications on your desktop, share the clipboard and send files over your own network.",
+  "features": [
+    "Notification sync",
+    "Shared clipboard",
+    "File transfer",
+    "Remote control and media keys"
+  ],
+  "limitations": "Both devices must be on the same network, and iPhone limits several features.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/KDE/kdeconnect-kde",
+  "website": "https://kdeconnect.kde.org",
+  "docs": "https://userbase.kde.org/KDEConnect",
+  "categories": [
+    "mobile",
+    "system"
+  ],
+  "tags": [
+    "phone",
+    "notifications",
+    "clipboard",
+    "remote"
+  ],
+  "integrations": [],
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "brew": "cask:kde-connect",
+  "added": "2026-12-27"
+}

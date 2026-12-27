@@ -1,0 +1,41 @@
+{
+  "name": "Formbricks",
+  "tagline": "Surveys on your site, by link or in your app",
+  "overview": "Collect feedback at the right moment and keep every answer on your own server.",
+  "features": [
+    "Link, website and in-app surveys",
+    "Targeting rules",
+    "Many question types",
+    "Integrations"
+  ],
+  "limitations": "Some team and branding features sit under a commercial licence.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/formbricks/formbricks",
+  "website": "https://formbricks.com",
+  "docs": "https://formbricks.com/docs",
+  "categories": [
+    "marketing",
+    "business"
+  ],
+  "tags": [
+    "surveys",
+    "feedback",
+    "forms"
+  ],
+  "integrations": [
+    "Slack",
+    "Google Sheets",
+    "Webhooks",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27",
+  "licenseNote": "Core is AGPL-3.0. Folders named \"ee\" are commercial and are not covered by this listing."
+}

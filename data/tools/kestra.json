@@ -1,0 +1,40 @@
+{
+  "name": "Kestra",
+  "tagline": "Workflows in simple YAML, with a live editor",
+  "overview": "Orchestrate scripts in any language and data jobs of any size, with a visual view that stays in step with the code.",
+  "features": [
+    "Any language",
+    "Event and schedule triggers",
+    "Hundreds of plugins",
+    "Built-in editor"
+  ],
+  "limitations": "Single sign-on and role-based access are enterprise features.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/kestra-io/kestra",
+  "website": "https://kestra.io",
+  "docs": "https://kestra.io/docs",
+  "categories": [
+    "automation",
+    "data"
+  ],
+  "tags": [
+    "orchestration",
+    "workflow",
+    "yaml"
+  ],
+  "integrations": [
+    "Git",
+    "Docker",
+    "Kafka",
+    "S3"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

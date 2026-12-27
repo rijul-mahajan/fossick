@@ -1,0 +1,35 @@
+{
+  "name": "AutoHotkey",
+  "tagline": "Teach Windows new shortcuts",
+  "overview": "A small scripting language for remapping keys, expanding text and automating almost any repetitive task.",
+  "features": [
+    "Custom hotkeys",
+    "Text expansion",
+    "Window control",
+    "Compiles to standalone programs"
+  ],
+  "limitations": "Windows only. Some online games treat it as cheating software.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/AutoHotkey/AutoHotkey",
+  "website": "https://www.autohotkey.com",
+  "docs": "https://www.autohotkey.com/docs/",
+  "categories": [
+    "automation",
+    "system",
+    "accessibility"
+  ],
+  "tags": [
+    "macros",
+    "hotkeys",
+    "scripting"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

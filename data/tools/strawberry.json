@@ -1,0 +1,41 @@
+{
+  "name": "Strawberry",
+  "tagline": "A music player for collectors",
+  "overview": "Organise and play a large local library, with bit-perfect output, tag editing and lyrics.",
+  "features": [
+    "High-quality playback",
+    "Tag editor",
+    "Dynamic playlists",
+    "Lyrics and cover art"
+  ],
+  "limitations": "Linux builds are free, while the project asks sponsors for ready-made Windows and macOS builds.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/strawberrymusicplayer/strawberry",
+  "website": "https://www.strawberrymusicplayer.org",
+  "docs": "https://wiki.strawberrymusicplayer.org",
+  "categories": [
+    "media",
+    "audio"
+  ],
+  "tags": [
+    "music player",
+    "library",
+    "tagging"
+  ],
+  "integrations": [
+    "Subsonic",
+    "Last.fm"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.strawberrymusicplayer.strawberry",
+  "added": "2026-12-27"
+}

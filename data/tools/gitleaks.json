@@ -1,0 +1,42 @@
+{
+  "name": "Gitleaks",
+  "tagline": "Finds passwords and keys hiding in your Git history",
+  "overview": "Point Gitleaks at a repository and it scans every commit for API keys, tokens and passwords. It fits neatly into pre-commit hooks and CI.",
+  "features": [
+    "Scans full history or staged changes",
+    "Custom rules in TOML",
+    "Baseline file for known findings",
+    "JSON, CSV and SARIF reports"
+  ],
+  "limitations": "It detects likely secrets but cannot revoke them. You still need to rotate anything it finds.",
+  "license": "MIT",
+  "repo": "https://github.com/gitleaks/gitleaks",
+  "website": "https://gitleaks.io",
+  "docs": "https://github.com/gitleaks/gitleaks#readme",
+  "categories": [
+    "dev",
+    "security"
+  ],
+  "tags": [
+    "secrets",
+    "scanner",
+    "git"
+  ],
+  "integrations": [
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "brew": "gitleaks",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Spotube",
+  "tagline": "A music player built around plugins",
+  "overview": "Spotube finds track information and playable audio through plugins you choose, in light native apps for desktop and mobile. Version 6 is a full rewrite.",
+  "features": [
+    "Desktop and mobile apps",
+    "Plugins for sources",
+    "Synced lyrics",
+    "Playlists and downloads"
+  ],
+  "limitations": "It relies on third-party sources that can stop working or restrict access, and what you may stream depends on their terms and your local law. The rewrite is recent.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/team-spotube/spotube",
+  "website": "https://spotube.org",
+  "docs": "https://github.com/team-spotube/spotube#readme",
+  "categories": [
+    "media",
+    "mobile"
+  ],
+  "tags": [
+    "music",
+    "streaming",
+    "player"
+  ],
+  "integrations": [
+    "Plugins"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "thirdPartyService": true,
+  "added": "2026-12-27"
+}

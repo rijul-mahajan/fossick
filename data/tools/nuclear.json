@@ -1,0 +1,39 @@
+{
+  "name": "Nuclear",
+  "tagline": "A desktop music player for free streams",
+  "overview": "Search once and play music gathered from free sources around the web, without an account or adverts.",
+  "features": [
+    "Search by artist or album",
+    "Playlists and queue",
+    "Plugins",
+    "Themes"
+  ],
+  "limitations": "It depends on outside services, so playback can break when they change.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/nukeop/nuclear",
+  "website": "https://nuclearplayer.com",
+  "docs": "https://docs.nuclearplayer.com",
+  "categories": [
+    "media"
+  ],
+  "tags": [
+    "music",
+    "streaming",
+    "player"
+  ],
+  "integrations": [
+    "YouTube"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "thirdPartyService": true,
+  "gem": true,
+  "added": "2026-12-27"
+}

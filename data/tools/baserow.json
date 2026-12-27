@@ -1,0 +1,41 @@
+{
+  "name": "Baserow",
+  "tagline": "Build databases and simple apps without code",
+  "overview": "Baserow feels like a spreadsheet and behaves like a database. Teams can build tables, forms and small applications together and host all of it themselves.",
+  "features": [
+    "Real-time collaborative tables",
+    "Application and form builder",
+    "REST API and webhooks",
+    "No row limits when self-hosted"
+  ],
+  "limitations": "Kanban, calendar and some other views belong to paid tiers. Grid, gallery and form views are free.",
+  "license": "MIT",
+  "repo": "https://github.com/baserow/baserow",
+  "website": "https://baserow.io",
+  "docs": "https://baserow.io/docs/index",
+  "categories": [
+    "databases",
+    "productivity",
+    "automation"
+  ],
+  "tags": [
+    "no-code",
+    "spreadsheet",
+    "airtable"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "pick": true,
+  "added": "2026-12-27",
+  "licenseNote": "Core is MIT. The \"premium\" and \"enterprise\" folders are commercial and are not covered by this listing."
+}

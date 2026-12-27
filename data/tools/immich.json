@@ -1,0 +1,42 @@
+{
+  "name": "Immich",
+  "tagline": "Your own private photo cloud",
+  "overview": "Immich backs up photos and videos from your phone to a server you control, then makes them searchable by person, place and content.",
+  "features": [
+    "Automatic phone backup",
+    "Search by face, object and place",
+    "Shared albums and partner sharing",
+    "Map and memories"
+  ],
+  "limitations": "You need a machine that stays on, and Immich should never be your only copy of precious photos.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/immich-app/immich",
+  "website": "https://immich.app",
+  "docs": "https://docs.immich.app",
+  "categories": [
+    "photo",
+    "self-hosting",
+    "files"
+  ],
+  "tags": [
+    "photo backup",
+    "photo library",
+    "face recognition"
+  ],
+  "integrations": [
+    "OIDC",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "pick": true,
+  "added": "2026-12-27"
+}

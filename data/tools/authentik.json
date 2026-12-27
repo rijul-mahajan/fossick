@@ -1,0 +1,40 @@
+{
+  "name": "authentik",
+  "tagline": "One sign-in for everything you host",
+  "overview": "A flexible identity provider that adds single sign-on and multi-factor login to your apps.",
+  "features": [
+    "OIDC, SAML, LDAP and proxy support",
+    "Customisable login flows",
+    "Passkeys",
+    "User self-service"
+  ],
+  "limitations": "This listing covers the open-source part. Some enterprise directories are under a commercial licence.",
+  "license": "MIT",
+  "repo": "https://github.com/goauthentik/authentik",
+  "website": "https://goauthentik.io",
+  "docs": "https://docs.goauthentik.io",
+  "categories": [
+    "security",
+    "self-hosting"
+  ],
+  "tags": [
+    "single sign-on",
+    "identity",
+    "authentication"
+  ],
+  "integrations": [
+    "OIDC",
+    "SAML",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27",
+  "licenseNote": "Core is MIT. The \"enterprise\" folders are under a commercial licence and are not covered by this listing."
+}

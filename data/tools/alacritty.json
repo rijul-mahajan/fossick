@@ -1,0 +1,35 @@
+{
+  "name": "Alacritty",
+  "tagline": "A minimal, GPU-accelerated terminal",
+  "overview": "Alacritty concentrates on speed and simplicity and leaves tabs and splits to your window manager or a multiplexer.",
+  "features": [
+    "OpenGL rendering",
+    "Vi mode",
+    "TOML configuration",
+    "Runs on Windows, macOS, Linux and BSD"
+  ],
+  "limitations": "No tabs, splits or settings window, by design.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/alacritty/alacritty",
+  "website": "https://alacritty.org",
+  "docs": "https://alacritty.org/config-alacritty.html",
+  "categories": [
+    "terminal"
+  ],
+  "tags": [
+    "terminal emulator",
+    "gpu",
+    "rust"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

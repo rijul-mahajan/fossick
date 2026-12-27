@@ -1,0 +1,40 @@
+{
+  "name": "DocuSeal",
+  "tagline": "Send documents out for signature",
+  "overview": "Build a fillable form from a PDF, send it to one or more people and get a signed, verifiable file back.",
+  "features": [
+    "PDF form builder",
+    "Multiple signers",
+    "Automatic emails",
+    "API and webhooks"
+  ],
+  "limitations": "Some features, such as SMS verification and bulk sending, are reserved for paid plans. Check local rules before using it for regulated signatures.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/docusealco/docuseal",
+  "website": "https://www.docuseal.com",
+  "docs": "https://www.docuseal.com/docs",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "tags": [
+    "e-signature",
+    "documents",
+    "forms",
+    "pdf"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks",
+    "S3"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

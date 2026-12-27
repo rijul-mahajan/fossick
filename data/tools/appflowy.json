@@ -1,0 +1,42 @@
+{
+  "name": "AppFlowy (local app)",
+  "tagline": "A private workspace on your own computer",
+  "overview": "AppFlowy brings pages, tables, kanban boards and calendars together in a fast native app. Used locally, it needs no account and keeps everything on your device.",
+  "features": [
+    "Pages, grids, boards and calendars",
+    "Works offline",
+    "Local AI models",
+    "No account needed for local use"
+  ],
+  "limitations": "This listing covers the open-source app used locally. The current sync server is under a commercial licence and is free for only one user, so choose Docmost or Trilium if you need open self-hosting.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/AppFlowy-IO/AppFlowy",
+  "website": "https://appflowy.com",
+  "docs": "https://appflowy.com/docs",
+  "categories": [
+    "notes",
+    "projects",
+    "productivity"
+  ],
+  "tags": [
+    "workspace",
+    "docs",
+    "kanban",
+    "wiki"
+  ],
+  "integrations": [
+    "Ollama"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "io.appflowy.AppFlowy",
+  "brew": "cask:appflowy",
+  "added": "2026-12-27"
+}

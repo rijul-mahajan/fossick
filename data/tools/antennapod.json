@@ -1,0 +1,37 @@
+{
+  "name": "AntennaPod",
+  "tagline": "Podcasts, made by volunteers",
+  "overview": "A clean Android podcast app with downloads, chapters and statistics, and no account or adverts.",
+  "features": [
+    "Subscribe to any feed",
+    "Automatic downloads",
+    "Variable speed and silence skipping",
+    "Listening statistics"
+  ],
+  "limitations": "Android only.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/AntennaPod/AntennaPod",
+  "website": "https://antennapod.org",
+  "docs": "https://antennapod.org/documentation/",
+  "categories": [
+    "media",
+    "mobile"
+  ],
+  "tags": [
+    "podcasts",
+    "android",
+    "audio"
+  ],
+  "integrations": [
+    "RSS",
+    "gpodder"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

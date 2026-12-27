@@ -1,0 +1,41 @@
+{
+  "name": "Xournal++",
+  "tagline": "Handwritten notes and PDF markup",
+  "overview": "Write with a stylus on blank paper or over a PDF, which makes it ideal for lectures, marking and forms.",
+  "features": [
+    "Pressure-sensitive pens",
+    "PDF annotation",
+    "LaTeX formulas",
+    "Audio recording linked to notes"
+  ],
+  "limitations": "Mobile support is limited, and handwriting isn't converted to text.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/xournalpp/xournalpp",
+  "website": "https://xournalpp.github.io",
+  "docs": "https://xournalpp.github.io/guide/overview/",
+  "categories": [
+    "notes",
+    "education",
+    "productivity"
+  ],
+  "tags": [
+    "handwriting",
+    "pdf annotation",
+    "stylus"
+  ],
+  "integrations": [
+    "PDF",
+    "LaTeX"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "com.github.xournalpp.xournalpp",
+  "added": "2026-12-27"
+}

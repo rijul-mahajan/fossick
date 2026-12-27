@@ -1,0 +1,38 @@
+{
+  "name": "PDFsam Basic",
+  "tagline": "Merge, split and rotate PDFs offline",
+  "overview": "A dependable desktop tool for reorganising PDF files. Your documents never leave the computer.",
+  "features": [
+    "Merge and split",
+    "Extract and rotate pages",
+    "Mix pages from two files",
+    "Works offline"
+  ],
+  "limitations": "This listing covers PDFsam Basic. Editing text, converting and OCR are in the company's paid products.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/torakiki/pdfsam",
+  "website": "https://pdfsam.org",
+  "docs": "https://pdfsam.org/documentation/",
+  "categories": [
+    "productivity",
+    "files"
+  ],
+  "tags": [
+    "pdf",
+    "merge",
+    "split"
+  ],
+  "integrations": [
+    "PDF"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Firefox",
+  "tagline": "The independent browser",
+  "overview": "Firefox runs on its own engine, blocks trackers by default and still supports full-strength content blockers.",
+  "features": [
+    "Tracking protection",
+    "Container tabs",
+    "Vertical tabs and groups",
+    "Deep extension support",
+    "Sync across devices"
+  ],
+  "limitations": "Default search is a paid partnership with Google. A few sites are only tested in Chromium browsers. On iPhone it must use Apple's engine.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/mozilla-firefox/firefox",
+  "website": "https://www.firefox.com",
+  "docs": "https://support.mozilla.org/products/firefox",
+  "categories": [
+    "browsers"
+  ],
+  "tags": [
+    "browser",
+    "privacy",
+    "extensions"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.mozilla.firefox",
+  "brew": "cask:firefox",
+  "added": "2026-12-27",
+  "licenseNote": "MPL-2.0. Bundled libraries keep their own open licences."
+}

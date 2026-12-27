@@ -1,0 +1,36 @@
+{
+  "name": "Rectangle",
+  "tagline": "Snap Mac windows into place",
+  "overview": "Move and resize windows with keyboard shortcuts or by dragging them to a screen edge.",
+  "features": [
+    "Halves, thirds and quarters",
+    "Drag to snap",
+    "Custom shortcuts",
+    "Very light"
+  ],
+  "limitations": "The separate Rectangle Pro is a paid, closed-source app.",
+  "license": "MIT",
+  "repo": "https://github.com/rxhanson/Rectangle",
+  "website": "https://rectangleapp.com",
+  "docs": "https://github.com/rxhanson/Rectangle#readme",
+  "categories": [
+    "system",
+    "productivity"
+  ],
+  "tags": [
+    "window manager",
+    "shortcuts",
+    "macos"
+  ],
+  "integrations": [],
+  "platforms": [
+    "macos"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "brew": "cask:rectangle",
+  "added": "2026-12-27",
+  "licenseNote": "MIT, including code from the earlier Spectacle app."
+}

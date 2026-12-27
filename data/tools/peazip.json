@@ -1,0 +1,36 @@
+{
+  "name": "PeaZip",
+  "tagline": "A friendlier archive manager",
+  "overview": "Handles more than 200 archive types with a clear interface, encryption and handy file tools.",
+  "features": [
+    "Over 200 formats",
+    "Two-factor archive encryption",
+    "Secure delete",
+    "Convert archives"
+  ],
+  "limitations": "It can open RAR files but not create them.",
+  "license": "LGPL-3.0",
+  "repo": "https://github.com/peazip/PeaZip",
+  "website": "https://peazip.github.io",
+  "docs": "https://peazip.github.io/peazip-help.html",
+  "categories": [
+    "files"
+  ],
+  "tags": [
+    "archive",
+    "compression",
+    "encryption"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "io.github.peazip.PeaZip",
+  "added": "2026-12-27"
+}

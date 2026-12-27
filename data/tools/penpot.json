@@ -1,0 +1,42 @@
+{
+  "name": "Penpot",
+  "tagline": "Design and prototype together, on open standards",
+  "overview": "Penpot is a browser-based design tool for interfaces and prototypes. Files are built on SVG and CSS, so what designers draw maps directly to what developers build.",
+  "features": [
+    "Real-time team editing",
+    "Components, variants and design tokens",
+    "CSS Grid and Flex layouts",
+    "Interactive prototypes",
+    "Inspect mode for developers"
+  ],
+  "limitations": "Very large files can feel slower than in Figma, and the plugin library is smaller.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/penpot/penpot",
+  "website": "https://penpot.app",
+  "docs": "https://help.penpot.app",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "ui design",
+    "prototyping",
+    "design system",
+    "vector"
+  ],
+  "integrations": [
+    "SVG",
+    "CSS",
+    "API",
+    "OIDC"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "live",
+  "pick": true,
+  "added": "2026-12-27"
+}

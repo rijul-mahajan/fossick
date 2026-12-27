@@ -1,0 +1,48 @@
+{
+  "name": "Zulip",
+  "tagline": "Team chat organised by topic",
+  "overview": "Every conversation has a topic, so you can catch up on what matters and skip the rest. Research groups and open-source projects love it.",
+  "features": [
+    "Topic-based threads",
+    "Every feature in the self-hosted version",
+    "Over 100 integrations",
+    "Powerful search"
+  ],
+  "limitations": "Topics take a short adjustment for people used to Slack. Mobile notifications for larger self-hosted organisations need a paid plan.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/zulip/zulip",
+  "website": "https://zulip.com",
+  "docs": "https://zulip.com/help/",
+  "categories": [
+    "communication"
+  ],
+  "tags": [
+    "team chat",
+    "threads",
+    "topics"
+  ],
+  "integrations": [
+    "GitHub",
+    "Jira",
+    "Webhooks",
+    "API",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "pick": true,
+  "flathub": "org.zulip.Zulip",
+  "brew": "cask:zulip",
+  "added": "2026-12-27"
+}

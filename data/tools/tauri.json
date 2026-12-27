@@ -1,0 +1,41 @@
+{
+  "name": "Tauri",
+  "tagline": "Build small, secure desktop and mobile apps from web code",
+  "overview": "Tauri pairs any web front end with a Rust core and uses the system's own web view, so finished apps are often only a few megabytes.",
+  "features": [
+    "Windows, macOS, Linux, iOS and Android targets",
+    "Fine-grained permissions",
+    "Built-in updater",
+    "Works with any front-end framework"
+  ],
+  "limitations": "Because it uses each system's web view, rendering can differ slightly between platforms.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/tauri-apps/tauri",
+  "website": "https://tauri.app",
+  "docs": "https://tauri.app/start/",
+  "categories": [
+    "dev",
+    "mobile"
+  ],
+  "tags": [
+    "framework",
+    "desktop apps",
+    "rust"
+  ],
+  "integrations": [
+    "JavaScript frameworks"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

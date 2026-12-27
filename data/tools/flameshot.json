@@ -1,0 +1,37 @@
+{
+  "name": "Flameshot",
+  "tagline": "Screenshots with notes, arrows and blur",
+  "overview": "Select part of the screen, mark it up on the spot and copy, save or pin it.",
+  "features": [
+    "Annotate in place",
+    "Blur and counters",
+    "Pin to the desktop",
+    "Command-line control"
+  ],
+  "limitations": "Some Wayland desktops on Linux need extra permissions, and it does not record video.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/flameshot-org/flameshot",
+  "website": "https://flameshot.org",
+  "docs": "https://flameshot.org/docs/",
+  "categories": [
+    "system",
+    "productivity"
+  ],
+  "tags": [
+    "screenshot",
+    "annotation"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "org.flameshot.Flameshot",
+  "brew": "cask:flameshot",
+  "added": "2026-12-27"
+}

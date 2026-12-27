@@ -1,0 +1,38 @@
+{
+  "name": "Documenso",
+  "tagline": "Open infrastructure for signing documents",
+  "overview": "A polished signing experience for sender and signer, with templates and an API for building it into your own product.",
+  "features": [
+    "Templates and direct links",
+    "Team workspaces",
+    "Signing certificates",
+    "API"
+  ],
+  "limitations": "Self-hosting needs a signing certificate and email setup. Some organisation features are commercial.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/documenso/documenso",
+  "website": "https://documenso.com",
+  "docs": "https://docs.documenso.com",
+  "categories": [
+    "business"
+  ],
+  "tags": [
+    "e-signature",
+    "documents",
+    "pdf"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks",
+    "S3"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

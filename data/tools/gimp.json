@@ -1,0 +1,46 @@
+{
+  "name": "GIMP",
+  "tagline": "The heavyweight free image editor",
+  "overview": "Retouch photos, composite images and prepare graphics with layers, masks, curves and a large collection of filters. Version 3 brought non-destructive effects and better PSD support.",
+  "features": [
+    "Layers, masks and channels",
+    "Non-destructive filters",
+    "Healing and clone tools",
+    "PSD import and export",
+    "Python and Scheme scripting"
+  ],
+  "limitations": "The workflow differs from Photoshop, and full CMYK editing and adjustment layers are not there yet.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/GNOME/gimp",
+  "website": "https://www.gimp.org",
+  "docs": "https://docs.gimp.org",
+  "categories": [
+    "photo",
+    "illustration",
+    "design"
+  ],
+  "tags": [
+    "photo editor",
+    "image editor",
+    "retouching",
+    "layers"
+  ],
+  "integrations": [
+    "PSD",
+    "Python"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.gimp.GIMP",
+  "brew": "cask:gimp",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-3.0 or later, with libraries under LGPL-3.0 or later."
+}

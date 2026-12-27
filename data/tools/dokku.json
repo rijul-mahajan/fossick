@@ -1,0 +1,40 @@
+{
+  "name": "Dokku",
+  "tagline": "The smallest platform you will ever deploy to",
+  "overview": "Push code with Git and Dokku builds and runs it. Little has changed in the idea because little needed to.",
+  "features": [
+    "Git push deploys",
+    "Heroku buildpacks and Dockerfiles",
+    "Plugins for databases",
+    "Runs on one small server"
+  ],
+  "limitations": "Managed from the command line.",
+  "license": "MIT",
+  "repo": "https://github.com/dokku/dokku",
+  "website": "https://dokku.com",
+  "docs": "https://dokku.com/docs/getting-started/installation/",
+  "categories": [
+    "self-hosting",
+    "dev"
+  ],
+  "tags": [
+    "paas",
+    "deployment",
+    "docker"
+  ],
+  "integrations": [
+    "Git",
+    "Docker"
+  ],
+  "platforms": [
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

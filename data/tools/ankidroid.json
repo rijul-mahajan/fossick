@@ -1,0 +1,36 @@
+{
+  "name": "AnkiDroid",
+  "tagline": "Anki flashcards on your phone",
+  "overview": "A free Android companion to Anki, with full reviewing, card editing and sync.",
+  "features": [
+    "Syncs with AnkiWeb",
+    "Works offline",
+    "Whiteboard and widgets",
+    "Review reminders"
+  ],
+  "limitations": "Some desktop add-ons are not available. Android only.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/ankidroid/Anki-Android",
+  "website": "https://ankidroid.org",
+  "docs": "https://docs.ankidroid.org",
+  "categories": [
+    "education",
+    "mobile"
+  ],
+  "tags": [
+    "flashcards",
+    "spaced repetition",
+    "android"
+  ],
+  "integrations": [
+    "Anki"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

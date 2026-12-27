@@ -1,0 +1,41 @@
+{
+  "name": "Jami",
+  "tagline": "Calls and messages with no server in the middle",
+  "overview": "A GNU project that connects people directly, so there is no company holding your account or conversations.",
+  "features": [
+    "Peer-to-peer messages and calls",
+    "No phone number",
+    "Group chat",
+    "Screen sharing"
+  ],
+  "limitations": "Both people generally need to be online for messages to arrive.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/savoirfairelinux/jami-client-qt",
+  "website": "https://jami.net",
+  "docs": "https://docs.jami.net",
+  "categories": [
+    "communication",
+    "security"
+  ],
+  "tags": [
+    "messaging",
+    "calls",
+    "peer-to-peer"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "files",
+  "gem": true,
+  "flathub": "net.jami.Jami",
+  "brew": "cask:jami",
+  "added": "2026-12-27"
+}

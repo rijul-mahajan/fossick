@@ -1,0 +1,39 @@
+{
+  "name": "CoMaps",
+  "tagline": "Community-governed offline maps",
+  "overview": "A fork of Organic Maps started by contributors who wanted open decision-making and finances.",
+  "features": [
+    "Offline navigation",
+    "Hiking and cycling",
+    "No tracking",
+    "Transparent governance"
+  ],
+  "limitations": "A young project with a smaller team. No live traffic.",
+  "license": "Apache-2.0",
+  "repo": "https://codeberg.org/comaps/comaps",
+  "website": "https://www.comaps.app",
+  "docs": "https://www.comaps.app/support/",
+  "categories": [
+    "mobile"
+  ],
+  "tags": [
+    "maps",
+    "offline",
+    "navigation"
+  ],
+  "integrations": [
+    "OpenStreetMap"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "app.comaps.comaps",
+  "added": "2026-12-27"
+}

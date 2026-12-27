@@ -1,0 +1,44 @@
+{
+  "name": "Grafana",
+  "tagline": "Watch any system through live dashboards",
+  "overview": "Servers, solar panels, sourdough starters: if it produces numbers over time, Grafana can chart it and warn you.",
+  "features": [
+    "Panels for metrics, logs and traces",
+    "Alerting",
+    "Hundreds of data sources",
+    "Shareable dashboards"
+  ],
+  "limitations": "Enterprise data sources and reporting are paid. The learning curve is real.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/grafana/grafana",
+  "website": "https://grafana.com",
+  "docs": "https://grafana.com/docs/grafana/latest/",
+  "categories": [
+    "data",
+    "self-hosting"
+  ],
+  "tags": [
+    "dashboards",
+    "monitoring",
+    "metrics",
+    "alerts"
+  ],
+  "integrations": [
+    "Prometheus",
+    "InfluxDB",
+    "Slack"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "brew": "grafana",
+  "added": "2026-12-27"
+}

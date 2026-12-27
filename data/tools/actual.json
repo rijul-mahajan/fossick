@@ -1,0 +1,44 @@
+{
+  "name": "Actual Budget",
+  "tagline": "Give every pound a job",
+  "overview": "A fast, private budgeting app built on the envelope method, with optional encrypted sync between devices.",
+  "features": [
+    "Envelope budgeting",
+    "Works offline",
+    "Rules and schedules",
+    "Imports from YNAB",
+    "Reports"
+  ],
+  "limitations": "Bank syncing depends on third-party services, one of which charges a small fee. Importing files by hand is free.",
+  "license": "MIT",
+  "repo": "https://github.com/actualbudget/actual",
+  "website": "https://actualbudget.org",
+  "docs": "https://actualbudget.org/docs/",
+  "categories": [
+    "finance"
+  ],
+  "tags": [
+    "budgeting",
+    "envelope",
+    "personal finance"
+  ],
+  "integrations": [
+    "GoCardless",
+    "SimpleFIN"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "pick": true,
+  "flathub": "com.actualbudget.actual",
+  "brew": "cask:actual",
+  "added": "2026-12-27"
+}

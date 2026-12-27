@@ -1,0 +1,38 @@
+{
+  "name": "VeraCrypt",
+  "tagline": "Encrypt a file, a USB stick or a whole drive",
+  "overview": "Create encrypted containers that open like ordinary disks, or protect an entire Windows system.",
+  "features": [
+    "Encrypted containers and drives",
+    "Whole-system encryption on Windows",
+    "Hidden volumes",
+    "Audited code base"
+  ],
+  "limitations": "Forget the password and the data is gone. Parts remain under the older TrueCrypt licence.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/veracrypt/VeraCrypt",
+  "website": "https://veracrypt.jp",
+  "docs": "https://veracrypt.jp/en/Documentation.html",
+  "categories": [
+    "security",
+    "files"
+  ],
+  "tags": [
+    "encryption",
+    "disk",
+    "privacy"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "cask:veracrypt",
+  "added": "2026-12-27",
+  "licenseNote": "New code is Apache-2.0. Parts inherited from TrueCrypt remain under the TrueCrypt License 3.0, which the OSI has not approved."
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Pixelorama",
+  "tagline": "Pixel art and sprite animation",
+  "overview": "A focused editor for sprites, tiles and animations, made with the Godot engine and available in the browser too.",
+  "features": [
+    "Animation timeline with onion skin",
+    "Tilemaps",
+    "Layers and effects",
+    "Sprite sheet and GIF export"
+  ],
+  "limitations": "Not intended for high-resolution painting.",
+  "license": "MIT",
+  "repo": "https://github.com/Orama-Interactive/Pixelorama",
+  "website": "https://pixelorama.org",
+  "docs": "https://pixelorama.org/introduction/",
+  "categories": [
+    "illustration",
+    "games"
+  ],
+  "tags": [
+    "pixel art",
+    "sprites",
+    "animation"
+  ],
+  "integrations": [
+    "Godot"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "com.orama_interactive.Pixelorama",
+  "brew": "cask:pixelorama",
+  "added": "2026-12-27"
+}

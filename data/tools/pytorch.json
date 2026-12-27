@@ -1,0 +1,41 @@
+{
+  "name": "PyTorch",
+  "tagline": "The research community's deep learning framework",
+  "overview": "PyTorch makes building and training neural networks feel like ordinary Python, which is why so many published models start here.",
+  "features": [
+    "Define-by-run models",
+    "GPU acceleration",
+    "Compiler for faster training",
+    "Large library ecosystem"
+  ],
+  "limitations": "Serious training needs a capable GPU.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/pytorch/pytorch",
+  "website": "https://pytorch.org",
+  "docs": "https://docs.pytorch.org/docs/stable/",
+  "categories": [
+    "ai",
+    "science"
+  ],
+  "tags": [
+    "deep learning",
+    "python",
+    "gpu"
+  ],
+  "integrations": [
+    "Python",
+    "CUDA"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "gpu": true,
+  "added": "2026-12-27",
+  "licenseNote": "BSD-3-Clause style. Bundled parts keep their own open licences."
+}

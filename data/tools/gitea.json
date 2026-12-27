@@ -1,0 +1,44 @@
+{
+  "name": "Gitea",
+  "tagline": "A painless Git service in a single binary",
+  "overview": "Gitea bundles repository hosting, code review, issue tracking, packages and CI into one small Go program that starts in seconds.",
+  "features": [
+    "Single binary or container",
+    "Pull requests and project boards",
+    "Actions-compatible CI",
+    "Package registry for many formats"
+  ],
+  "limitations": "A company sells hosting and an enterprise edition alongside the MIT version, and some newer features appear only there.",
+  "license": "MIT",
+  "repo": "https://github.com/go-gitea/gitea",
+  "website": "https://about.gitea.com",
+  "docs": "https://docs.gitea.com",
+  "categories": [
+    "dev",
+    "self-hosting"
+  ],
+  "tags": [
+    "git hosting",
+    "code review",
+    "ci"
+  ],
+  "integrations": [
+    "Git",
+    "OIDC",
+    "LDAP",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "brew": "gitea",
+  "added": "2026-12-27"
+}

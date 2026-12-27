@@ -1,0 +1,38 @@
+{
+  "name": "PrusaSlicer",
+  "tagline": "Turn 3D models into printable files",
+  "overview": "A well-tuned slicer with profiles for many printers and clear control over supports, infill and layers.",
+  "features": [
+    "Organic supports",
+    "Profiles for many brands",
+    "Multi-material printing",
+    "Modifier meshes"
+  ],
+  "limitations": "The best-tuned profiles are for Prusa's own machines.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/prusa3d/PrusaSlicer",
+  "website": "https://www.prusa3d.com/page/prusaslicer_424/",
+  "docs": "https://help.prusa3d.com/category/prusaslicer_204",
+  "categories": [
+    "3d"
+  ],
+  "tags": [
+    "3d printing",
+    "slicer"
+  ],
+  "integrations": [
+    "OctoPrint"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "com.prusa3d.PrusaSlicer",
+  "brew": "cask:prusaslicer",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Paperless-ngx",
+  "tagline": "Turn a pile of paper into a searchable archive",
+  "overview": "Scan or email documents in and Paperless reads, tags and files them, so you can find that receipt in seconds.",
+  "features": [
+    "Text recognition",
+    "Automatic tagging",
+    "Full-text search",
+    "Email import"
+  ],
+  "limitations": "Documents are not encrypted by the app itself, so protect the server they sit on.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/paperless-ngx/paperless-ngx",
+  "website": "https://docs.paperless-ngx.com",
+  "docs": "https://docs.paperless-ngx.com/setup/",
+  "categories": [
+    "productivity",
+    "files",
+    "self-hosting"
+  ],
+  "tags": [
+    "documents",
+    "ocr",
+    "scanning",
+    "archive"
+  ],
+  "integrations": [
+    "Email",
+    "OIDC",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

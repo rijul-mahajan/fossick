@@ -1,0 +1,40 @@
+{
+  "name": "Voicebox",
+  "tagline": "A voice studio that runs on your own machine",
+  "overview": "Generate speech, dictate and work with cloned voices using local models, with a timeline for longer projects.",
+  "features": [
+    "Text to speech in many languages",
+    "Voice cloning",
+    "Dictation",
+    "Local API"
+  ],
+  "limitations": "Linux users have to build it themselves. Only clone a voice with its owner's permission.",
+  "license": "MIT",
+  "repo": "https://github.com/jamiepine/voicebox",
+  "website": "https://voicebox.sh",
+  "docs": "https://docs.voicebox.sh",
+  "categories": [
+    "ai",
+    "audio"
+  ],
+  "tags": [
+    "text to speech",
+    "voice cloning",
+    "dictation",
+    "local ai"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "docker"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gpu": true,
+  "added": "2026-12-27"
+}

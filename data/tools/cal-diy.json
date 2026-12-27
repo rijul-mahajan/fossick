@@ -1,0 +1,39 @@
+{
+  "name": "Cal.diy",
+  "tagline": "Self-hosted appointment scheduling",
+  "overview": "The community edition left behind when Cal.com closed its main code base in 2026. It keeps the booking engine, calendar connections and app framework, and you host it yourself.",
+  "features": [
+    "Shareable booking pages",
+    "Calendar connections",
+    "Several event types and durations",
+    "API and app framework"
+  ],
+  "limitations": "Team and enterprise features have been removed, and Cal.com recommends it for personal use. Security and updates are your responsibility.",
+  "license": "MIT",
+  "repo": "https://github.com/calcom/cal.diy",
+  "website": "https://cal.diy",
+  "docs": "https://github.com/calcom/cal.diy#readme",
+  "categories": [
+    "productivity",
+    "business"
+  ],
+  "tags": [
+    "scheduling",
+    "calendar",
+    "booking"
+  ],
+  "integrations": [
+    "Google Calendar",
+    "CalDAV",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

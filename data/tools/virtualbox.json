@@ -1,0 +1,36 @@
+{
+  "name": "VirtualBox",
+  "tagline": "Run another computer inside yours",
+  "overview": "Try Linux, test software or keep an old system alive in a window.",
+  "features": [
+    "Windows, Linux, BSD and more guests",
+    "Snapshots",
+    "Shared folders",
+    "Scriptable"
+  ],
+  "limitations": "The separate Extension Pack is proprietary and free only for personal use. Skip it to stay fully open source.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/VirtualBox/virtualbox",
+  "website": "https://www.virtualbox.org",
+  "docs": "https://www.virtualbox.org/wiki/Documentation",
+  "categories": [
+    "system",
+    "dev"
+  ],
+  "tags": [
+    "virtual machine",
+    "emulation"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "cask:virtualbox",
+  "added": "2026-12-27"
+}

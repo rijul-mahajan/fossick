@@ -1,0 +1,43 @@
+{
+  "name": "Zettlr",
+  "tagline": "A writing desk for researchers",
+  "overview": "Write in Markdown with citations, footnotes and projects, then export a finished paper to Word, PDF or LaTeX.",
+  "features": [
+    "Citations from Zotero",
+    "Exports through Pandoc",
+    "Projects and tags",
+    "Writing statistics"
+  ],
+  "limitations": "No live collaboration, and polished PDFs need LaTeX installed.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/Zettlr/Zettlr",
+  "website": "https://www.zettlr.com",
+  "docs": "https://docs.zettlr.com",
+  "categories": [
+    "writing",
+    "notes",
+    "science"
+  ],
+  "tags": [
+    "markdown",
+    "academic",
+    "citations"
+  ],
+  "integrations": [
+    "Zotero",
+    "Pandoc"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "com.zettlr.Zettlr",
+  "brew": "cask:zettlr",
+  "added": "2026-12-27"
+}

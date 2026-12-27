@@ -1,0 +1,38 @@
+{
+  "name": "Lutris",
+  "tagline": "Every game on Linux, in one library",
+  "overview": "Lutris installs and runs games from many stores and eras using community scripts.",
+  "features": [
+    "One library for all stores",
+    "Community installers",
+    "Wine and emulator management",
+    "Per-game settings"
+  ],
+  "limitations": "Linux only. Games themselves may be proprietary, and some anti-cheat systems still block Linux.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/lutris/lutris",
+  "website": "https://lutris.net",
+  "docs": "https://github.com/lutris/docs",
+  "categories": [
+    "games"
+  ],
+  "tags": [
+    "game launcher",
+    "wine",
+    "linux"
+  ],
+  "integrations": [
+    "Steam",
+    "GOG",
+    "Epic Games"
+  ],
+  "platforms": [
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "net.lutris.Lutris",
+  "added": "2026-12-27"
+}

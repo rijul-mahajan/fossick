@@ -1,0 +1,44 @@
+{
+  "name": "LibreOffice",
+  "tagline": "The full office suite, free for everyone",
+  "overview": "Word processing, spreadsheets, presentations, drawing and databases in one mature package backed by a non-profit foundation. It opens Microsoft Office files and works entirely offline.",
+  "features": [
+    "Writer, Calc, Impress, Draw and Base",
+    "Opens and saves DOCX, XLSX and PPTX",
+    "Direct PDF export",
+    "More than 100 languages"
+  ],
+  "limitations": "No built-in real-time co-editing, and complex Microsoft layouts can shift slightly.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/LibreOffice/core",
+  "website": "https://www.libreoffice.org",
+  "docs": "https://documentation.libreoffice.org",
+  "categories": [
+    "productivity",
+    "writing"
+  ],
+  "tags": [
+    "office suite",
+    "documents",
+    "spreadsheet",
+    "presentations"
+  ],
+  "integrations": [
+    "ODF",
+    "OOXML"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "files",
+  "pick": true,
+  "flathub": "org.libreoffice.LibreOffice",
+  "brew": "cask:libreoffice",
+  "added": "2026-12-27",
+  "licenseNote": "New code is under MPL-2.0. The repository also carries GPL-3.0 and LGPL-3.0 texts for the parts that need them."
+}

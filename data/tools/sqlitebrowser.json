@@ -1,0 +1,40 @@
+{
+  "name": "DB Browser for SQLite",
+  "tagline": "Open a SQLite file like a spreadsheet",
+  "overview": "Create, search and edit SQLite databases visually. It suits students, researchers and anyone handed a mysterious .db file.",
+  "features": [
+    "Edit tables visually",
+    "Run SQL with highlighting",
+    "Import and export CSV",
+    "Simple charts",
+    "Encrypted files via SQLCipher"
+  ],
+  "limitations": "It works only with SQLite files.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/sqlitebrowser/sqlitebrowser",
+  "website": "https://sqlitebrowser.org",
+  "docs": "https://github.com/sqlitebrowser/sqlitebrowser/wiki",
+  "categories": [
+    "databases"
+  ],
+  "tags": [
+    "sqlite",
+    "database gui"
+  ],
+  "integrations": [
+    "SQLite"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "org.sqlitebrowser.sqlitebrowser",
+  "brew": "cask:db-browser-for-sqlite",
+  "added": "2026-12-27",
+  "licenseNote": "Dual-licensed under MPL-2.0 and GPL-3.0 or later."
+}

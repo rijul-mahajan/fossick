@@ -1,0 +1,42 @@
+{
+  "name": "Scribus",
+  "tagline": "Page layout for print",
+  "overview": "Lay out magazines, posters, brochures and books with precise control over type, colour and press-ready PDF output.",
+  "features": [
+    "CMYK and spot colours",
+    "Press-ready PDF/X",
+    "Master pages and styles",
+    "Python scripting"
+  ],
+  "limitations": "It cannot open InDesign INDD files, only the IDML exchange format, and the interface feels old-fashioned.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/scribusproject/scribus",
+  "website": "https://www.scribus.net",
+  "docs": "https://wiki.scribus.net",
+  "categories": [
+    "writing",
+    "design"
+  ],
+  "tags": [
+    "desktop publishing",
+    "layout",
+    "print",
+    "pdf"
+  ],
+  "integrations": [
+    "PDF"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "flathub": "net.scribus.Scribus",
+  "brew": "cask:scribus",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later."
+}

@@ -1,0 +1,42 @@
+{
+  "name": "FreshRSS",
+  "tagline": "Read the web on your own terms",
+  "overview": "A quick, self-hosted feed reader that gathers news, blogs and videos in one place, with no algorithm deciding what you see.",
+  "features": [
+    "Handles very large feed lists",
+    "Filters and saved searches",
+    "Works with many mobile apps",
+    "Extensions and themes"
+  ],
+  "limitations": "You host it yourself, and some sites no longer publish feeds.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/FreshRSS/FreshRSS",
+  "website": "https://freshrss.org",
+  "docs": "https://freshrss.github.io/FreshRSS/",
+  "categories": [
+    "media",
+    "self-hosting",
+    "productivity"
+  ],
+  "tags": [
+    "rss",
+    "news",
+    "reader",
+    "feeds"
+  ],
+  "integrations": [
+    "RSS",
+    "API",
+    "OIDC"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

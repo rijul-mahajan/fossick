@@ -1,0 +1,40 @@
+{
+  "name": "MariaDB Server",
+  "tagline": "The community-led continuation of MySQL",
+  "overview": "Created by MySQL's original developers, MariaDB remains familiar to MySQL users while adding its own storage engines and features.",
+  "features": [
+    "Works with most MySQL clients",
+    "Several storage engines",
+    "Galera clustering",
+    "Vector search"
+  ],
+  "limitations": "Compatibility with recent MySQL versions is close rather than exact.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/MariaDB/server",
+  "website": "https://mariadb.org",
+  "docs": "https://mariadb.com/docs",
+  "categories": [
+    "databases"
+  ],
+  "tags": [
+    "sql",
+    "relational",
+    "mysql"
+  ],
+  "integrations": [
+    "SQL",
+    "MySQL"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "mariadb",
+  "added": "2026-12-27"
+}

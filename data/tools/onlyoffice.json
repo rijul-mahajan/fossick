@@ -1,0 +1,42 @@
+{
+  "name": "ONLYOFFICE Desktop Editors",
+  "tagline": "Office editors that feel instantly familiar",
+  "overview": "Document, spreadsheet and presentation editors built around Microsoft's file formats, with a tabbed interface that most Office users can navigate straight away.",
+  "features": [
+    "Strong DOCX, XLSX and PPTX fidelity",
+    "Tabbed ribbon interface",
+    "PDF editing and forms",
+    "Connects to Nextcloud for co-editing"
+  ],
+  "limitations": "Real-time co-editing needs a server. The free community server is separate from the paid editions.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/ONLYOFFICE/DesktopEditors",
+  "website": "https://www.onlyoffice.com",
+  "docs": "https://helpcenter.onlyoffice.com",
+  "categories": [
+    "productivity",
+    "writing"
+  ],
+  "tags": [
+    "office suite",
+    "documents",
+    "spreadsheet",
+    "presentations"
+  ],
+  "integrations": [
+    "OOXML",
+    "Nextcloud"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "live",
+  "flathub": "org.onlyoffice.desktopeditors",
+  "brew": "cask:onlyoffice",
+  "added": "2026-12-27"
+}

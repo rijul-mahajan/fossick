@@ -1,0 +1,35 @@
+{
+  "name": "Aegis Authenticator",
+  "tagline": "Two-factor codes kept on your phone",
+  "overview": "An offline Android authenticator with an encrypted vault, flexible organisation and proper backups.",
+  "features": [
+    "Encrypted vault",
+    "Automatic backups",
+    "Groups and custom icons",
+    "Imports from most authenticators"
+  ],
+  "limitations": "Android only, with no sync between devices.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/beemdevelopment/Aegis",
+  "website": "https://getaegis.app",
+  "docs": "https://github.com/beemdevelopment/Aegis/wiki",
+  "categories": [
+    "security",
+    "mobile"
+  ],
+  "tags": [
+    "2fa",
+    "authenticator",
+    "encryption",
+    "android"
+  ],
+  "integrations": [],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

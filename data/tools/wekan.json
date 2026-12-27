@@ -1,0 +1,41 @@
+{
+  "name": "WeKan",
+  "tagline": "Kanban boards that stay on your server",
+  "overview": "A long-running kanban tool with swimlanes, checklists and detailed permissions, translated into dozens of languages.",
+  "features": [
+    "Boards, lists and swimlanes",
+    "Imports from Trello",
+    "Rules and automation",
+    "Translated widely"
+  ],
+  "limitations": "Plainer to look at than Trello, with no dedicated mobile app.",
+  "license": "MIT",
+  "repo": "https://github.com/wekan/wekan",
+  "website": "https://wekan.fi",
+  "docs": "https://github.com/wekan/wekan/wiki",
+  "categories": [
+    "projects"
+  ],
+  "tags": [
+    "kanban",
+    "boards",
+    "tasks"
+  ],
+  "integrations": [
+    "LDAP",
+    "OIDC",
+    "API",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "linux",
+    "windows"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

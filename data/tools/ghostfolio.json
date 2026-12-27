@@ -1,0 +1,40 @@
+{
+  "name": "Ghostfolio",
+  "tagline": "Track your investments in one place",
+  "overview": "Follow stocks, funds and crypto across accounts, with performance figures and risk checks.",
+  "features": [
+    "Portfolio performance",
+    "Allocation and risk analysis",
+    "Multiple accounts",
+    "Many currencies"
+  ],
+  "limitations": "Prices come from third-party sources and can be delayed or wrong. It isn't financial advice.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/ghostfolio/ghostfolio",
+  "website": "https://ghostfol.io",
+  "docs": "https://github.com/ghostfolio/ghostfolio#readme",
+  "categories": [
+    "finance"
+  ],
+  "tags": [
+    "investments",
+    "portfolio",
+    "stocks",
+    "crypto"
+  ],
+  "integrations": [
+    "Yahoo Finance",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "android"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

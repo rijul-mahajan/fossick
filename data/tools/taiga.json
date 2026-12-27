@@ -1,0 +1,38 @@
+{
+  "name": "Taiga",
+  "tagline": "Agile planning with a light touch",
+  "overview": "Backlogs, sprints, kanban boards and wikis for small cross-functional teams.",
+  "features": [
+    "Scrum and kanban",
+    "Issue tracking",
+    "Wiki",
+    "Imports from Trello and Jira"
+  ],
+  "limitations": "Development has slowed while its team works on a successor.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/taigaio/taiga-back",
+  "website": "https://taiga.io",
+  "docs": "https://docs.taiga.io",
+  "categories": [
+    "projects"
+  ],
+  "tags": [
+    "scrum",
+    "kanban",
+    "agile"
+  ],
+  "integrations": [
+    "GitHub",
+    "GitLab",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

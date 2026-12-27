@@ -1,0 +1,39 @@
+{
+  "name": "Scratch Editor",
+  "tagline": "Learn to code by snapping blocks together",
+  "overview": "Children around the world build stories, games and animations in Scratch and share them with each other.",
+  "features": [
+    "Drag-and-drop programming",
+    "Sprites and sound editors",
+    "Millions of projects to remix",
+    "More than 70 languages"
+  ],
+  "limitations": "Sharing projects online needs an account, and larger programs outgrow the block format.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/scratchfoundation/scratch-editor",
+  "website": "https://scratch.mit.edu",
+  "docs": "https://scratch.mit.edu/ideas",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "coding",
+    "children",
+    "blocks"
+  ],
+  "integrations": [
+    "micro:bit"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "files",
+  "brew": "cask:scratch",
+  "added": "2026-12-27"
+}

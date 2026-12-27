@@ -1,0 +1,44 @@
+{
+  "name": "mpv",
+  "tagline": "A player with nothing in the way",
+  "overview": "High-quality video playback, a nearly invisible interface and endless scripting for enthusiasts.",
+  "features": [
+    "Excellent video scaling",
+    "Lua and JavaScript scripts",
+    "Precise seeking",
+    "Embeddable"
+  ],
+  "limitations": "Settings live in text files.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/mpv-player/mpv",
+  "website": "https://mpv.io",
+  "docs": "https://mpv.io/manual/stable/",
+  "categories": [
+    "media",
+    "terminal"
+  ],
+  "tags": [
+    "media player",
+    "video",
+    "minimal"
+  ],
+  "integrations": [
+    "FFmpeg",
+    "Lua"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "io.mpv.Mpv",
+  "brew": "mpv",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later by default. It can be built as LGPL-2.1 or later."
+}

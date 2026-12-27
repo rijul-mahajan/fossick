@@ -1,0 +1,44 @@
+{
+  "name": "Zed",
+  "tagline": "A fast, native code editor with live collaboration",
+  "overview": "Written in Rust and rendered on the GPU, Zed keeps typing latency low in very large projects. Shared projects let several people edit the same code at once.",
+  "features": [
+    "GPU-accelerated interface",
+    "Real-time shared editing",
+    "Built-in Git, terminal and debugger",
+    "Vim mode",
+    "Works with local models through Ollama"
+  ],
+  "limitations": "The optional hosted AI plan is paid. Editing works fully without it, and you can bring your own model.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/zed-industries/zed",
+  "website": "https://zed.dev",
+  "docs": "https://zed.dev/docs",
+  "categories": [
+    "dev"
+  ],
+  "tags": [
+    "code editor",
+    "ide",
+    "collaboration",
+    "rust"
+  ],
+  "integrations": [
+    "Git",
+    "LSP",
+    "Ollama"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "live",
+  "flathub": "dev.zed.Zed",
+  "brew": "cask:zed",
+  "added": "2026-12-27",
+  "licenseNote": "The editor is GPL-3.0 or later. Server parts are AGPL-3.0, and shared libraries are Apache-2.0."
+}

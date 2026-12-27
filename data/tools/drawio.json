@@ -1,0 +1,45 @@
+{
+  "name": "draw.io",
+  "tagline": "Flowcharts and diagrams without an account",
+  "overview": "A mature diagram editor for flowcharts, network maps, org charts and UML. Save files wherever you like, including your own disk.",
+  "features": [
+    "Large shape libraries",
+    "Works offline on the desktop",
+    "Imports Visio files",
+    "Export to PDF, SVG and PNG"
+  ],
+  "limitations": "The project publishes its source openly but does not accept outside contributions.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/jgraph/drawio-desktop",
+  "website": "https://www.drawio.com",
+  "docs": "https://www.drawio.com/doc/",
+  "categories": [
+    "design",
+    "productivity"
+  ],
+  "tags": [
+    "diagram",
+    "flowchart",
+    "uml"
+  ],
+  "integrations": [
+    "SVG",
+    "Google Drive",
+    "Nextcloud"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "files",
+  "flathub": "com.jgraph.drawio.desktop",
+  "brew": "cask:drawio",
+  "added": "2026-12-27",
+  "licenseNote": "The desktop app is GPL-3.0. The diagram editor inside it is published separately under Apache-2.0.",
+  "pick": true
+}

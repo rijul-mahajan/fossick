@@ -1,0 +1,41 @@
+{
+  "name": "Odoo Community",
+  "tagline": "Modular business apps that share data",
+  "overview": "Start with CRM or invoicing and add stock, manufacturing, point of sale or a website later.",
+  "features": [
+    "CRM and sales",
+    "Invoicing",
+    "Inventory and manufacturing",
+    "Website and point of sale"
+  ],
+  "limitations": "This listing covers the Community edition. Full accounting, Studio and the mobile app belong to the paid Enterprise edition.",
+  "license": "LGPL-3.0",
+  "repo": "https://github.com/odoo/odoo",
+  "website": "https://www.odoo.com/page/community",
+  "docs": "https://www.odoo.com/documentation",
+  "categories": [
+    "business",
+    "ecommerce"
+  ],
+  "tags": [
+    "erp",
+    "crm",
+    "inventory",
+    "invoicing"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27",
+  "licenseNote": "The Community edition is LGPL-3.0. Enterprise apps are proprietary and are not covered by this listing."
+}

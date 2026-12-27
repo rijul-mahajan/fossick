@@ -1,0 +1,43 @@
+{
+  "name": "Astro",
+  "tagline": "A framework for content sites that load fast",
+  "overview": "Astro sends plain HTML by default and adds JavaScript only where a component needs it.",
+  "features": [
+    "Ships little JavaScript",
+    "Mix React, Vue and Svelte",
+    "Typed content collections",
+    "Static or server-rendered"
+  ],
+  "limitations": "Highly interactive apps may be better served by a full app framework.",
+  "license": "MIT",
+  "repo": "https://github.com/withastro/astro",
+  "website": "https://astro.build",
+  "docs": "https://docs.astro.build",
+  "categories": [
+    "websites",
+    "dev"
+  ],
+  "tags": [
+    "static site",
+    "framework",
+    "javascript"
+  ],
+  "integrations": [
+    "React",
+    "Vue",
+    "Svelte",
+    "Markdown"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27",
+  "licenseNote": "MIT, with some bundled third-party code under its own open licences."
+}

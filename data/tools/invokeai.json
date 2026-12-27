@@ -1,0 +1,40 @@
+{
+  "name": "InvokeAI",
+  "tagline": "A creative canvas for local image generation",
+  "overview": "InvokeAI gives artists a layered canvas, galleries and prompt tools around diffusion models running on their own hardware.",
+  "features": [
+    "Unified canvas with layers",
+    "Inpainting and outpainting",
+    "Node workflows",
+    "Model manager"
+  ],
+  "limitations": "Model licences vary and need checking before commercial use. A GPU is strongly recommended.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/invoke-ai/InvokeAI",
+  "website": "https://invoke.ai",
+  "docs": "https://invoke.ai",
+  "categories": [
+    "ai",
+    "illustration"
+  ],
+  "tags": [
+    "image generation",
+    "diffusion",
+    "canvas"
+  ],
+  "integrations": [
+    "Python",
+    "CUDA"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gpu": true,
+  "added": "2026-12-27"
+}

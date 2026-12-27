@@ -1,0 +1,49 @@
+{
+  "name": "Zotero",
+  "tagline": "Collect, cite and share your research",
+  "overview": "Save sources from the browser in a click, read and annotate PDFs, and add citations to a paper in any style.",
+  "features": [
+    "One-click browser saving",
+    "Thousands of citation styles",
+    "PDF and EPUB annotation",
+    "Shared group libraries"
+  ],
+  "limitations": "The free account stores 300 MB of attachments. Paid storage is optional, and WebDAV avoids it for personal libraries.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/zotero/zotero",
+  "website": "https://www.zotero.org",
+  "docs": "https://www.zotero.org/support/",
+  "categories": [
+    "science",
+    "writing",
+    "education"
+  ],
+  "tags": [
+    "references",
+    "citations",
+    "bibliography",
+    "pdf"
+  ],
+  "integrations": [
+    "LibreOffice",
+    "Word",
+    "Google Docs",
+    "WebDAV"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "files",
+  "pick": true,
+  "flathub": "org.zotero.Zotero",
+  "brew": "cask:zotero",
+  "added": "2026-12-27",
+  "licenseNote": "AGPL-3.0."
+}

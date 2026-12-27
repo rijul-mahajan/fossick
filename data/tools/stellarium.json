@@ -1,0 +1,41 @@
+{
+  "name": "Stellarium",
+  "tagline": "A planetarium on your desk",
+  "overview": "Look up at a realistic sky from any place and any date, and learn constellations from cultures around the world.",
+  "features": [
+    "Hundreds of thousands of stars built in",
+    "Constellations from many cultures",
+    "Telescope control",
+    "Eclipse and planet simulation"
+  ],
+  "limitations": "This listing covers the desktop program. The mobile and web versions are separate products with different terms.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/Stellarium/stellarium",
+  "website": "https://stellarium.org",
+  "docs": "https://github.com/Stellarium/stellarium/wiki",
+  "categories": [
+    "education",
+    "science"
+  ],
+  "tags": [
+    "astronomy",
+    "planetarium",
+    "stars"
+  ],
+  "integrations": [
+    "ASCOM",
+    "INDI"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "org.stellarium.Stellarium",
+  "brew": "cask:stellarium",
+  "added": "2026-12-27"
+}

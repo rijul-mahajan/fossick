@@ -1,0 +1,41 @@
+{
+  "name": "scrcpy",
+  "tagline": "Control an Android phone from your computer",
+  "overview": "Mirror a phone over USB or Wi-Fi with very little delay, then use your mouse and keyboard on it.",
+  "features": [
+    "Low latency",
+    "Records the screen",
+    "No app on the phone",
+    "Copy and paste both ways"
+  ],
+  "limitations": "You must enable USB debugging. It starts from the command line.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/Genymobile/scrcpy",
+  "website": "https://github.com/Genymobile/scrcpy",
+  "docs": "https://github.com/Genymobile/scrcpy#readme",
+  "categories": [
+    "mobile",
+    "dev",
+    "terminal"
+  ],
+  "tags": [
+    "android",
+    "screen mirroring",
+    "remote control"
+  ],
+  "integrations": [
+    "ADB"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "scrcpy",
+  "added": "2026-12-27"
+}

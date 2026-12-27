@@ -1,0 +1,40 @@
+{
+  "name": "LibreWolf",
+  "tagline": "Firefox, hardened for privacy",
+  "overview": "LibreWolf removes telemetry and sponsored content and turns on strict privacy settings, with uBlock Origin already installed.",
+  "features": [
+    "No telemetry",
+    "uBlock Origin included",
+    "Strict tracking protection",
+    "Follows Firefox releases"
+  ],
+  "limitations": "Strict defaults can break some sites, and there is no built-in updater on every platform.",
+  "license": "MPL-2.0",
+  "repo": "https://codeberg.org/librewolf/source",
+  "website": "https://librewolf.net",
+  "docs": "https://librewolf.net/docs/faq/",
+  "categories": [
+    "browsers",
+    "security"
+  ],
+  "tags": [
+    "browser",
+    "privacy",
+    "firefox"
+  ],
+  "integrations": [
+    "uBlock Origin"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "io.gitlab.librewolf-community",
+  "brew": "cask:librewolf",
+  "added": "2026-12-27"
+}

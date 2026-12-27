@@ -1,0 +1,38 @@
+{
+  "name": "GrapesJS",
+  "tagline": "A drag-and-drop page builder to embed",
+  "overview": "Developers use GrapesJS to add a visual editor for pages and newsletters to their own products.",
+  "features": [
+    "Visual page and email editing",
+    "Clean HTML and CSS output",
+    "Style manager",
+    "Plugins"
+  ],
+  "limitations": "It is a building block, not a finished website service. The company also sells a hosted product.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/GrapesJS/grapesjs",
+  "website": "https://grapesjs.com",
+  "docs": "https://grapesjs.com/docs/",
+  "categories": [
+    "websites",
+    "design"
+  ],
+  "tags": [
+    "page builder",
+    "drag and drop",
+    "templates"
+  ],
+  "integrations": [
+    "HTML",
+    "CSS"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27",
+  "licenseNote": "BSD-3-Clause, as declared in the published package."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Sure",
+  "tagline": "The community continuation of Maybe",
+  "overview": "When the makers of Maybe Finance stopped, volunteers carried on. Sure tracks accounts, spending, investments and net worth.",
+  "features": [
+    "Net worth and investments",
+    "Budgets and categories",
+    "Multiple currencies",
+    "Household accounts"
+  ],
+  "limitations": "It is a young fork that changes quickly.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/we-promise/sure",
+  "website": "https://sure.am",
+  "docs": "https://github.com/we-promise/sure/tree/main/docs",
+  "categories": [
+    "finance",
+    "self-hosting"
+  ],
+  "tags": [
+    "net worth",
+    "personal finance",
+    "investments"
+  ],
+  "integrations": [
+    "SimpleFIN"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "gem": true,
+  "added": "2026-12-27"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nextcloud",
+  "tagline": "A private cloud for files, calendars and more",
+  "overview": "Sync files, share folders, manage calendars and contacts, and add video calls or office editing through apps, all on a server you trust.",
+  "features": [
+    "File sync and sharing",
+    "Calendar, contacts and mail",
+    "Hundreds of add-on apps",
+    "Desktop and mobile clients"
+  ],
+  "limitations": "It wants regular updates and a decent server. Many providers will host it for you.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/nextcloud/server",
+  "website": "https://nextcloud.com",
+  "docs": "https://docs.nextcloud.com",
+  "categories": [
+    "self-hosting",
+    "files",
+    "productivity"
+  ],
+  "tags": [
+    "cloud storage",
+    "file sync",
+    "calendar",
+    "office"
+  ],
+  "integrations": [
+    "WebDAV",
+    "CalDAV",
+    "CardDAV",
+    "S3",
+    "LDAP",
+    "OIDC"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "pick": true,
+  "flathub": "com.nextcloud.desktopclient.nextcloud",
+  "brew": "cask:nextcloud",
+  "added": "2026-12-27"
+}

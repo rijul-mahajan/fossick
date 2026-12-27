@@ -1,0 +1,44 @@
+{
+  "name": "Logseq",
+  "tagline": "An outliner that connects your thoughts",
+  "overview": "Write in bullets, link ideas as you go and let daily journals build into a personal knowledge base stored in local files.",
+  "features": [
+    "Backlinks and graph view",
+    "Daily journals",
+    "PDF annotation",
+    "Queries and flashcards",
+    "Local Markdown files"
+  ],
+  "limitations": "A move to a new database format is under way, and live collaboration is still maturing.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/logseq/logseq",
+  "website": "https://logseq.com",
+  "docs": "https://docs.logseq.com",
+  "categories": [
+    "notes",
+    "productivity"
+  ],
+  "tags": [
+    "outliner",
+    "knowledge graph",
+    "backlinks"
+  ],
+  "integrations": [
+    "Zotero",
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "com.logseq.Logseq",
+  "brew": "cask:logseq",
+  "added": "2026-12-27"
+}

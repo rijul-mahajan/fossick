@@ -1,0 +1,39 @@
+{
+  "name": "PostgreSQL",
+  "tagline": "The dependable relational database",
+  "overview": "Decades of careful engineering back PostgreSQL's reputation for correctness. Extensions add everything from maps to vector search.",
+  "features": [
+    "Full ACID transactions",
+    "JSON, full-text and geospatial data",
+    "Logical replication",
+    "Rich extension ecosystem"
+  ],
+  "limitations": "Tuning, backups and upgrades are your job when you run it yourself.",
+  "license": "PostgreSQL",
+  "repo": "https://github.com/postgres/postgres",
+  "website": "https://www.postgresql.org",
+  "docs": "https://www.postgresql.org/docs/",
+  "categories": [
+    "databases"
+  ],
+  "tags": [
+    "sql",
+    "relational",
+    "database"
+  ],
+  "integrations": [
+    "SQL"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27",
+  "licenseNote": "The PostgreSQL License, similar to MIT and BSD."
+}

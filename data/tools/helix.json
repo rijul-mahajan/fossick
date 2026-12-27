@@ -1,0 +1,43 @@
+{
+  "name": "Helix",
+  "tagline": "A modal terminal editor that needs no plugins",
+  "overview": "Helix ships language server support, multiple cursors and fuzzy pickers ready to use. You select text first and act on it second, so you can always see what a command will change.",
+  "features": [
+    "Multiple selections as a core idea",
+    "Tree-sitter and LSP out of the box",
+    "Fuzzy file and symbol pickers",
+    "One small TOML config file"
+  ],
+  "limitations": "There is no plugin system in stable releases, so what ships is what you get.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/helix-editor/helix",
+  "website": "https://helix-editor.com",
+  "docs": "https://docs.helix-editor.com",
+  "categories": [
+    "dev",
+    "terminal"
+  ],
+  "tags": [
+    "code editor",
+    "modal",
+    "rust",
+    "keyboard"
+  ],
+  "integrations": [
+    "LSP"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "gem": true,
+  "flathub": "com.helix_editor.Helix",
+  "brew": "helix",
+  "added": "2026-12-27"
+}

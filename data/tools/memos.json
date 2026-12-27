@@ -1,0 +1,39 @@
+{
+  "name": "Memos",
+  "tagline": "Quick notes in a private timeline",
+  "overview": "Jot a thought and move on. Memos keeps short Markdown notes in a searchable stream on your own server.",
+  "features": [
+    "Instant capture",
+    "Tags and search",
+    "One small container",
+    "REST API"
+  ],
+  "limitations": "Deliberately simple: no folders and no rich documents.",
+  "license": "MIT",
+  "repo": "https://github.com/usememos/memos",
+  "website": "https://usememos.com",
+  "docs": "https://usememos.com/docs",
+  "categories": [
+    "notes",
+    "self-hosting"
+  ],
+  "tags": [
+    "notes",
+    "journal",
+    "markdown"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks",
+    "OIDC"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

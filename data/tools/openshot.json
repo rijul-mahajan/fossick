@@ -1,0 +1,40 @@
+{
+  "name": "OpenShot",
+  "tagline": "An easy first video editor",
+  "overview": "Drag clips to a timeline, add transitions and titles, and export. OpenShot is made for people who have never edited video.",
+  "features": [
+    "Drag-and-drop timeline",
+    "Animated titles",
+    "Keyframe animation",
+    "Many languages"
+  ],
+  "limitations": "Long or complex timelines can become slow or unstable.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/OpenShot/openshot-qt",
+  "website": "https://www.openshot.org",
+  "docs": "https://www.openshot.org/user-guide/",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video editor",
+    "beginner"
+  ],
+  "integrations": [
+    "FFmpeg",
+    "Blender"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "org.openshot.OpenShot",
+  "brew": "cask:openshot-video-editor",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-3.0 or later."
+}

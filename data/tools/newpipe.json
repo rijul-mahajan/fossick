@@ -1,0 +1,40 @@
+{
+  "name": "NewPipe",
+  "tagline": "A lightweight YouTube player for Android",
+  "overview": "Watch and listen without an account, adverts or Google services, with background play included.",
+  "features": [
+    "Background and pop-up playback",
+    "Local subscriptions",
+    "Also plays PeerTube and SoundCloud",
+    "Very light"
+  ],
+  "limitations": "Not on Google Play. It breaks occasionally when YouTube changes, so keep it updated.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/TeamNewPipe/NewPipe",
+  "website": "https://newpipe.net",
+  "docs": "https://newpipe.net/FAQ/",
+  "categories": [
+    "mobile",
+    "media"
+  ],
+  "tags": [
+    "youtube",
+    "video",
+    "android",
+    "privacy"
+  ],
+  "integrations": [
+    "YouTube",
+    "PeerTube",
+    "SoundCloud"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "thirdPartyService": true,
+  "added": "2026-12-27"
+}

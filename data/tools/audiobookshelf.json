@@ -1,0 +1,40 @@
+{
+  "name": "Audiobookshelf",
+  "tagline": "A home for audiobooks and podcasts",
+  "overview": "Listen on any device and pick up exactly where you stopped, from a library you host.",
+  "features": [
+    "Syncs listening position",
+    "Podcast downloads",
+    "Ebook reader",
+    "Per-user libraries"
+  ],
+  "limitations": "The iPhone app is still distributed through limited beta testing.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/audiobookshelf/audiobookshelf",
+  "website": "https://www.audiobookshelf.org",
+  "docs": "https://www.audiobookshelf.org/docs",
+  "categories": [
+    "media",
+    "self-hosting"
+  ],
+  "tags": [
+    "audiobooks",
+    "podcasts",
+    "ebooks"
+  ],
+  "integrations": [
+    "OIDC",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

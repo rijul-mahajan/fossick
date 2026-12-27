@@ -1,0 +1,38 @@
+{
+  "name": "Matomo",
+  "tagline": "Full web analytics that you own",
+  "overview": "The most complete open alternative for organisations that need detailed reports and must keep data in-house.",
+  "features": [
+    "Goals and e-commerce tracking",
+    "Detailed visitor reports",
+    "Imports Google Analytics history",
+    "Tag manager"
+  ],
+  "limitations": "Heatmaps, funnels and session recordings are paid plugins. Busy sites need a solid server.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/matomo-org/matomo",
+  "website": "https://matomo.org",
+  "docs": "https://matomo.org/guides/",
+  "categories": [
+    "marketing",
+    "data"
+  ],
+  "tags": [
+    "web analytics",
+    "privacy",
+    "reports"
+  ],
+  "integrations": [
+    "WordPress",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

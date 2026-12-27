@@ -1,0 +1,41 @@
+{
+  "name": "ERPNext",
+  "tagline": "Run a whole company from one system",
+  "overview": "Accounting, stock, sales, purchasing and manufacturing share one database, with no per-user fee when you host it.",
+  "features": [
+    "Accounting and invoicing",
+    "Inventory and manufacturing",
+    "Sales and purchasing",
+    "Customisable forms and workflows"
+  ],
+  "limitations": "Rolling out any ERP takes planning, and you will want technical help.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/frappe/erpnext",
+  "website": "https://frappe.io/erpnext",
+  "docs": "https://docs.frappe.io/erpnext",
+  "categories": [
+    "business",
+    "finance",
+    "ecommerce"
+  ],
+  "tags": [
+    "erp",
+    "accounting",
+    "inventory",
+    "hr"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks",
+    "OAuth"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

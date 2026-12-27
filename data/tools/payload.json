@@ -1,0 +1,39 @@
+{
+  "name": "Payload",
+  "tagline": "A CMS that lives inside your Next.js app",
+  "overview": "Define content in TypeScript and get an admin panel, API and database schema from the same code.",
+  "features": [
+    "Installs into Next.js",
+    "Drafts and versions",
+    "Access control in code",
+    "Live preview"
+  ],
+  "limitations": "Strictly for developers. There is no point-and-click setup.",
+  "license": "MIT",
+  "repo": "https://github.com/payloadcms/payload",
+  "website": "https://payloadcms.com",
+  "docs": "https://payloadcms.com/docs",
+  "categories": [
+    "websites",
+    "dev"
+  ],
+  "tags": [
+    "headless cms",
+    "typescript",
+    "next.js"
+  ],
+  "integrations": [
+    "Next.js",
+    "PostgreSQL",
+    "MongoDB"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

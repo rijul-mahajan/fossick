@@ -1,0 +1,41 @@
+{
+  "name": "OpenCV",
+  "tagline": "The standard toolbox for computer vision",
+  "overview": "Thousands of algorithms for image processing, tracking, calibration and recognition, used in classrooms, factories and robots alike.",
+  "features": [
+    "Image and video processing",
+    "Object detection and tracking",
+    "Camera calibration",
+    "Python, C++ and Java bindings"
+  ],
+  "limitations": "It is a library for programmers, not an application.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/opencv/opencv",
+  "website": "https://opencv.org",
+  "docs": "https://docs.opencv.org",
+  "categories": [
+    "ai",
+    "science",
+    "dev"
+  ],
+  "tags": [
+    "computer vision",
+    "image processing"
+  ],
+  "integrations": [
+    "Python"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "opencv",
+  "added": "2026-12-27"
+}

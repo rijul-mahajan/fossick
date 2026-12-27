@@ -1,0 +1,37 @@
+{
+  "name": "KeePassDX",
+  "tagline": "Open your KeePass vault on Android",
+  "overview": "Fill in passwords, codes and passkeys from an encrypted file that you keep wherever you like.",
+  "features": [
+    "Reads KeePass databases",
+    "Autofill and secure keyboard",
+    "Fingerprint unlock",
+    "One-time codes"
+  ],
+  "limitations": "Syncing the file is up to you. Some cosmetic themes in the Play Store build are reserved for supporters.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/Kunzisoft/KeePassDX",
+  "website": "https://www.keepassdx.com",
+  "docs": "https://github.com/Kunzisoft/KeePassDX/wiki",
+  "categories": [
+    "security",
+    "mobile"
+  ],
+  "tags": [
+    "passwords",
+    "android",
+    "offline",
+    "passkeys"
+  ],
+  "integrations": [
+    "KeePass"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

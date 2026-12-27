@@ -1,0 +1,39 @@
+{
+  "name": "Huginn",
+  "tagline": "Agents that watch the web for you",
+  "overview": "Build small agents that check pages, filter events and send you what matters, all on your own server.",
+  "features": [
+    "Website change watching",
+    "Chains of agents",
+    "Email and webhook output",
+    "Your data stays put"
+  ],
+  "limitations": "The interface is technical, and development is slow.",
+  "license": "MIT",
+  "repo": "https://github.com/huginn/huginn",
+  "website": "https://github.com/huginn/huginn",
+  "docs": "https://github.com/huginn/huginn/wiki",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "agents",
+    "monitoring",
+    "web scraping"
+  ],
+  "integrations": [
+    "RSS",
+    "Webhooks",
+    "Twilio"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

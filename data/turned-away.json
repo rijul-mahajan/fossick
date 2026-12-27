@@ -1,0 +1,17 @@
+[
+ {"name":"Open WebUI","why":"Since version 0.6.6 its licence has required larger deployments to keep the Open WebUI branding. The project itself describes the result as source available, not open source.","source":"https://docs.openwebui.com/license/","instead":["librechat","jan"]},
+ {"name":"n8n","why":"Its Sustainable Use License limits commercial use, so it does not meet the Open Source Definition.","source":"https://docs.n8n.io/sustainable-use-license/","instead":["activepieces","node-red"]},
+ {"name":"Bitwarden","why":"From 25 October 2026 the apps in app stores and on its download page moved to a commercial licence. A GPL build is still published, but it isn't the one most people will get.","source":"https://en.wikipedia.org/wiki/Bitwarden","instead":["keepassxc","vaultwarden"]},
+ {"name":"NocoDB","why":"Moved from the AGPL to the Sustainable Use License on 9 January 2026, starting with version 0.301.0.","source":"https://nocodb.com/docs/product-docs/getting-started/license","instead":["baserow","grist"]},
+ {"name":"AFFiNE","why":"The editor is MIT, but the server needed for sync is under an enterprise licence, and free self-hosting is limited to 10 seats.","source":"https://affine.pro/pricing","instead":["docmost","trilium"]},
+ {"name":"Outline","why":"Published under the Business Source License, which bars competing services and is not an open-source licence.","source":"https://github.com/outline/outline","instead":["docmost","bookstack"]},
+ {"name":"Anytype","why":"The apps use the Any Source Available License. Only the underlying protocol is open source.","source":"https://blog.anytype.io/our-open-philosophy/","instead":["siyuan","logseq"]},
+ {"name":"PLANKA","why":"Version 2 replaced the AGPL with its own Fair Use License, which restricts commercial hosting.","source":"https://github.com/plankanban/planka/blob/master/LICENSES/PLANKA%20Community%20License%20EN.md","instead":["wekan","vikunja"]},
+ {"name":"Mattermost","why":"The free editions have user caps, and one also hides older messages. That is an artificial limit meant to encourage upgrades.","source":"https://docs.mattermost.com/product-overview/editions-and-offerings.html","instead":["zulip","element"]},
+ {"name":"Stirling PDF","why":"Parts of the app are under a proprietary licence, and free use is limited to teams of up to five.","source":"https://docs.stirlingpdf.com/Paid-Offerings/","instead":["bentopdf","pdfsam"]},
+ {"name":"Cal.com","why":"The company closed its main code base in April 2026. We list Cal.diy, the MIT-licensed edition it left behind.","source":"https://cal.com/blog/cal-com-goes-closed-source-why","instead":["cal-diy","easyappointments"]},
+ {"name":"MinIO","why":"The repository was archived in April 2026 and points people to a commercial product.","source":"https://github.com/minio/minio","instead":["seaweedfs"]},
+ {"name":"Terraform","why":"Under the Business Source License since 2023. Its open fork is OpenTofu.","source":"https://www.hashicorp.com/bsl","instead":["opentofu"]},
+ {"name":"Obsidian","why":"Free to use and respectful of your files, but the app itself is closed source.","source":"https://obsidian.md/license","instead":["logseq","joplin"]},
+ {"name":"PocketBase","why":"Still open source, but it left GitHub in October 2026 and we could not reach its new repository when we last checked. It can come back once we can verify it.","source":"https://pocketbase.io","instead":["supabase"]}
+]

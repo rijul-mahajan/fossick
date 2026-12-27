@@ -1,0 +1,39 @@
+{
+  "name": "Starship",
+  "tagline": "A helpful prompt for any shell",
+  "overview": "One small program gives Bash, Zsh, Fish, PowerShell and others the same fast prompt, showing Git status and language versions only when they matter.",
+  "features": [
+    "Works in every major shell",
+    "Context-aware modules",
+    "Single TOML config",
+    "Ready-made presets"
+  ],
+  "limitations": "Icons need a Nerd Font installed.",
+  "license": "ISC",
+  "repo": "https://github.com/starship/starship",
+  "website": "https://starship.rs",
+  "docs": "https://starship.rs/config/",
+  "categories": [
+    "terminal"
+  ],
+  "tags": [
+    "prompt",
+    "shell",
+    "rust"
+  ],
+  "integrations": [
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "starship",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Ente Auth",
+  "tagline": "Two-factor codes, backed up and encrypted",
+  "overview": "Keep one-time codes on every device with end-to-end encrypted backup, so a lost phone is no longer a disaster.",
+  "features": [
+    "Encrypted cloud backup",
+    "Mobile, desktop and web apps",
+    "Imports from other authenticators",
+    "Works offline"
+  ],
+  "limitations": "Sync uses Ente's servers unless you host your own. Ente's photo storage is a separate paid service.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/ente/ente",
+  "website": "https://ente.com/auth/",
+  "docs": "https://ente.com/help/auth/",
+  "categories": [
+    "security",
+    "mobile"
+  ],
+  "tags": [
+    "2fa",
+    "authenticator",
+    "encryption",
+    "sync"
+  ],
+  "integrations": [],
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux",
+    "web"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "io.ente.auth",
+  "brew": "cask:ente-auth",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Docusaurus",
+  "tagline": "Documentation sites that look good from day one",
+  "overview": "Write in Markdown and get a fast site with versions, translations and search.",
+  "features": [
+    "Markdown and MDX",
+    "Versioned docs",
+    "Translations",
+    "Blog included"
+  ],
+  "limitations": "You need to be comfortable with Node.js and the command line.",
+  "license": "MIT",
+  "repo": "https://github.com/meta/docusaurus",
+  "website": "https://docusaurus.io",
+  "docs": "https://docusaurus.io/docs",
+  "categories": [
+    "writing",
+    "websites",
+    "dev"
+  ],
+  "tags": [
+    "documentation",
+    "static site",
+    "react"
+  ],
+  "integrations": [
+    "Markdown",
+    "React"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

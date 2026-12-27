@@ -1,0 +1,39 @@
+{
+  "name": "Postiz",
+  "tagline": "Schedule posts across your social accounts",
+  "overview": "Plan, write and schedule posts for many networks from a shared calendar.",
+  "features": [
+    "Many social networks",
+    "Content calendar",
+    "Team comments",
+    "Basic analytics"
+  ],
+  "limitations": "When self-hosting you must create developer apps with each network, and some charge for access.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/gitroomhq/postiz-app",
+  "website": "https://postiz.com",
+  "docs": "https://docs.postiz.com",
+  "categories": [
+    "marketing"
+  ],
+  "tags": [
+    "social media",
+    "scheduling",
+    "content"
+  ],
+  "integrations": [
+    "X",
+    "LinkedIn",
+    "Instagram",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Frappe HR",
+  "tagline": "People operations, from hiring to payroll",
+  "overview": "Leave, attendance, expenses, appraisals and payroll for growing teams, built on the same foundation as ERPNext.",
+  "features": [
+    "Leave and attendance",
+    "Payroll and tax setup",
+    "Recruitment",
+    "Expense claims"
+  ],
+  "limitations": "Payroll rules for your country may need to be configured by hand.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/frappe/hrms",
+  "website": "https://frappe.io/hr",
+  "docs": "https://docs.frappe.io/hr",
+  "categories": [
+    "business"
+  ],
+  "tags": [
+    "hr",
+    "payroll",
+    "leave",
+    "recruitment"
+  ],
+  "integrations": [
+    "ERPNext",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "gem": true,
+  "added": "2026-12-27"
+}

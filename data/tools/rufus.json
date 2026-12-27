@@ -1,0 +1,33 @@
+{
+  "name": "Rufus",
+  "tagline": "Make bootable USB drives in minutes",
+  "overview": "A tiny program for turning an ISO file into an installer stick for Windows, Linux or recovery tools.",
+  "features": [
+    "Very small and portable",
+    "Fast writing",
+    "Windows setup options",
+    "Bad block checks"
+  ],
+  "limitations": "It runs only on Windows and erases the drive you select.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/pbatard/rufus",
+  "website": "https://rufus.ie",
+  "docs": "https://github.com/pbatard/rufus/wiki/FAQ",
+  "categories": [
+    "system"
+  ],
+  "tags": [
+    "usb",
+    "bootable",
+    "iso"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

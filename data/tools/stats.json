@@ -1,0 +1,35 @@
+{
+  "name": "Stats",
+  "tagline": "Your Mac's vital signs in the menu bar",
+  "overview": "See processor, memory, network, battery and temperature readings at a glance.",
+  "features": [
+    "Many small widgets",
+    "Per-module settings",
+    "Fan and sensor readings",
+    "Notifications"
+  ],
+  "limitations": "macOS only.",
+  "license": "MIT",
+  "repo": "https://github.com/exelban/stats",
+  "website": "https://github.com/exelban/stats",
+  "docs": "https://github.com/exelban/stats#readme",
+  "categories": [
+    "system"
+  ],
+  "tags": [
+    "menu bar",
+    "monitoring",
+    "macos"
+  ],
+  "integrations": [],
+  "platforms": [
+    "macos"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "brew": "cask:stats",
+  "added": "2026-12-27"
+}

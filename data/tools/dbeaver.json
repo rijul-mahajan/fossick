@@ -1,0 +1,41 @@
+{
+  "name": "DBeaver Community",
+  "tagline": "One desktop client for nearly every database",
+  "overview": "Browse, query and edit data in PostgreSQL, MySQL, SQLite, SQL Server and dozens more, with diagrams and a capable SQL editor.",
+  "features": [
+    "Dozens of database drivers",
+    "ER diagrams",
+    "Data export and import",
+    "SQL auto-completion"
+  ],
+  "limitations": "This listing covers the Community edition. NoSQL databases such as MongoDB need the paid edition.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/dbeaver/dbeaver",
+  "website": "https://dbeaver.io",
+  "docs": "https://dbeaver.com/docs/dbeaver/",
+  "categories": [
+    "databases",
+    "dev"
+  ],
+  "tags": [
+    "sql client",
+    "database gui"
+  ],
+  "integrations": [
+    "SQL",
+    "MySQL",
+    "PostgreSQL"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "io.dbeaver.DBeaverCommunity",
+  "brew": "cask:dbeaver-community",
+  "added": "2026-12-27"
+}

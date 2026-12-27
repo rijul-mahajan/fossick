@@ -1,0 +1,41 @@
+{
+  "name": "Kdenlive",
+  "tagline": "Multi-track video editing for real projects",
+  "overview": "A capable timeline editor with proxies, keyframed effects, titles and colour tools, comfortable with anything from a class project to a documentary.",
+  "features": [
+    "Unlimited video and audio tracks",
+    "Proxy editing",
+    "Keyframeable effects and transitions",
+    "Automatic subtitles",
+    "Colour scopes"
+  ],
+  "limitations": "Large projects can be slower than in commercial suites, so save often.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/KDE/kdenlive",
+  "website": "https://kdenlive.org",
+  "docs": "https://docs.kdenlive.org",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video editor",
+    "timeline",
+    "effects"
+  ],
+  "integrations": [
+    "FFmpeg"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.kde.kdenlive",
+  "brew": "cask:kdenlive",
+  "added": "2026-12-27"
+}

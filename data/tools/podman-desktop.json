@@ -1,0 +1,41 @@
+{
+  "name": "Podman Desktop",
+  "tagline": "Containers and Kubernetes from a friendly window",
+  "overview": "A graphical way to build, run and inspect containers without a background daemon or a licence fee for larger companies. It also talks to local Kubernetes clusters.",
+  "features": [
+    "Build and run containers",
+    "Kubernetes contexts and Kind clusters",
+    "Extension system",
+    "Docker-compatible API"
+  ],
+  "limitations": "On Windows and macOS containers run in a small virtual machine, and a few Docker Compose files need adjusting.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/podman-desktop/podman-desktop",
+  "website": "https://podman-desktop.io",
+  "docs": "https://podman-desktop.io/docs",
+  "categories": [
+    "dev",
+    "self-hosting"
+  ],
+  "tags": [
+    "containers",
+    "docker",
+    "kubernetes"
+  ],
+  "integrations": [
+    "Docker",
+    "Kubernetes"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "io.podman_desktop.PodmanDesktop",
+  "brew": "cask:podman-desktop",
+  "added": "2026-12-27"
+}

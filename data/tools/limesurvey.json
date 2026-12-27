@@ -1,0 +1,40 @@
+{
+  "name": "LimeSurvey",
+  "tagline": "Survey software for serious research",
+  "overview": "Universities rely on LimeSurvey for complex branching, quotas and multilingual questionnaires.",
+  "features": [
+    "About 30 question types",
+    "Branching and quotas",
+    "Many languages",
+    "Exports to SPSS and R"
+  ],
+  "limitations": "The editor is functional more than elegant. The cloud version limits free responses, while the self-hosted one doesn't.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/LimeSurvey/LimeSurvey",
+  "website": "https://community.limesurvey.org",
+  "docs": "https://www.limesurvey.org/manual/LimeSurvey_Manual",
+  "categories": [
+    "marketing",
+    "science"
+  ],
+  "tags": [
+    "surveys",
+    "questionnaire",
+    "research"
+  ],
+  "integrations": [
+    "SPSS",
+    "R",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later."
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Keycloak",
+  "tagline": "Enterprise-grade identity and access",
+  "overview": "Add login, social sign-in and user management to applications without writing your own, backed by the CNCF.",
+  "features": [
+    "Single sign-on",
+    "User federation",
+    "Social login",
+    "Fine-grained authorisation"
+  ],
+  "limitations": "Administration is complex for small set-ups.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/keycloak/keycloak",
+  "website": "https://www.keycloak.org",
+  "docs": "https://www.keycloak.org/documentation",
+  "categories": [
+    "security",
+    "dev"
+  ],
+  "tags": [
+    "single sign-on",
+    "identity",
+    "authentication"
+  ],
+  "integrations": [
+    "OIDC",
+    "SAML",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "linux",
+    "windows",
+    "macos"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

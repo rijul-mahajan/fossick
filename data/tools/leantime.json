@@ -1,0 +1,39 @@
+{
+  "name": "Leantime",
+  "tagline": "Project management for non-project managers",
+  "overview": "Leantime links daily tasks to goals and was designed with ADHD, autism and dyslexia in mind.",
+  "features": [
+    "Kanban, table and timeline views",
+    "Goals and strategy boards",
+    "Timesheets",
+    "Focused personal dashboard"
+  ],
+  "limitations": "Several add-ons are sold as paid plugins.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/Leantime/leantime",
+  "website": "https://leantime.io",
+  "docs": "https://docs.leantime.io",
+  "categories": [
+    "projects"
+  ],
+  "tags": [
+    "project management",
+    "goals",
+    "neurodiversity"
+  ],
+  "integrations": [
+    "LDAP",
+    "OIDC",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "gem": true,
+  "added": "2026-12-27"
+}

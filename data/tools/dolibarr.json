@@ -1,0 +1,41 @@
+{
+  "name": "Dolibarr",
+  "tagline": "Practical ERP and CRM for small organisations",
+  "overview": "Switch on only the modules you need, from quotes and invoices to stock and membership, on ordinary web hosting.",
+  "features": [
+    "Quotes, invoices and payments",
+    "Contacts and projects",
+    "Stock management",
+    "Runs on basic PHP hosting"
+  ],
+  "limitations": "Its interface is functional more than beautiful.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/Dolibarr/dolibarr",
+  "website": "https://www.dolibarr.org",
+  "docs": "https://wiki.dolibarr.org",
+  "categories": [
+    "business",
+    "finance"
+  ],
+  "tags": [
+    "erp",
+    "crm",
+    "invoicing",
+    "small business"
+  ],
+  "integrations": [
+    "API",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

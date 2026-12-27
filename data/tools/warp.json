@@ -1,0 +1,40 @@
+{
+  "name": "Warp",
+  "tagline": "A terminal that edits like a text editor",
+  "overview": "Warp groups each command with its output and lets you click, select and edit input naturally. Its client became open source in 2026.",
+  "features": [
+    "Command blocks",
+    "Modern text editing",
+    "Saved workflows",
+    "Windows, macOS and Linux"
+  ],
+  "limitations": "The terminal works without an account, but its AI and team features rely on a paid cloud service. Telemetry can be turned off in the settings.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/warpdotdev/warp",
+  "website": "https://www.warp.dev",
+  "docs": "https://docs.warp.dev",
+  "categories": [
+    "terminal",
+    "dev"
+  ],
+  "tags": [
+    "terminal emulator",
+    "blocks",
+    "ai"
+  ],
+  "integrations": [
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "files",
+  "brew": "cask:warp",
+  "added": "2026-12-27",
+  "licenseNote": "The app is AGPL-3.0, with its interface framework under MIT. Hosted AI services are proprietary."
+}

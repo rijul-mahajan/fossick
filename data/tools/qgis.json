@@ -1,0 +1,41 @@
+{
+  "name": "QGIS",
+  "tagline": "Professional maps and spatial analysis",
+  "overview": "Governments, scientists and charities use QGIS to view, edit, analyse and publish geographic data.",
+  "features": [
+    "Reads nearly every GIS format",
+    "Hundreds of analysis tools",
+    "Print-quality map layouts",
+    "Large plugin library"
+  ],
+  "limitations": "Some knowledge of geographic concepts is assumed.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/qgis/QGIS",
+  "website": "https://qgis.org",
+  "docs": "https://docs.qgis.org",
+  "categories": [
+    "science",
+    "data"
+  ],
+  "tags": [
+    "maps",
+    "gis",
+    "geospatial"
+  ],
+  "integrations": [
+    "PostGIS",
+    "Python"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "flathub": "org.qgis.qgis",
+  "brew": "cask:qgis",
+  "added": "2026-12-27"
+}

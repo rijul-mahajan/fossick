@@ -1,0 +1,42 @@
+{
+  "name": "calibre",
+  "tagline": "The complete ebook toolkit",
+  "overview": "Organise, convert, edit and read ebooks, then send them to almost any reader.",
+  "features": [
+    "Converts between formats",
+    "Manages e-readers",
+    "Edits ebooks",
+    "Downloads news",
+    "Content server"
+  ],
+  "limitations": "It cannot open books locked with DRM, and the interface is busy.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/kovidgoyal/calibre",
+  "website": "https://calibre-ebook.com",
+  "docs": "https://manual.calibre-ebook.com",
+  "categories": [
+    "media",
+    "writing",
+    "education"
+  ],
+  "tags": [
+    "ebooks",
+    "library",
+    "kindle",
+    "convert"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "com.calibre_ebook.calibre",
+  "brew": "cask:calibre",
+  "added": "2026-12-27"
+}

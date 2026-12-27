@@ -1,0 +1,40 @@
+{
+  "name": "BentoPDF",
+  "tagline": "PDF tools that run inside your browser",
+  "overview": "Merge, compress, convert, sign and edit PDFs without uploading them. All the work happens on your own device.",
+  "features": [
+    "Files never leave the browser",
+    "Dozens of tools",
+    "No sign-up",
+    "Easy to self-host"
+  ],
+  "limitations": "Very large files are limited by your device's memory. A commercial licence is offered to companies that cannot use the AGPL.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/alam00000/bentopdf",
+  "website": "https://www.bentopdf.com",
+  "docs": "https://www.bentopdf.com",
+  "categories": [
+    "productivity",
+    "files"
+  ],
+  "tags": [
+    "pdf",
+    "merge",
+    "convert",
+    "privacy"
+  ],
+  "integrations": [
+    "PDF"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "gem": true,
+  "added": "2026-12-27"
+}

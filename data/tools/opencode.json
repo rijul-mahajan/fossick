@@ -1,0 +1,44 @@
+{
+  "name": "OpenCode",
+  "tagline": "An AI coding agent that isn't tied to one company",
+  "overview": "OpenCode reads, edits and runs code from your terminal or desktop, using any of dozens of model providers or a model on your own machine.",
+  "features": [
+    "Works with local and hosted models",
+    "Terminal and desktop apps",
+    "Language server support",
+    "Shareable sessions"
+  ],
+  "limitations": "The tool is free, but hosted models charge for use. Review what an agent plans to run before you approve it.",
+  "license": "MIT",
+  "repo": "https://github.com/anomalyco/opencode",
+  "website": "https://opencode.ai",
+  "docs": "https://opencode.ai/docs/",
+  "categories": [
+    "dev",
+    "ai",
+    "terminal"
+  ],
+  "tags": [
+    "coding agent",
+    "ai",
+    "terminal"
+  ],
+  "integrations": [
+    "Ollama",
+    "LSP",
+    "Git",
+    "VS Code"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "opencode",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Neovim",
+  "tagline": "The modal editor, rebuilt to be extended",
+  "overview": "A refactor of Vim with a Lua API, a built-in language server client and asynchronous plugins. It runs in any terminal and starts almost instantly, even on modest hardware.",
+  "features": [
+    "Built-in LSP client and Tree-sitter highlighting",
+    "Lua configuration and plugins",
+    "Embeddable in other applications",
+    "Compatible with most Vim habits"
+  ],
+  "limitations": "Expect a real learning curve, and an evening of configuration before it feels like an IDE.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/neovim/neovim",
+  "website": "https://neovim.io",
+  "docs": "https://neovim.io/doc/",
+  "categories": [
+    "dev",
+    "terminal"
+  ],
+  "tags": [
+    "code editor",
+    "vim",
+    "lua",
+    "keyboard"
+  ],
+  "integrations": [
+    "LSP",
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "flathub": "io.neovim.nvim",
+  "brew": "neovim",
+  "added": "2026-12-27",
+  "licenseNote": "Apache-2.0 for new work, with parts from Vim under the Vim licence."
+}

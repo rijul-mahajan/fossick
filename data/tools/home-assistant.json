@@ -1,0 +1,46 @@
+{
+  "name": "Home Assistant",
+  "tagline": "A smart home that answers to you",
+  "overview": "Bring lights, sensors, heating and cameras from thousands of brands into one local system that keeps working offline.",
+  "features": [
+    "Thousands of integrations",
+    "Local control",
+    "Visual automations",
+    "Energy dashboard",
+    "Private voice assistant"
+  ],
+  "limitations": "You need a small always-on device. The optional paid cloud makes remote access easier but is not required.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/home-assistant/core",
+  "website": "https://www.home-assistant.io",
+  "docs": "https://www.home-assistant.io/docs/",
+  "categories": [
+    "self-hosting",
+    "automation"
+  ],
+  "tags": [
+    "smart home",
+    "iot",
+    "automation"
+  ],
+  "integrations": [
+    "Matter",
+    "Zigbee",
+    "MQTT",
+    "Z-Wave"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "pick": true,
+  "brew": "cask:home-assistant",
+  "added": "2026-12-27"
+}

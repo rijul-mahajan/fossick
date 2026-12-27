@@ -1,0 +1,43 @@
+{
+  "name": "Audacity",
+  "tagline": "Record and edit sound, simply",
+  "overview": "The familiar choice for podcasts, interviews and quick audio repairs, with multi-track editing and non-destructive effects.",
+  "features": [
+    "Multi-track recording",
+    "Noise reduction and equalisation",
+    "Real-time effects",
+    "Plugin support",
+    "Spectrogram view"
+  ],
+  "limitations": "It is an editor and not a music studio: there is no MIDI sequencing. Cloud saving uses an optional outside service.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/audacity/audacity",
+  "website": "https://www.audacityteam.org",
+  "docs": "https://support.audacityteam.org",
+  "categories": [
+    "audio"
+  ],
+  "tags": [
+    "audio editor",
+    "recording",
+    "podcast"
+  ],
+  "integrations": [
+    "VST3",
+    "FFmpeg"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.audacityteam.Audacity",
+  "brew": "cask:audacity",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-3.0 as a whole. Most individual files are GPL-2.0 or later."
+}

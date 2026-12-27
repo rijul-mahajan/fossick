@@ -1,0 +1,38 @@
+{
+  "name": "YunoHost",
+  "tagline": "Self-hosting for the rest of us",
+  "overview": "YunoHost turns a spare computer into a personal server with an app catalogue, user accounts and email, all managed from the browser.",
+  "features": [
+    "Hundreds of installable apps",
+    "Single sign-on",
+    "Automatic certificates",
+    "Backups"
+  ],
+  "limitations": "It takes over a Debian system, so give it a machine of its own.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/YunoHost/yunohost",
+  "website": "https://yunohost.org",
+  "docs": "https://doc.yunohost.org",
+  "categories": [
+    "self-hosting"
+  ],
+  "tags": [
+    "server",
+    "app store",
+    "easy"
+  ],
+  "integrations": [
+    "LDAP",
+    "Let's Encrypt"
+  ],
+  "platforms": [
+    "linux",
+    "web"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "gem": true,
+  "added": "2026-12-27"
+}

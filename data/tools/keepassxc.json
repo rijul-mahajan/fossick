@@ -1,0 +1,43 @@
+{
+  "name": "KeePassXC",
+  "tagline": "Your passwords, in a file only you can open",
+  "overview": "An offline password manager with browser autofill, one-time codes and hardware key support. No account, no cloud.",
+  "features": [
+    "Strong encrypted database",
+    "Browser integration",
+    "One-time codes and passkeys",
+    "SSH agent"
+  ],
+  "limitations": "Syncing between devices is up to you, and phones need a compatible app such as KeePassDX.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/keepassxreboot/keepassxc",
+  "website": "https://keepassxc.org",
+  "docs": "https://keepassxc.org/docs/",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "passwords",
+    "encryption",
+    "offline",
+    "2fa"
+  ],
+  "integrations": [
+    "Browser extension",
+    "SSH"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.keepassxc.KeePassXC",
+  "brew": "cask:keepassxc",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or GPL-3.0, at your choice, with some files under compatible licences."
+}

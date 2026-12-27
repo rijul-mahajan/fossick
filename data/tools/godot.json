@@ -1,0 +1,45 @@
+{
+  "name": "Godot Engine",
+  "tagline": "A complete game engine with no royalties",
+  "overview": "Godot gives you a scene editor, scripting, animation, physics and exporters in one small download. Whatever you make belongs to you, with no licence fees or revenue share.",
+  "features": [
+    "Dedicated 2D and 3D engines",
+    "GDScript, C# and C++",
+    "Animation, tilemap and particle editors",
+    "Exports to desktop, mobile and web"
+  ],
+  "limitations": "Console exports need a third-party publisher, and very high-end 3D still favours larger commercial engines.",
+  "license": "MIT",
+  "repo": "https://github.com/godotengine/godot",
+  "website": "https://godotengine.org",
+  "docs": "https://docs.godotengine.org",
+  "categories": [
+    "dev",
+    "games",
+    "3d"
+  ],
+  "tags": [
+    "game engine",
+    "2d",
+    "3d",
+    "gdscript"
+  ],
+  "integrations": [
+    "Blender",
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "pick": true,
+  "flathub": "org.godotengine.Godot",
+  "brew": "cask:godot",
+  "added": "2026-12-27"
+}

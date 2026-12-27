@@ -1,0 +1,38 @@
+{
+  "name": "Umami",
+  "tagline": "Simple website analytics that respect visitors",
+  "overview": "See visits, sources and events on one clear page. No cookies, and usually no consent banner.",
+  "features": [
+    "No cookies",
+    "Tiny tracking script",
+    "Events, funnels and journeys",
+    "Unlimited sites when self-hosted"
+  ],
+  "limitations": "Lighter than Google Analytics for advertising attribution.",
+  "license": "MIT",
+  "repo": "https://github.com/umami-software/umami",
+  "website": "https://umami.is",
+  "docs": "https://umami.is/docs",
+  "categories": [
+    "marketing",
+    "data"
+  ],
+  "tags": [
+    "web analytics",
+    "privacy",
+    "statistics"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "pick": true,
+  "added": "2026-12-27"
+}

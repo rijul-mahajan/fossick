@@ -1,0 +1,41 @@
+{
+  "name": "VSCodium",
+  "tagline": "Visual Studio Code, built without the proprietary parts",
+  "overview": "VSCodium takes the MIT-licensed source of VS Code and ships clean binaries with Microsoft's telemetry, branding and proprietary licence removed. You get the same editor, terminal, debugger and extension model.",
+  "features": [
+    "Same editor core as VS Code",
+    "Telemetry switched off by default",
+    "Integrated terminal, Git and debugger",
+    "Extensions from the Open VSX registry"
+  ],
+  "limitations": "Some Microsoft extensions, such as Pylance and Remote SSH, are licensed only for the official VS Code build and will not run here.",
+  "license": "MIT",
+  "repo": "https://github.com/VSCodium/vscodium",
+  "website": "https://vscodium.com",
+  "docs": "https://github.com/VSCodium/vscodium/blob/master/docs/index.md",
+  "categories": [
+    "dev"
+  ],
+  "tags": [
+    "code editor",
+    "ide",
+    "extensions"
+  ],
+  "integrations": [
+    "Git",
+    "LSP"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "files",
+  "pick": true,
+  "flathub": "com.vscodium.codium",
+  "brew": "cask:vscodium",
+  "added": "2026-12-27"
+}

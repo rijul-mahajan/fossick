@@ -1,0 +1,38 @@
+{
+  "name": "Typst",
+  "tagline": "Beautiful documents, without the LaTeX pain",
+  "overview": "A modern typesetting language with simple markup, helpful error messages and near-instant previews.",
+  "features": [
+    "Fast incremental compiling",
+    "Maths and bibliographies",
+    "Scripting built in",
+    "Community templates"
+  ],
+  "limitations": "This listing covers the open-source compiler. The web app at typst.app is a separate proprietary service with paid plans.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/typst/typst",
+  "website": "https://typst.app/open-source/",
+  "docs": "https://typst.app/docs/",
+  "categories": [
+    "writing",
+    "science"
+  ],
+  "tags": [
+    "typesetting",
+    "pdf",
+    "latex"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "typst",
+  "added": "2026-12-27"
+}

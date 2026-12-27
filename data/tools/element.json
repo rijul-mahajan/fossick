@@ -1,0 +1,44 @@
+{
+  "name": "Element",
+  "tagline": "Encrypted chat on the open Matrix network",
+  "overview": "Message, call and share files with end-to-end encryption, across servers run by different people. Choose a public server or run your own.",
+  "features": [
+    "End-to-end encryption",
+    "Rooms and spaces",
+    "Voice and video calls",
+    "Bridges to other networks"
+  ],
+  "limitations": "Key verification can confuse newcomers, and running a Matrix server takes work.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/element-hq/element-web",
+  "website": "https://element.io",
+  "docs": "https://docs.element.io",
+  "categories": [
+    "communication",
+    "security"
+  ],
+  "tags": [
+    "chat",
+    "matrix",
+    "encryption",
+    "voip"
+  ],
+  "integrations": [
+    "Matrix"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "live",
+  "flathub": "im.riot.Riot",
+  "brew": "cask:element",
+  "added": "2026-12-27"
+}

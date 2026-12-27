@@ -1,0 +1,44 @@
+{
+  "name": "Kopia",
+  "tagline": "Encrypted backups with a proper interface",
+  "overview": "Snapshot folders on a schedule to local or cloud storage, then browse and restore from the app.",
+  "features": [
+    "Desktop app and CLI",
+    "Encryption and compression",
+    "Snapshot policies",
+    "Many storage services"
+  ],
+  "limitations": "Terms such as repository and policy take a little learning.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/kopia/kopia",
+  "website": "https://kopia.io",
+  "docs": "https://kopia.io/docs/",
+  "categories": [
+    "files"
+  ],
+  "tags": [
+    "backup",
+    "encryption",
+    "snapshots"
+  ],
+  "integrations": [
+    "S3",
+    "WebDAV",
+    "Google Drive",
+    "SFTP"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "brew": "kopia",
+  "added": "2026-12-27"
+}

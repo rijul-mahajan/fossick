@@ -1,0 +1,40 @@
+{
+  "name": "OpenRefine",
+  "tagline": "Rescue messy data",
+  "overview": "Spot inconsistent spellings, fix thousands of cells at once and match names to Wikidata. A favourite of librarians and journalists.",
+  "features": [
+    "Clusters similar values",
+    "Full undo history",
+    "Matches to external databases",
+    "Everything stays on your computer"
+  ],
+  "limitations": "Runs on one machine and is not suited to many millions of rows.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/OpenRefine/OpenRefine",
+  "website": "https://openrefine.org",
+  "docs": "https://openrefine.org/docs",
+  "categories": [
+    "data",
+    "science"
+  ],
+  "tags": [
+    "data cleaning",
+    "csv",
+    "transform"
+  ],
+  "integrations": [
+    "Wikidata"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "brew": "cask:openrefine",
+  "added": "2026-12-27"
+}

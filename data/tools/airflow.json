@@ -1,0 +1,40 @@
+{
+  "name": "Apache Airflow",
+  "tagline": "Schedule and monitor data pipelines",
+  "overview": "Describe workflows in Python and let Airflow run them on time, retry failures and show what happened.",
+  "features": [
+    "Workflows as code",
+    "Scheduler with retries",
+    "Hundreds of integrations",
+    "Clear run history"
+  ],
+  "limitations": "Heavy for simple jobs, and not designed for streaming.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/apache/airflow",
+  "website": "https://airflow.apache.org",
+  "docs": "https://airflow.apache.org/docs/",
+  "categories": [
+    "data",
+    "automation"
+  ],
+  "tags": [
+    "workflow",
+    "scheduling",
+    "pipelines",
+    "etl"
+  ],
+  "integrations": [
+    "Python",
+    "Kubernetes"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

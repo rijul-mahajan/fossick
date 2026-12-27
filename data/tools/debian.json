@@ -1,0 +1,35 @@
+{
+  "name": "Debian",
+  "tagline": "The universal operating system",
+  "overview": "A volunteer project with a social contract, vast package archives and a well-earned name for stability. Many other systems are built on it.",
+  "features": [
+    "Tens of thousands of packages",
+    "Long-lived stable releases",
+    "Runs on many processors",
+    "Governed by its community"
+  ],
+  "limitations": "Stable releases carry older software versions. Firmware for some hardware is not free software. The repository linked here is its installer.",
+  "license": "GPL-2.0",
+  "repo": "https://salsa.debian.org/installer-team/debian-installer",
+  "website": "https://www.debian.org",
+  "docs": "https://www.debian.org/doc/",
+  "categories": [
+    "system",
+    "self-hosting"
+  ],
+  "tags": [
+    "operating system",
+    "server",
+    "stable"
+  ],
+  "integrations": [],
+  "platforms": [
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "added": "2026-12-27",
+  "licenseNote": "Debian is thousands of packages under many open licences, vetted against the Debian Free Software Guidelines. The installer linked here is GPL-2.0."
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Material Maker",
+  "tagline": "Procedural textures from nodes",
+  "overview": "Combine nodes to make detailed materials for games and 3D scenes, or paint them straight onto a model.",
+  "features": [
+    "Hundreds of nodes",
+    "3D model painting",
+    "Exports for Godot, Unity and Unreal",
+    "Shared material library"
+  ],
+  "limitations": "A smaller library of ready-made materials than Substance.",
+  "license": "MIT",
+  "repo": "https://github.com/RodZill4/material-maker",
+  "website": "https://www.materialmaker.org",
+  "docs": "https://rodzill4.github.io/material-maker/doc/",
+  "categories": [
+    "3d",
+    "games"
+  ],
+  "tags": [
+    "textures",
+    "procedural",
+    "node editor"
+  ],
+  "integrations": [
+    "Godot",
+    "Blender"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gpu": true,
+  "gem": true,
+  "flathub": "io.github.RodZill4.Material-Maker",
+  "brew": "cask:material-maker",
+  "added": "2026-12-27"
+}

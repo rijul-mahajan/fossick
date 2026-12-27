@@ -1,0 +1,38 @@
+{
+  "name": "Portainer",
+  "tagline": "Manage containers from the browser",
+  "overview": "See, start, stop and update containers on one or many machines without memorising commands.",
+  "features": [
+    "Docker and Kubernetes",
+    "App templates",
+    "Logs and console",
+    "Stacks from Compose files"
+  ],
+  "limitations": "This listing covers the Community Edition. Role-based access and registry management are paid.",
+  "license": "Zlib",
+  "repo": "https://github.com/portainer/portainer",
+  "website": "https://www.portainer.io",
+  "docs": "https://docs.portainer.io",
+  "categories": [
+    "self-hosting",
+    "dev"
+  ],
+  "tags": [
+    "containers",
+    "docker",
+    "kubernetes"
+  ],
+  "integrations": [
+    "Docker",
+    "Kubernetes"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

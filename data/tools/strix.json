@@ -1,0 +1,41 @@
+{
+  "name": "Strix",
+  "tagline": "Test your own app for security holes",
+  "overview": "AI agents probe an application you own, then confirm each problem with a working demonstration.",
+  "features": [
+    "Validated findings",
+    "Runs in Docker",
+    "Fits into CI",
+    "Choice of AI models"
+  ],
+  "limitations": "Only test systems you have permission to test. Runs need a language model, which usually costs money.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/usestrix/strix",
+  "website": "https://strix.ai",
+  "docs": "https://docs.strix.ai",
+  "categories": [
+    "security",
+    "dev",
+    "ai"
+  ],
+  "tags": [
+    "penetration testing",
+    "vulnerabilities",
+    "ai agent"
+  ],
+  "integrations": [
+    "Docker",
+    "GitHub"
+  ],
+  "platforms": [
+    "macos",
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

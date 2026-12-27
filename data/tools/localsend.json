@@ -1,0 +1,41 @@
+{
+  "name": "LocalSend",
+  "tagline": "AirDrop for every device",
+  "overview": "Send files and messages between phones and computers on the same Wi-Fi, whatever brand they are.",
+  "features": [
+    "Works across all systems",
+    "No internet needed",
+    "Encrypted transfers",
+    "No account"
+  ],
+  "limitations": "Both devices must share a network, and some public Wi-Fi blocks it.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/localsend/localsend",
+  "website": "https://localsend.org",
+  "docs": "https://github.com/localsend/localsend#readme",
+  "categories": [
+    "files",
+    "mobile"
+  ],
+  "tags": [
+    "file transfer",
+    "airdrop",
+    "local network"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.localsend.localsend_app",
+  "brew": "cask:localsend",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Joplin",
+  "tagline": "Notes that sync your way, encrypted",
+  "overview": "Write Markdown notes on every device and sync them through a service you choose, with end-to-end encryption available.",
+  "features": [
+    "End-to-end encryption",
+    "Syncs with Nextcloud, WebDAV, S3 and more",
+    "Web clipper",
+    "Plugins",
+    "Imports from Evernote"
+  ],
+  "limitations": "Joplin's own cloud is a paid option. The self-hosted Joplin Server has a separate licence for personal use, though other sync methods avoid it.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/laurent22/joplin",
+  "website": "https://joplinapp.org",
+  "docs": "https://joplinapp.org/help/",
+  "categories": [
+    "notes"
+  ],
+  "tags": [
+    "notes",
+    "markdown",
+    "encryption",
+    "sync"
+  ],
+  "integrations": [
+    "Nextcloud",
+    "WebDAV",
+    "Dropbox",
+    "S3"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "cli"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "files",
+  "pick": true,
+  "flathub": "net.cozic.joplin_desktop",
+  "brew": "cask:joplin",
+  "added": "2026-12-27",
+  "licenseNote": "Apps are AGPL-3.0 or later. The optional Joplin Server is under a separate licence that is not open source, and is not covered by this listing."
+}

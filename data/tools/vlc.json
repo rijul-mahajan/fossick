@@ -1,0 +1,41 @@
+{
+  "name": "VLC media player",
+  "tagline": "Plays everything",
+  "overview": "The famous orange cone opens practically any video, disc or stream, with no codec packs, adverts or tracking.",
+  "features": [
+    "Virtually all formats",
+    "Subtitles and sync controls",
+    "Network streams",
+    "Converts files"
+  ],
+  "limitations": "The interface has changed little in years.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/videolan/vlc",
+  "website": "https://www.videolan.org/vlc/",
+  "docs": "https://docs.videolan.me",
+  "categories": [
+    "media",
+    "video"
+  ],
+  "tags": [
+    "media player",
+    "video",
+    "streaming"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.videolan.VLC",
+  "brew": "cask:vlc",
+  "added": "2026-12-27"
+}

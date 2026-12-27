@@ -1,0 +1,40 @@
+{
+  "name": "FFmpeg",
+  "tagline": "The Swiss army knife of audio and video",
+  "overview": "The command-line toolkit behind countless media apps. If a format exists, FFmpeg can probably read, convert or stream it.",
+  "features": [
+    "Reads and writes nearly every format",
+    "Filters for video and audio",
+    "Streaming",
+    "Hardware acceleration"
+  ],
+  "limitations": "Command line only. HandBrake or LosslessCut are easier places to start.",
+  "license": "LGPL-2.1",
+  "repo": "https://github.com/FFmpeg/FFmpeg",
+  "website": "https://ffmpeg.org",
+  "docs": "https://ffmpeg.org/documentation.html",
+  "categories": [
+    "video",
+    "audio",
+    "terminal"
+  ],
+  "tags": [
+    "convert",
+    "transcode",
+    "codec"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "ffmpeg",
+  "added": "2026-12-27",
+  "licenseNote": "LGPL-2.1 or later by default. Builds that switch on GPL components, including most ready-made ones, are under the GPL."
+}

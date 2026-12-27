@@ -1,0 +1,46 @@
+{
+  "name": "Seafile",
+  "tagline": "File syncing that stays fast",
+  "overview": "Seafile focuses on syncing files quickly and reliably, even with very large libraries.",
+  "features": [
+    "Quick block-level sync",
+    "Client-side encrypted libraries",
+    "Desktop and mobile apps",
+    "Online documents"
+  ],
+  "limitations": "This listing covers the Community edition. Files are stored in a special format, so you need Seafile to read them back.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/haiwen/seafile-server",
+  "website": "https://www.seafile.com",
+  "docs": "https://manual.seafile.com",
+  "categories": [
+    "files",
+    "self-hosting"
+  ],
+  "tags": [
+    "file sync",
+    "cloud storage",
+    "sharing"
+  ],
+  "integrations": [
+    "WebDAV",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "flathub": "com.seafile.Client",
+  "brew": "cask:seafile-client",
+  "added": "2026-12-27",
+  "licenseNote": "Server core is AGPL-3.0. The web interface and clients are Apache-2.0 or GPL-2.0."
+}

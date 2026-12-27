@@ -1,0 +1,41 @@
+{
+  "name": "Navidrome",
+  "tagline": "Your music collection, streaming anywhere",
+  "overview": "A light music server that works with dozens of existing mobile and desktop apps.",
+  "features": [
+    "Subsonic-compatible apps",
+    "Very low memory use",
+    "Smart playlists",
+    "Multiple users"
+  ],
+  "limitations": "It streams files you own and has no catalogue of its own.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/navidrome/navidrome",
+  "website": "https://www.navidrome.org",
+  "docs": "https://www.navidrome.org/docs/",
+  "categories": [
+    "media",
+    "self-hosting"
+  ],
+  "tags": [
+    "music server",
+    "streaming",
+    "subsonic"
+  ],
+  "integrations": [
+    "Subsonic",
+    "Last.fm"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

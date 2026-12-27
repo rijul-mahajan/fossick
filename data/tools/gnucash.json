@@ -1,0 +1,42 @@
+{
+  "name": "GnuCash",
+  "tagline": "Real accounting for people and small firms",
+  "overview": "Double-entry books, invoices, investments and scheduled transactions, all in a file on your own computer.",
+  "features": [
+    "Double-entry accounting",
+    "Invoices and bills",
+    "Stocks and currencies",
+    "Standard reports"
+  ],
+  "limitations": "One user at a time, and it assumes some bookkeeping knowledge.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/Gnucash/gnucash",
+  "website": "https://www.gnucash.org",
+  "docs": "https://www.gnucash.org/docs.phtml",
+  "categories": [
+    "finance",
+    "business"
+  ],
+  "tags": [
+    "accounting",
+    "double-entry",
+    "small business"
+  ],
+  "integrations": [
+    "OFX",
+    "CSV"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "org.gnucash.GnuCash",
+  "brew": "cask:gnucash",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later."
+}

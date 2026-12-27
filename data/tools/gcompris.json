@@ -1,0 +1,39 @@
+{
+  "name": "GCompris",
+  "tagline": "Playful learning for ages 2 to 10",
+  "overview": "More than a hundred activities teach letters, counting, science and computer basics, with no adverts and no tracking.",
+  "features": [
+    "Over 180 activities",
+    "Reading, maths and science",
+    "Many languages",
+    "Works offline"
+  ],
+  "limitations": "Its look is simple beside commercial children's apps.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/KDE/gcompris",
+  "website": "https://www.gcompris.net",
+  "docs": "https://www.gcompris.net/faq-en.html",
+  "categories": [
+    "education",
+    "games"
+  ],
+  "tags": [
+    "children",
+    "learning games",
+    "preschool"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.kde.gcompris",
+  "added": "2026-12-27"
+}

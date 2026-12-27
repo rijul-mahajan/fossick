@@ -1,0 +1,43 @@
+{
+  "name": "Bruno",
+  "tagline": "An API client that keeps collections in your repo",
+  "overview": "Bruno saves requests as plain text files in a folder you choose, so they can be reviewed and versioned like code. It works offline and never asks you to sign in.",
+  "features": [
+    "Collections stored as readable files",
+    "REST, GraphQL and gRPC requests",
+    "Scripting, assertions and a CLI runner",
+    "Imports from Postman and Insomnia"
+  ],
+  "limitations": "A paid edition adds extras such as a richer Git interface. Sending, scripting and testing requests are in the open-source app.",
+  "license": "MIT",
+  "repo": "https://github.com/usebruno/bruno",
+  "website": "https://www.usebruno.com",
+  "docs": "https://docs.usebruno.com",
+  "categories": [
+    "dev"
+  ],
+  "tags": [
+    "api client",
+    "rest",
+    "graphql",
+    "testing"
+  ],
+  "integrations": [
+    "Git",
+    "OpenAPI"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "files",
+  "pick": true,
+  "flathub": "com.usebruno.Bruno",
+  "brew": "cask:bruno",
+  "added": "2026-12-27"
+}

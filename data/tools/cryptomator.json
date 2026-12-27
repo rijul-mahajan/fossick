@@ -1,0 +1,45 @@
+{
+  "name": "Cryptomator",
+  "tagline": "Lock files before they reach the cloud",
+  "overview": "Cryptomator encrypts each file on your device, so Dropbox or Google Drive only ever stores unreadable data.",
+  "features": [
+    "Works with any cloud",
+    "Encrypts files individually",
+    "No account",
+    "Audited"
+  ],
+  "limitations": "The desktop apps are free. The mobile apps are sold for a one-off price in the app stores.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/cryptomator/cryptomator",
+  "website": "https://cryptomator.org",
+  "docs": "https://docs.cryptomator.org",
+  "categories": [
+    "security",
+    "files"
+  ],
+  "tags": [
+    "encryption",
+    "cloud storage",
+    "privacy"
+  ],
+  "integrations": [
+    "Dropbox",
+    "Google Drive",
+    "OneDrive",
+    "WebDAV"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "files",
+  "flathub": "org.cryptomator.Cryptomator",
+  "brew": "cask:cryptomator",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "F-Droid",
+  "tagline": "The app store where everything is open source",
+  "overview": "A catalogue of free and open-source Android apps, reviewed for trackers and built from source.",
+  "features": [
+    "Only open-source apps",
+    "Warns about unwanted features",
+    "Extra repositories",
+    "No account"
+  ],
+  "limitations": "Updates can arrive later than on Google Play, and changes to Android's rules for installing apps from outside Play may affect it.",
+  "license": "GPL-3.0",
+  "repo": "https://gitlab.com/fdroid/fdroidclient",
+  "website": "https://f-droid.org",
+  "docs": "https://f-droid.org/docs/",
+  "categories": [
+    "mobile",
+    "system"
+  ],
+  "tags": [
+    "app store",
+    "android",
+    "foss"
+  ],
+  "integrations": [],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Handy",
+  "tagline": "Press a key, speak, and watch it type",
+  "overview": "Handy turns speech into text in any app, entirely offline. Your voice never leaves the computer.",
+  "features": [
+    "Works in any text field",
+    "Fully offline",
+    "Choice of speech models",
+    "Custom shortcut"
+  ],
+  "limitations": "Accuracy depends on the model and your hardware, and some Linux desktops need extra setup.",
+  "license": "MIT",
+  "repo": "https://github.com/cjpais/Handy",
+  "website": "https://handy.computer",
+  "docs": "https://github.com/cjpais/Handy#readme",
+  "categories": [
+    "accessibility",
+    "ai",
+    "productivity"
+  ],
+  "tags": [
+    "speech to text",
+    "dictation",
+    "offline",
+    "transcription"
+  ],
+  "integrations": [
+    "Whisper"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "gem": true,
+  "brew": "cask:handy",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Moodle",
+  "tagline": "Run courses for a class or a whole university",
+  "overview": "The world's best-known open learning platform handles lessons, assignments, quizzes, grades and discussion.",
+  "features": [
+    "Courses, quizzes and assignments",
+    "Gradebook",
+    "Large plugin directory",
+    "Mobile app support"
+  ],
+  "limitations": "It needs administration and its default look is plain.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/moodle/moodle",
+  "website": "https://moodle.org",
+  "docs": "https://docs.moodle.org",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "lms",
+    "courses",
+    "classroom",
+    "quizzes"
+  ],
+  "integrations": [
+    "LTI",
+    "OIDC",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

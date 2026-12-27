@@ -1,0 +1,41 @@
+{
+  "name": "Metabase",
+  "tagline": "Ask questions of your data without SQL",
+  "overview": "Anyone can build a chart by clicking, while analysts can go deeper with SQL and share dashboards with the whole team.",
+  "features": [
+    "Visual question builder",
+    "Dashboards and alerts",
+    "Over 20 data sources",
+    "Embedding"
+  ],
+  "limitations": "This listing covers the open-source edition. Fine-grained permissions and SAML sign-on are paid.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/metabase/metabase",
+  "website": "https://www.metabase.com",
+  "docs": "https://www.metabase.com/docs/latest/",
+  "categories": [
+    "data",
+    "business"
+  ],
+  "tags": [
+    "dashboards",
+    "business intelligence",
+    "sql"
+  ],
+  "integrations": [
+    "PostgreSQL",
+    "MySQL",
+    "BigQuery",
+    "Slack"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "added": "2026-12-27",
+  "licenseNote": "The open-source edition is AGPL-3.0. The \"enterprise\" folder is commercial and is not covered by this listing."
+}

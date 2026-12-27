@@ -1,0 +1,43 @@
+{
+  "name": "Jenkins",
+  "tagline": "The long-standing automation server for builds",
+  "overview": "Jenkins builds, tests and deploys almost anything through an enormous plugin library. It has run production pipelines for more than a decade.",
+  "features": [
+    "Pipelines defined as code",
+    "Well over a thousand plugins",
+    "Distributed build agents",
+    "Runs entirely on your hardware"
+  ],
+  "limitations": "Plugins need regular updates and the interface shows its age.",
+  "license": "MIT",
+  "repo": "https://github.com/jenkinsci/jenkins",
+  "website": "https://www.jenkins.io",
+  "docs": "https://www.jenkins.io/doc/",
+  "categories": [
+    "dev",
+    "automation"
+  ],
+  "tags": [
+    "ci",
+    "build",
+    "deployment"
+  ],
+  "integrations": [
+    "Git",
+    "Docker",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "brew": "jenkins",
+  "added": "2026-12-27"
+}

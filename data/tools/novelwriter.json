@@ -1,0 +1,36 @@
+{
+  "name": "novelWriter",
+  "tagline": "A plain-text home for long stories",
+  "overview": "Organise a novel into chapters, scenes and notes, with characters and plots cross-referenced as you write.",
+  "features": [
+    "Chapters and scenes",
+    "Character and plot notes",
+    "Outline view",
+    "Safe plain-text storage"
+  ],
+  "limitations": "Formatting is minimal, so final layout happens elsewhere.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/saga-soft/novelWriter",
+  "website": "https://novelwriter.io",
+  "docs": "https://docs.novelwriter.io",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "novel",
+    "fiction",
+    "plain text"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Tor Browser",
+  "tagline": "Browse without being watched",
+  "overview": "Traffic travels through three volunteer relays, and every user looks alike to the sites they visit. Tor Browser helps people reach blocked news and protect sources.",
+  "features": [
+    "Routes traffic through Tor",
+    "Resists fingerprinting",
+    "Clears itself on exit",
+    "Reaches onion services"
+  ],
+  "limitations": "Pages load slowly and some sites block Tor. Logging in to personal accounts can still identify you.",
+  "license": "MPL-2.0",
+  "repo": "https://gitlab.torproject.org/tpo/applications/tor-browser",
+  "website": "https://www.torproject.org",
+  "docs": "https://support.torproject.org",
+  "categories": [
+    "browsers",
+    "security"
+  ],
+  "tags": [
+    "privacy",
+    "anonymity",
+    "browser"
+  ],
+  "integrations": [
+    "Tor"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "org.torproject.torbrowser-launcher",
+  "brew": "cask:tor-browser",
+  "added": "2026-12-27",
+  "licenseNote": "Based on Firefox, so mainly MPL-2.0. Tor itself is BSD-3-Clause."
+}

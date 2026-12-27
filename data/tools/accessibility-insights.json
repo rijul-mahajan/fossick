@@ -1,0 +1,37 @@
+{
+  "name": "Accessibility Insights for Web",
+  "tagline": "Find accessibility problems in web pages",
+  "overview": "A browser extension that runs quick automated checks and guides you through a thorough manual review.",
+  "features": [
+    "Automated checks",
+    "Guided assessments",
+    "Tab stop visualiser",
+    "Clear fix guidance"
+  ],
+  "limitations": "Automatic checks find only part of the picture. Test with real users too.",
+  "license": "MIT",
+  "repo": "https://github.com/microsoft/accessibility-insights-web",
+  "website": "https://accessibilityinsights.io",
+  "docs": "https://accessibilityinsights.io/docs/web/overview/",
+  "categories": [
+    "accessibility",
+    "dev"
+  ],
+  "tags": [
+    "testing",
+    "wcag",
+    "browser extension"
+  ],
+  "integrations": [
+    "Chrome",
+    "Edge"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "MLflow",
+  "tagline": "Keep track of every experiment and model",
+  "overview": "MLflow records parameters, metrics and files for each run, then helps you compare, package and deploy the result.",
+  "features": [
+    "Experiment tracking",
+    "Model registry",
+    "Tracing and evaluation for LLM apps",
+    "Works with any library"
+  ],
+  "limitations": "The built-in access controls are basic, so protect a shared server yourself.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/mlflow/mlflow",
+  "website": "https://mlflow.org",
+  "docs": "https://mlflow.org/docs/latest/",
+  "categories": [
+    "ai",
+    "data"
+  ],
+  "tags": [
+    "experiment tracking",
+    "mlops",
+    "model registry"
+  ],
+  "integrations": [
+    "Python",
+    "S3"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

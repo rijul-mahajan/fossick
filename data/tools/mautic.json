@@ -1,0 +1,39 @@
+{
+  "name": "Mautic",
+  "tagline": "Marketing automation in your own hands",
+  "overview": "Segment contacts, score leads and run multi-step campaigns across email and web.",
+  "features": [
+    "Visual campaign builder",
+    "Lead scoring",
+    "Landing pages and forms",
+    "Contact history"
+  ],
+  "limitations": "Setup needs scheduled jobs and email know-how.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/mautic/mautic",
+  "website": "https://mautic.org",
+  "docs": "https://docs.mautic.org",
+  "categories": [
+    "marketing",
+    "business"
+  ],
+  "tags": [
+    "marketing automation",
+    "email",
+    "campaigns"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-3.0, as declared in the published package."
+}

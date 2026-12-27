@@ -1,0 +1,39 @@
+{
+  "name": "Shotcut",
+  "tagline": "Straightforward video editing on any computer",
+  "overview": "Shotcut opens nearly any format without importing first and keeps its interface simple enough for newcomers.",
+  "features": [
+    "Wide format support",
+    "Multi-track timeline",
+    "Video and audio filters",
+    "Up to 4K and beyond",
+    "Hardware encoding"
+  ],
+  "limitations": "Titles and motion graphics are basic.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/mltframework/shotcut",
+  "website": "https://www.shotcut.org",
+  "docs": "https://www.shotcut.org/tutorials/",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video editor",
+    "timeline"
+  ],
+  "integrations": [
+    "FFmpeg"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "org.shotcut.Shotcut",
+  "brew": "cask:shotcut",
+  "added": "2026-12-27"
+}

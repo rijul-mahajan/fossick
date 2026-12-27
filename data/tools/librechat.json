@@ -1,0 +1,41 @@
+{
+  "name": "LibreChat",
+  "tagline": "One chat interface for every AI model",
+  "overview": "Host LibreChat for yourself or a team and switch between local and commercial models mid-conversation, with accounts, search and file uploads built in.",
+  "features": [
+    "Local and hosted models side by side",
+    "Agents and tools",
+    "Conversation search and branching",
+    "Multi-user sign-in"
+  ],
+  "limitations": "It is only the interface. You supply local models or pay a model provider directly for API use.",
+  "license": "MIT",
+  "repo": "https://github.com/LibreChat-AI/LibreChat",
+  "website": "https://www.librechat.ai",
+  "docs": "https://www.librechat.ai/docs",
+  "categories": [
+    "local-llms",
+    "communication"
+  ],
+  "tags": [
+    "chat",
+    "llm",
+    "agents",
+    "multi-user"
+  ],
+  "integrations": [
+    "Ollama",
+    "OIDC",
+    "LDAP",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "OpenCut",
+  "tagline": "Quick video editing in the browser",
+  "overview": "A simple timeline editor for short clips that keeps your footage on your own device and adds no watermark.",
+  "features": [
+    "Runs in the browser",
+    "Multi-track timeline",
+    "No watermark",
+    "Files stay on your device"
+  ],
+  "limitations": "The project is being rewritten from scratch, so the current version changes little and lacks many features.",
+  "license": "MIT",
+  "repo": "https://github.com/OpenCut-app/OpenCut",
+  "website": "https://opencut.app",
+  "docs": "https://github.com/OpenCut-app/OpenCut#readme",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video editor",
+    "short video",
+    "browser"
+  ],
+  "integrations": [],
+  "platforms": [
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

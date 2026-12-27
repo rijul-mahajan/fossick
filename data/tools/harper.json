@@ -1,0 +1,42 @@
+{
+  "name": "Harper",
+  "tagline": "Private grammar checking that keeps up with you",
+  "overview": "Harper runs entirely on your device and checks text in milliseconds, in the browser, your editor or a desktop app.",
+  "features": [
+    "Everything runs locally",
+    "Browser extensions",
+    "Editor integrations",
+    "Tiny memory use"
+  ],
+  "limitations": "English only for now, with fewer style suggestions than Grammarly.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/Automattic/harper",
+  "website": "https://writewithharper.com",
+  "docs": "https://writewithharper.com/docs/about",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "grammar",
+    "spelling",
+    "privacy"
+  ],
+  "integrations": [
+    "LSP",
+    "Obsidian",
+    "VS Code"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "brew": "harper",
+  "added": "2026-12-27"
+}

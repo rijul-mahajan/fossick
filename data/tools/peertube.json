@@ -1,0 +1,41 @@
+{
+  "name": "PeerTube",
+  "tagline": "Host videos without a tech giant",
+  "overview": "Schools, artists and media groups run their own video sites that still connect to one another.",
+  "features": [
+    "Federated video hosting",
+    "Live streaming",
+    "Shares bandwidth between viewers",
+    "No adverts"
+  ],
+  "limitations": "Videos need plenty of storage, and audiences are far smaller than YouTube's.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/Chocobozzz/PeerTube",
+  "website": "https://joinpeertube.org",
+  "docs": "https://docs.joinpeertube.org",
+  "categories": [
+    "media",
+    "video",
+    "websites"
+  ],
+  "tags": [
+    "video hosting",
+    "fediverse",
+    "livestream"
+  ],
+  "integrations": [
+    "ActivityPub",
+    "S3"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "android",
+    "ios"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

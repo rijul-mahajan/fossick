@@ -1,0 +1,38 @@
+{
+  "name": "whisper.cpp",
+  "tagline": "Private speech-to-text on ordinary hardware",
+  "overview": "A lean C++ port of OpenAI's Whisper model that transcribes and translates audio without sending it anywhere. It runs on laptops, phones and even a Raspberry Pi.",
+  "features": [
+    "Fully offline",
+    "Runs on CPU or GPU",
+    "Dozens of languages",
+    "Exports subtitles"
+  ],
+  "limitations": "It is a command-line tool, and larger, more accurate models are slow without a GPU.",
+  "license": "MIT",
+  "repo": "https://github.com/ggml-org/whisper.cpp",
+  "website": "https://github.com/ggml-org/whisper.cpp",
+  "docs": "https://github.com/ggml-org/whisper.cpp#readme",
+  "categories": [
+    "ai",
+    "audio",
+    "accessibility"
+  ],
+  "tags": [
+    "speech to text",
+    "transcription",
+    "offline"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

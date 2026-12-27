@@ -1,0 +1,45 @@
+{
+  "name": "JupyterLab",
+  "tagline": "Code, charts and prose in one notebook",
+  "overview": "The working environment of modern data science. Run code in small steps and keep explanations and results alongside it.",
+  "features": [
+    "Interactive notebooks",
+    "Dozens of languages through kernels",
+    "Rich charts and widgets",
+    "Extensions"
+  ],
+  "limitations": "Notebooks are awkward to compare in Git, and running cells out of order can mislead you.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/jupyterlab/jupyterlab",
+  "website": "https://jupyter.org",
+  "docs": "https://jupyterlab.readthedocs.io",
+  "categories": [
+    "science",
+    "data",
+    "ai"
+  ],
+  "tags": [
+    "notebook",
+    "python",
+    "research"
+  ],
+  "integrations": [
+    "Python",
+    "R",
+    "Julia",
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "brew": "jupyterlab",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Twenty",
+  "tagline": "A modern CRM you can shape",
+  "overview": "Twenty rethinks customer records with a clean interface, custom objects and an API for everything.",
+  "features": [
+    "Custom objects and fields",
+    "Table and kanban views",
+    "Email and calendar sync",
+    "Workflow automation"
+  ],
+  "limitations": "Some files are under a commercial licence, including single sign-on for organisations.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/twentyhq/twenty",
+  "website": "https://twenty.com",
+  "docs": "https://docs.twenty.com",
+  "categories": [
+    "business"
+  ],
+  "tags": [
+    "crm",
+    "sales",
+    "contacts"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks",
+    "Google Calendar"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27",
+  "licenseNote": "Core is AGPL-3.0. Files marked as enterprise are commercial and are not covered by this listing."
+}

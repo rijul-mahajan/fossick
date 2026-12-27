@@ -1,0 +1,39 @@
+{
+  "name": "Zen Browser",
+  "tagline": "A calmer, more beautiful Firefox",
+  "overview": "Sidebar tabs, workspaces and split view in a refined design that will please anyone who misses Arc.",
+  "features": [
+    "Vertical tabs",
+    "Workspaces",
+    "Split view",
+    "Theme and mod store",
+    "Firefox extensions"
+  ],
+  "limitations": "A young project, and some protected streaming services do not play.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/zen-browser/desktop",
+  "website": "https://zen-browser.app",
+  "docs": "https://docs.zen-browser.app",
+  "categories": [
+    "browsers"
+  ],
+  "tags": [
+    "browser",
+    "vertical tabs",
+    "workspaces",
+    "firefox"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "app.zen_browser.zen",
+  "brew": "cask:zen",
+  "added": "2026-12-27"
+}

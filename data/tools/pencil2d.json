@@ -1,0 +1,39 @@
+{
+  "name": "Pencil2D",
+  "tagline": "Simple hand-drawn 2D animation",
+  "overview": "Pencil2D keeps traditional frame-by-frame animation approachable, with bitmap and vector layers and a clear timeline.",
+  "features": [
+    "Bitmap and vector drawing",
+    "Onion skinning",
+    "Sound layers",
+    "Small and quick"
+  ],
+  "limitations": "No rigging or automatic in-betweening.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/pencil2d/pencil",
+  "website": "https://www.pencil2d.org",
+  "docs": "https://www.pencil2d.org/doc/",
+  "categories": [
+    "illustration",
+    "3d"
+  ],
+  "tags": [
+    "animation",
+    "2d",
+    "hand-drawn"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.pencil2d.Pencil2D",
+  "brew": "cask:pencil2d",
+  "added": "2026-12-27"
+}

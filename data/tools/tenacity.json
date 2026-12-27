@@ -1,0 +1,38 @@
+{
+  "name": "Tenacity",
+  "tagline": "An independent offshoot of Audacity",
+  "overview": "A community-run audio editor based on Audacity that includes no telemetry or cloud features.",
+  "features": [
+    "Multi-track editing",
+    "Plugin support",
+    "No tracking",
+    "Classic interface"
+  ],
+  "limitations": "A small team maintains it, and it trails Audacity in new features.",
+  "license": "GPL-2.0",
+  "repo": "https://codeberg.org/tenacityteam/tenacity",
+  "website": "https://tenacityaudio.org",
+  "docs": "https://tenacityaudio.org/docs/",
+  "categories": [
+    "audio"
+  ],
+  "tags": [
+    "audio editor",
+    "recording"
+  ],
+  "integrations": [
+    "VST3"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.tenacityaudio.Tenacity",
+  "added": "2026-12-27"
+}

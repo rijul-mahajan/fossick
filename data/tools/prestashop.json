@@ -1,0 +1,38 @@
+{
+  "name": "PrestaShop",
+  "tagline": "A complete online shop you host",
+  "overview": "A long-established shop system, especially popular in Europe, with everything needed to list products and take orders.",
+  "features": [
+    "Catalogue and stock",
+    "Many languages and currencies",
+    "Themes and modules",
+    "Built-in reports"
+  ],
+  "limitations": "Many useful modules are paid, and big upgrades need testing.",
+  "license": "OSL-3.0",
+  "repo": "https://github.com/PrestaShop/PrestaShop",
+  "website": "https://prestashop.com",
+  "docs": "https://devdocs.prestashop-project.org",
+  "categories": [
+    "ecommerce"
+  ],
+  "tags": [
+    "online shop",
+    "retail",
+    "php"
+  ],
+  "integrations": [
+    "PayPal",
+    "Stripe"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27",
+  "licenseNote": "Core is OSL-3.0. Bundled modules are mostly AFL-3.0."
+}

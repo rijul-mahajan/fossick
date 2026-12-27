@@ -1,0 +1,42 @@
+{
+  "name": "LosslessCut",
+  "tagline": "Trim huge videos in seconds, with no quality loss",
+  "overview": "LosslessCut copies the parts you want without re-encoding, which makes it ideal for camera, drone and screen recordings.",
+  "features": [
+    "Instant lossless trimming",
+    "Merge clips",
+    "Extract tracks",
+    "Split by scenes or silence"
+  ],
+  "limitations": "Cuts land on keyframes, so they may be off by a moment. App store versions are paid, while the same app is free to download from the project.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/mifi/lossless-cut",
+  "website": "https://github.com/mifi/lossless-cut",
+  "docs": "https://github.com/mifi/lossless-cut#readme",
+  "categories": [
+    "video",
+    "audio"
+  ],
+  "tags": [
+    "trim",
+    "cut",
+    "video"
+  ],
+  "integrations": [
+    "FFmpeg"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "gem": true,
+  "flathub": "no.mifi.losslesscut",
+  "brew": "cask:losslesscut",
+  "added": "2026-12-27"
+}

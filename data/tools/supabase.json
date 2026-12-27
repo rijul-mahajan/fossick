@@ -1,0 +1,42 @@
+{
+  "name": "Supabase",
+  "tagline": "A full backend built around Postgres",
+  "overview": "Supabase assembles a database, authentication, file storage, instant APIs and realtime updates out of open-source parts.",
+  "features": [
+    "Managed-style Postgres",
+    "Authentication",
+    "File storage",
+    "Auto-generated APIs",
+    "Edge functions"
+  ],
+  "limitations": "Self-hosting means running many containers, and some dashboard features exist only on the hosted platform.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/supabase/supabase",
+  "website": "https://supabase.com",
+  "docs": "https://supabase.com/docs",
+  "categories": [
+    "databases",
+    "dev"
+  ],
+  "tags": [
+    "backend",
+    "postgres",
+    "auth",
+    "realtime"
+  ],
+  "integrations": [
+    "PostgreSQL",
+    "API",
+    "OAuth"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "cli"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

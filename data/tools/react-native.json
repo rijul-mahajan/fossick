@@ -1,0 +1,38 @@
+{
+  "name": "React Native",
+  "tagline": "Native mobile apps written with React",
+  "overview": "React Native maps React components to real iOS and Android views, letting web developers ship apps with the platform's own look and feel.",
+  "features": [
+    "Real native components",
+    "Fast Refresh",
+    "Large library ecosystem",
+    "Drop into native code when needed"
+  ],
+  "limitations": "iOS builds require a Mac with Xcode, and major upgrades can take effort.",
+  "license": "MIT",
+  "repo": "https://github.com/react/react-native",
+  "website": "https://reactnative.dev",
+  "docs": "https://reactnative.dev/docs/getting-started",
+  "categories": [
+    "dev",
+    "mobile"
+  ],
+  "tags": [
+    "framework",
+    "javascript",
+    "cross-platform"
+  ],
+  "integrations": [
+    "React",
+    "Expo"
+  ],
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

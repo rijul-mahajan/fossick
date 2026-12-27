@@ -1,0 +1,41 @@
+{
+  "name": "FreeTube",
+  "tagline": "Watch YouTube without the tracking",
+  "overview": "A desktop client that keeps subscriptions and history on your computer and shows no adverts.",
+  "features": [
+    "No Google account",
+    "Local subscriptions",
+    "No adverts",
+    "SponsorBlock support"
+  ],
+  "limitations": "It relies on YouTube, so changes there break it from time to time.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/FreeTubeApp/FreeTube",
+  "website": "https://freetubeapp.io",
+  "docs": "https://docs.freetubeapp.io",
+  "categories": [
+    "media",
+    "security"
+  ],
+  "tags": [
+    "youtube",
+    "privacy",
+    "video"
+  ],
+  "integrations": [
+    "YouTube"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "thirdPartyService": true,
+  "flathub": "io.freetubeapp.FreeTube",
+  "brew": "cask:freetube",
+  "added": "2026-12-27"
+}

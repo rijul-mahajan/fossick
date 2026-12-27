@@ -1,0 +1,39 @@
+{
+  "name": "RetroArch",
+  "tagline": "Classic games from every era, one interface",
+  "overview": "A front end for emulators and game engines with shared controls, saves and visual filters.",
+  "features": [
+    "Dozens of systems",
+    "Shaders and rewind",
+    "Online play",
+    "Runs nearly anywhere"
+  ],
+  "limitations": "Provide your own legally obtained games. A few optional cores have non-commercial licences.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/libretro/RetroArch",
+  "website": "https://www.retroarch.com",
+  "docs": "https://docs.libretro.com",
+  "categories": [
+    "games"
+  ],
+  "tags": [
+    "emulator",
+    "retro"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "flathub": "org.libretro.RetroArch",
+  "brew": "cask:retroarch",
+  "added": "2026-12-27"
+}

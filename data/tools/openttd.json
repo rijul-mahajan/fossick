@@ -1,0 +1,39 @@
+{
+  "name": "OpenTTD",
+  "tagline": "Build a transport empire, one railway at a time",
+  "overview": "A much-expanded remake of Transport Tycoon Deluxe with enormous maps and multiplayer.",
+  "features": [
+    "Huge maps",
+    "Up to 255 players",
+    "Thousands of add-ons",
+    "Free graphics and sound"
+  ],
+  "limitations": "The signals and routing take some study.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/OpenTTD/OpenTTD",
+  "website": "https://www.openttd.org",
+  "docs": "https://wiki.openttd.org",
+  "categories": [
+    "games"
+  ],
+  "tags": [
+    "simulation",
+    "transport",
+    "strategy"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "live",
+  "gem": true,
+  "flathub": "org.openttd.OpenTTD",
+  "brew": "cask:openttd",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0."
+}

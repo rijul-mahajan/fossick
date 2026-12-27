@@ -1,0 +1,42 @@
+{
+  "name": "Signal",
+  "tagline": "Private messaging that just works",
+  "overview": "A non-profit runs Signal, whose protocol sets the standard for encrypted messaging. No adverts, no trackers, no catch.",
+  "features": [
+    "End-to-end encryption for everything",
+    "Voice and video calls",
+    "Disappearing messages",
+    "Groups and stories"
+  ],
+  "limitations": "A phone number is needed to register, and everyone uses Signal's central servers.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/signalapp/Signal-Android",
+  "website": "https://signal.org",
+  "docs": "https://support.signal.org",
+  "categories": [
+    "communication",
+    "security",
+    "mobile"
+  ],
+  "tags": [
+    "messaging",
+    "encryption",
+    "calls"
+  ],
+  "integrations": [],
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "files",
+  "thirdPartyService": true,
+  "pick": true,
+  "brew": "cask:signal",
+  "added": "2026-12-27"
+}

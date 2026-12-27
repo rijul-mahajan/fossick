@@ -1,0 +1,42 @@
+{
+  "name": "Label Studio",
+  "tagline": "Label images, text, audio and video for training data",
+  "overview": "A flexible annotation tool for building and checking datasets, with templates for most machine learning tasks.",
+  "features": [
+    "Images, text, audio, video and time series",
+    "Customisable labelling interface",
+    "Model-assisted labelling",
+    "Many export formats"
+  ],
+  "limitations": "Review workflows and role-based access belong to the paid enterprise edition.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/HumanSignal/label-studio",
+  "website": "https://labelstud.io",
+  "docs": "https://labelstud.io/guide/",
+  "categories": [
+    "ai",
+    "data"
+  ],
+  "tags": [
+    "data labeling",
+    "annotation",
+    "machine learning"
+  ],
+  "integrations": [
+    "S3",
+    "API",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

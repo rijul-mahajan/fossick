@@ -1,0 +1,39 @@
+{
+  "name": "PhotoPrism",
+  "tagline": "Browse and search your photos from anywhere",
+  "overview": "A self-hosted photo library that indexes your folders and adds automatic labels, maps and face grouping.",
+  "features": [
+    "Automatic classification",
+    "World map view",
+    "WebDAV sync",
+    "RAW and video support"
+  ],
+  "limitations": "There is no official mobile app, and some extras, including detailed maps, are for paying members.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/photoprism/photoprism",
+  "website": "https://www.photoprism.app",
+  "docs": "https://docs.photoprism.app",
+  "categories": [
+    "photo",
+    "self-hosting"
+  ],
+  "tags": [
+    "photo library",
+    "search",
+    "maps"
+  ],
+  "integrations": [
+    "WebDAV",
+    "OIDC"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27",
+  "licenseNote": "AGPL-3.0. The project adds trademark guidelines for its name and logo."
+}

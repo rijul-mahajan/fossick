@@ -1,0 +1,38 @@
+{
+  "name": "qutebrowser",
+  "tagline": "Browse the web from the keyboard",
+  "overview": "A minimal browser with Vim-style commands for people who would rather not touch the mouse.",
+  "features": [
+    "Keyboard-first navigation",
+    "Link hints",
+    "Python configuration",
+    "Built-in ad blocking"
+  ],
+  "limitations": "No browser extensions, and it takes time to learn.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/qutebrowser/qutebrowser",
+  "website": "https://qutebrowser.org",
+  "docs": "https://qutebrowser.org/doc/help/",
+  "categories": [
+    "browsers"
+  ],
+  "tags": [
+    "browser",
+    "keyboard",
+    "vim"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.qutebrowser.qutebrowser",
+  "brew": "cask:qutebrowser",
+  "added": "2026-12-27"
+}

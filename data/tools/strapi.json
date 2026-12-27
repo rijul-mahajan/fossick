@@ -1,0 +1,40 @@
+{
+  "name": "Strapi Community",
+  "tagline": "A headless CMS with an editor-friendly panel",
+  "overview": "Model content in the browser and Strapi generates the API your site or app needs.",
+  "features": [
+    "Visual content modelling",
+    "REST and GraphQL",
+    "Roles and permissions",
+    "Plugins"
+  ],
+  "limitations": "This listing covers the MIT Community edition. Review workflows, releases and SSO are paid.",
+  "license": "MIT",
+  "repo": "https://github.com/strapi/strapi",
+  "website": "https://strapi.io",
+  "docs": "https://docs.strapi.io",
+  "categories": [
+    "websites",
+    "dev"
+  ],
+  "tags": [
+    "headless cms",
+    "api",
+    "node.js"
+  ],
+  "integrations": [
+    "GraphQL",
+    "API",
+    "S3"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27",
+  "licenseNote": "Community code is MIT. Folders named \"ee\" are commercial and are not covered by this listing."
+}

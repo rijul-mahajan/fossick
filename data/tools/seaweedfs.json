@@ -1,0 +1,42 @@
+{
+  "name": "SeaweedFS",
+  "tagline": "S3-style storage on your own disks",
+  "overview": "A fast distributed store for files small and large, and a sound destination for people leaving MinIO.",
+  "features": [
+    "S3-compatible API",
+    "Scales across servers",
+    "Efficient with small files",
+    "Erasure coding"
+  ],
+  "limitations": "Made for administrators. Some self-repair and management features are in a paid enterprise version.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/seaweedfs/seaweedfs",
+  "website": "https://seaweedfs.com",
+  "docs": "https://github.com/seaweedfs/seaweedfs/wiki",
+  "categories": [
+    "self-hosting",
+    "files"
+  ],
+  "tags": [
+    "object storage",
+    "s3",
+    "distributed"
+  ],
+  "integrations": [
+    "S3",
+    "WebDAV",
+    "Kubernetes"
+  ],
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "seaweedfs",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Plausible Community Edition",
+  "tagline": "Website stats that fit on one screen",
+  "overview": "A calm dashboard of the numbers that matter, collected without cookies or personal data.",
+  "features": [
+    "One-page dashboard",
+    "No cookies",
+    "Goals and campaigns",
+    "Email reports"
+  ],
+  "limitations": "This listing covers the self-hosted Community Edition, which leaves out funnels and some bot filtering.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/plausible/analytics",
+  "website": "https://plausible.io/self-hosted-web-analytics",
+  "docs": "https://github.com/plausible/community-edition",
+  "categories": [
+    "marketing",
+    "data"
+  ],
+  "tags": [
+    "web analytics",
+    "privacy",
+    "statistics"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

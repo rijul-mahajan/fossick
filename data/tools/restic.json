@@ -1,0 +1,42 @@
+{
+  "name": "restic",
+  "tagline": "Backups that are fast, encrypted and testable",
+  "overview": "Back up to a disk, a server or cloud storage, and store each piece of data only once.",
+  "features": [
+    "Always encrypted",
+    "Deduplicated snapshots",
+    "Many storage targets",
+    "Verifies backups"
+  ],
+  "limitations": "Command line only, and you schedule it yourself. Kopia offers a window.",
+  "license": "BSD-2-Clause",
+  "repo": "https://github.com/restic/restic",
+  "website": "https://restic.net",
+  "docs": "https://restic.readthedocs.io",
+  "categories": [
+    "files",
+    "terminal"
+  ],
+  "tags": [
+    "backup",
+    "encryption",
+    "deduplication"
+  ],
+  "integrations": [
+    "S3",
+    "SFTP",
+    "Backblaze B2"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "restic",
+  "added": "2026-12-27"
+}

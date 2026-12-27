@@ -1,0 +1,42 @@
+{
+  "name": "Ghost",
+  "tagline": "Independent publishing with a built-in audience",
+  "overview": "A beautiful editor joined to newsletters and memberships, run by a non-profit that takes no cut of your income.",
+  "features": [
+    "Focused editor",
+    "Email newsletters",
+    "Free and paid memberships",
+    "Themes and custom integrations"
+  ],
+  "limitations": "Self-hosted newsletters need Mailgun, and paid memberships need Stripe.",
+  "license": "MIT",
+  "repo": "https://github.com/TryGhost/Ghost",
+  "website": "https://ghost.org",
+  "docs": "https://docs.ghost.org",
+  "categories": [
+    "websites",
+    "marketing",
+    "writing"
+  ],
+  "tags": [
+    "blog",
+    "newsletter",
+    "publishing",
+    "memberships"
+  ],
+  "integrations": [
+    "Stripe",
+    "ActivityPub",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "pick": true,
+  "added": "2026-12-27"
+}

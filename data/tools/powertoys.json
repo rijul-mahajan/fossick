@@ -1,0 +1,35 @@
+{
+  "name": "PowerToys",
+  "tagline": "Windows, with the missing features added",
+  "overview": "Microsoft's own open-source utilities for arranging windows, renaming files in bulk, picking colours and launching apps.",
+  "features": [
+    "FancyZones window layouts",
+    "Quick launcher",
+    "Bulk rename and image resize",
+    "Text extraction from the screen"
+  ],
+  "limitations": "Windows only, and Windows itself is proprietary.",
+  "license": "MIT",
+  "repo": "https://github.com/microsoft/PowerToys",
+  "website": "https://learn.microsoft.com/windows/powertoys/",
+  "docs": "https://learn.microsoft.com/windows/powertoys/",
+  "categories": [
+    "system",
+    "productivity"
+  ],
+  "tags": [
+    "windows",
+    "launcher",
+    "window manager",
+    "utilities"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

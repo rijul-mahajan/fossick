@@ -1,0 +1,43 @@
+{
+  "name": "Hoppscotch",
+  "tagline": "A lightweight API client in your browser",
+  "overview": "Open a tab and start sending requests. Hoppscotch covers REST, GraphQL, WebSocket and more, with a desktop app and a community edition you can host for your team.",
+  "features": [
+    "REST, GraphQL, WebSocket, SSE and MQTT",
+    "Environments and shared collections",
+    "Installable web app",
+    "Team workspaces when self-hosted"
+  ],
+  "limitations": "Browser security rules can block requests to local or strict APIs until you use the desktop app or an interceptor. Single sign-on through SAML is an enterprise feature.",
+  "license": "MIT",
+  "repo": "https://github.com/hoppscotch/hoppscotch",
+  "website": "https://hoppscotch.io",
+  "docs": "https://docs.hoppscotch.io",
+  "categories": [
+    "dev"
+  ],
+  "tags": [
+    "api client",
+    "rest",
+    "graphql",
+    "websocket"
+  ],
+  "integrations": [
+    "OpenAPI",
+    "OAuth"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "live",
+  "brew": "cask:hoppscotch",
+  "added": "2026-12-27"
+}

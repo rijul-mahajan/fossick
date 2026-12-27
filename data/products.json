@@ -1,0 +1,4958 @@
+[
+ {
+  "slug": "adobe-photoshop",
+  "name": "Adobe Photoshop",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/products/photoshop.html",
+  "category": "photo",
+  "purpose": "Editing photos and creating images in layers",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "moderate",
+  "data": "both",
+  "capabilities": [
+   "Layers and masks",
+   "Adjustment layers",
+   "PSD files",
+   "CMYK for print",
+   "RAW photo editing",
+   "Generative AI tools"
+  ],
+  "alternatives": [
+   {
+    "tool": "gimp",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "partial",
+     "partial",
+     "no"
+    ],
+    "bestFor": "All-round photo editing and retouching without a subscription.",
+    "watchFor": "Different shortcuts, and adjustment layers work as layer filters instead."
+   },
+   {
+    "tool": "krita",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Illustration and painting, with real CMYK support.",
+    "watchFor": "Text handling and photo retouching are weaker."
+   },
+   {
+    "tool": "photocraft",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Photoshop-style menus and shortcuts, on the desktop or in a browser.",
+    "watchFor": "Early alpha. Not ready for important work."
+   }
+  ]
+ },
+ {
+  "slug": "adobe-illustrator",
+  "name": "Adobe Illustrator",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/products/illustrator.html",
+  "category": "illustration",
+  "purpose": "Drawing logos, icons and other vector art",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios"
+  ],
+  "collaboration": "live",
+  "setup": "moderate",
+  "data": "both",
+  "capabilities": [
+   "Precise path editing",
+   "Artboards or pages",
+   "SVG files",
+   "CMYK for print",
+   "Opens AI files",
+   "Editing with others live"
+  ],
+  "alternatives": [
+   {
+    "tool": "inkscape",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Logos, icons and web graphics, with excellent SVG support.",
+    "watchFor": "Print colour control is limited, and complex AI files may not open perfectly."
+   },
+   {
+    "tool": "penpot",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Icons and interface graphics made by a team.",
+    "watchFor": "Not intended for detailed illustration or print."
+   }
+  ]
+ },
+ {
+  "slug": "adobe-lightroom",
+  "name": "Adobe Lightroom",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/products/photoshop-lightroom.html",
+  "category": "photo",
+  "purpose": "Organising and developing photographs",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "both",
+  "capabilities": [
+   "RAW development",
+   "Photo library",
+   "Local masks",
+   "Presets",
+   "Mobile editing",
+   "Cloud sync"
+  ],
+  "alternatives": [
+   {
+    "tool": "darktable",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Photographers who want a full RAW workflow and a library.",
+    "watchFor": "Harder to learn, with no mobile app."
+   },
+   {
+    "tool": "rawtherapee",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Getting the finest detail from a single image.",
+    "watchFor": "No real library."
+   },
+   {
+    "tool": "digikam",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "yes",
+     "partial",
+     "no",
+     "no",
+     "no"
+    ],
+    "bestFor": "Sorting and tagging very large collections.",
+    "watchFor": "Its editor is basic beside its library tools."
+   },
+   {
+    "tool": "rapidraw",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "A simpler, more modern editor.",
+    "watchFor": "Young project with fewer camera profiles and tools."
+   }
+  ]
+ },
+ {
+  "slug": "adobe-premiere-pro",
+  "name": "Adobe Premiere Pro",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/products/premiere.html",
+  "category": "video",
+  "purpose": "Editing video professionally",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos"
+  ],
+  "collaboration": "live",
+  "setup": "technical",
+  "data": "both",
+  "capabilities": [
+   "Multi-track timeline",
+   "Proxy editing",
+   "Colour grading",
+   "Keyframed effects",
+   "Automatic subtitles",
+   "Team projects"
+  ],
+  "alternatives": [
+   {
+    "tool": "kdenlive",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Serious multi-track projects on any operating system.",
+    "watchFor": "Fewer motion graphics tools and no Adobe integration."
+   },
+   {
+    "tool": "shotcut",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "A simpler editor that opens almost any file.",
+    "watchFor": "Basic titles and lighter colour tools."
+   },
+   {
+    "tool": "blender",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Edits that involve 3D or compositing.",
+    "watchFor": "The video editor is only one corner of a very large program."
+   }
+  ]
+ },
+ {
+  "slug": "adobe-after-effects",
+  "name": "Adobe After Effects",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/products/aftereffects.html",
+  "category": "video",
+  "purpose": "Motion graphics and visual effects",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos"
+  ],
+  "collaboration": "none",
+  "setup": "technical",
+  "data": "local",
+  "capabilities": [
+   "Motion graphics",
+   "Node or layer compositing",
+   "3D space",
+   "Motion tracking",
+   "Template marketplace"
+  ],
+  "alternatives": [
+   {
+    "tool": "blender",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Visual effects, tracking and 3D titles.",
+    "watchFor": "Works very differently, and simple text animation takes longer."
+   },
+   {
+    "tool": "synfig",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "partial",
+     "no",
+     "no",
+     "no"
+    ],
+    "bestFor": "Vector character and shape animation.",
+    "watchFor": "No tracking or video effects to speak of."
+   }
+  ]
+ },
+ {
+  "slug": "adobe-indesign",
+  "name": "Adobe InDesign",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/products/indesign.html",
+  "category": "writing",
+  "purpose": "Laying out books, magazines and brochures",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos"
+  ],
+  "collaboration": "files",
+  "setup": "technical",
+  "data": "local",
+  "capabilities": [
+   "Master pages",
+   "CMYK and spot colour",
+   "Paragraph styles",
+   "Press-ready PDF",
+   "Opens INDD files"
+  ],
+  "alternatives": [
+   {
+    "tool": "scribus",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Posters, magazines and books for professional print.",
+    "watchFor": "Older interface, and long documents take more manual work."
+   },
+   {
+    "tool": "typst",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Reports, papers and books written as text.",
+    "watchFor": "You write markup and do not drag frames."
+   }
+  ]
+ },
+ {
+  "slug": "adobe-acrobat",
+  "name": "Adobe Acrobat Pro",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/acrobat.html",
+  "category": "productivity",
+  "purpose": "Editing, combining and signing PDFs",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "both",
+  "capabilities": [
+   "Merge and split",
+   "Edit existing text",
+   "Fill in forms",
+   "Convert to PDF",
+   "Collect signatures",
+   "Annotations"
+  ],
+  "alternatives": [
+   {
+    "tool": "bentopdf",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Everyday PDF jobs in a browser, with no uploads.",
+    "watchFor": "Heavy text editing and large files are a struggle."
+   },
+   {
+    "tool": "pdfsam",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "no",
+     "no",
+     "no",
+     "no",
+     "no"
+    ],
+    "bestFor": "Merging and splitting offline.",
+    "watchFor": "Does only page-level work."
+   },
+   {
+    "tool": "docuseal",
+    "fit": "partial",
+    "capabilities": [
+     "no",
+     "no",
+     "yes",
+     "partial",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Sending documents for legally meaningful signatures.",
+    "watchFor": "A signing tool, not a PDF editor."
+   },
+   {
+    "tool": "libreoffice",
+    "fit": "partial",
+    "capabilities": [
+     "no",
+     "partial",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Creating PDFs and editing simple ones.",
+    "watchFor": "Editing complex PDF pages often breaks the layout."
+   }
+  ]
+ },
+ {
+  "slug": "adobe-audition",
+  "name": "Adobe Audition",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/products/audition.html",
+  "category": "audio",
+  "purpose": "Recording, repairing and mixing sound",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos"
+  ],
+  "collaboration": "none",
+  "setup": "moderate",
+  "data": "local",
+  "capabilities": [
+   "Multi-track mixing",
+   "Noise reduction",
+   "Spectral editing",
+   "Plugin effects",
+   "Video soundtrack"
+  ],
+  "alternatives": [
+   {
+    "tool": "audacity",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Podcasts, interviews and quick repairs.",
+    "watchFor": "Mixing tools are simpler."
+   },
+   {
+    "tool": "ardour",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Full mixing sessions and film sound.",
+    "watchFor": "Steeper to learn, with noise tools coming from plugins."
+   }
+  ]
+ },
+ {
+  "slug": "adobe-substance",
+  "name": "Adobe Substance 3D",
+  "maker": "Adobe",
+  "website": "https://www.adobe.com/products/substance3d.html",
+  "category": "3d",
+  "purpose": "Creating textures and materials for 3D",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "collaboration": "none",
+  "setup": "technical",
+  "data": "local",
+  "capabilities": [
+   "Node-based materials",
+   "Painting on models",
+   "Game engine export",
+   "Large material library"
+  ],
+  "alternatives": [
+   {
+    "tool": "material-maker",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Procedural materials for games.",
+    "watchFor": "A smaller library and fewer painting tools."
+   },
+   {
+    "tool": "blender",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Texturing inside your 3D scene.",
+    "watchFor": "Procedural materials need baking before other apps can use them."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-365",
+  "name": "Microsoft 365",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365",
+  "category": "productivity",
+  "purpose": "Documents, spreadsheets and presentations",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "both",
+  "capabilities": [
+   "Word processing",
+   "Spreadsheets",
+   "Presentations",
+   "Editing together live",
+   "Runs macros",
+   "Mobile apps"
+  ],
+  "alternatives": [
+   {
+    "tool": "libreoffice",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Offline office work of every kind.",
+    "watchFor": "No live co-editing, and some Office layouts shift."
+   },
+   {
+    "tool": "onlyoffice",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "partial",
+     "partial"
+    ],
+    "bestFor": "Sharing many files with Microsoft Office users.",
+    "watchFor": "Live co-editing needs a server."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-word",
+  "name": "Microsoft Word",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365/word",
+  "category": "writing",
+  "purpose": "Writing and formatting documents",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "both",
+  "capabilities": [
+   "DOCX files",
+   "Track changes",
+   "Citations",
+   "Mail merge",
+   "Editing together live"
+  ],
+  "alternatives": [
+   {
+    "tool": "libreoffice",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Letters, reports and long documents.",
+    "watchFor": "Complex templates may need small fixes."
+   },
+   {
+    "tool": "onlyoffice",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "The closest match for Word layouts.",
+    "watchFor": "Fewer advanced document tools."
+   },
+   {
+    "tool": "typst",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "no",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Technical papers with precise typesetting.",
+    "watchFor": "You write markup, not a visual page."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-excel",
+  "name": "Microsoft Excel",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365/excel",
+  "category": "productivity",
+  "purpose": "Calculations, tables and charts",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "both",
+  "capabilities": [
+   "Formulas",
+   "Pivot tables",
+   "Charts",
+   "VBA macros",
+   "Editing together live",
+   "Python in cells"
+  ],
+  "alternatives": [
+   {
+    "tool": "libreoffice",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "partial"
+    ],
+    "bestFor": "Full-strength spreadsheets offline.",
+    "watchFor": "Some macros and newer functions behave differently."
+   },
+   {
+    "tool": "onlyoffice",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Opening Excel files with their layout intact.",
+    "watchFor": "Slower with very large sheets, and VBA does not run."
+   },
+   {
+    "tool": "grist",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Shared data that has outgrown a spreadsheet.",
+    "watchFor": "It works on columns, not free-form cells."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-teams",
+  "name": "Microsoft Teams",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-teams",
+  "category": "communication",
+  "purpose": "Work chat and video meetings",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Channels",
+   "Video meetings",
+   "File sharing",
+   "Guest access",
+   "End-to-end encryption"
+  ],
+  "alternatives": [
+   {
+    "tool": "element",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Encrypted chat and calls between organisations.",
+    "watchFor": "Office file editing is not included."
+   },
+   {
+    "tool": "nextcloud",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Chat, calls, files and calendars together on your own server.",
+    "watchFor": "You need to run or rent a server."
+   },
+   {
+    "tool": "zulip",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Organised written discussion.",
+    "watchFor": "Calls open in Jitsi or another service."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-project",
+  "name": "Microsoft Project",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365/project/project-management-software",
+  "category": "projects",
+  "purpose": "Planning schedules and resources",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "web"
+  ],
+  "collaboration": "live",
+  "setup": "technical",
+  "data": "both",
+  "capabilities": [
+   "Gantt charts",
+   "Task dependencies",
+   "Time tracking",
+   "Cost tracking",
+   "Resource levelling"
+  ],
+  "alternatives": [
+   {
+    "tool": "openproject",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Formal project plans shared by a team.",
+    "watchFor": "Automatic resource levelling is limited."
+   },
+   {
+    "tool": "vikunja",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "no",
+     "no",
+     "no"
+    ],
+    "bestFor": "Light planning with a timeline view.",
+    "watchFor": "No budgets or resources."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-access",
+  "name": "Microsoft Access",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365/access",
+  "category": "databases",
+  "purpose": "Small databases with forms",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows"
+  ],
+  "collaboration": "files",
+  "setup": "moderate",
+  "data": "local",
+  "capabilities": [
+   "Tables and relations",
+   "Forms",
+   "Reports",
+   "Runs without a server",
+   "Web access"
+  ],
+  "alternatives": [
+   {
+    "tool": "baserow",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Shared team databases in the browser.",
+    "watchFor": "It cannot open Access files."
+   },
+   {
+    "tool": "grist",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Linked data with formulas and access rules.",
+    "watchFor": "Forms are simpler."
+   },
+   {
+    "tool": "libreoffice",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "A local database with forms and reports.",
+    "watchFor": "Its Base module gets less attention than the others."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-onenote",
+  "name": "Microsoft OneNote",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365/onenote",
+  "category": "notes",
+  "purpose": "Free-form digital notebooks",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Typed notes",
+   "Handwriting",
+   "Sync between devices",
+   "Search",
+   "Shared notebooks"
+  ],
+  "alternatives": [
+   {
+    "tool": "joplin",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Typed notes on every device, encrypted.",
+    "watchFor": "No free-form page or deep pen support."
+   },
+   {
+    "tool": "xournalpp",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "yes",
+     "no",
+     "no",
+     "no"
+    ],
+    "bestFor": "Handwriting and marking up PDFs.",
+    "watchFor": "No sync or search built in."
+   },
+   {
+    "tool": "trilium",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Large, structured personal notebooks.",
+    "watchFor": "No official phone app."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-visio",
+  "name": "Microsoft Visio",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365/visio",
+  "category": "design",
+  "purpose": "Drawing flowcharts and diagrams",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "web"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "both",
+  "capabilities": [
+   "Flowcharts",
+   "Network and UML shapes",
+   "Opens VSDX files",
+   "Links to live data",
+   "Works offline"
+  ],
+  "alternatives": [
+   {
+    "tool": "drawio",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Nearly any business or technical diagram.",
+    "watchFor": "Data-linked diagrams are limited."
+   },
+   {
+    "tool": "excalidraw",
+    "fit": "different",
+    "capabilities": [
+     "partial",
+     "partial",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Quick sketches while explaining an idea.",
+    "watchFor": "Not meant for formal diagrams."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-outlook",
+  "name": "Microsoft Outlook",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365/outlook",
+  "category": "communication",
+  "purpose": "Email and calendar",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "both",
+  "capabilities": [
+   "Several accounts",
+   "Calendar",
+   "Contacts",
+   "Rules and filters",
+   "Exchange support",
+   "Encrypted email"
+  ],
+  "alternatives": [
+   {
+    "tool": "thunderbird",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Handling many accounts in one desktop app.",
+    "watchFor": "Exchange support is recent and still growing."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-windows",
+  "name": "Microsoft Windows",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/windows",
+  "category": "system",
+  "purpose": "Running your computer",
+  "pricing": "Pre-installed or one-off purchase",
+  "platforms": [
+   "windows"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "both",
+  "capabilities": [
+   "Runs Windows programs",
+   "Runs on older PCs",
+   "No forced account",
+   "No adverts",
+   "Works with most games",
+   "Free upgrades"
+  ],
+  "alternatives": [
+   {
+    "tool": "linux-mint",
+    "fit": "close",
+    "capabilities": [
+     "partial",
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "A gentle switch, and new life for older machines.",
+    "watchFor": "Some Windows programs and anti-cheat games won't run."
+   },
+   {
+    "tool": "debian",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Stability on desktops and servers.",
+    "watchFor": "Less polished for newcomers."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-onedrive",
+  "name": "Microsoft OneDrive",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365/onedrive",
+  "category": "files",
+  "purpose": "Storing and syncing files online",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Sync between devices",
+   "Share by link",
+   "Phone apps",
+   "Online document editing",
+   "Client-side encryption"
+  ],
+  "alternatives": [
+   {
+    "tool": "nextcloud",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "A complete private cloud.",
+    "watchFor": "You need to run or rent a server."
+   },
+   {
+    "tool": "syncthing",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "no",
+     "partial",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Syncing your own devices directly.",
+    "watchFor": "No web access or share links."
+   },
+   {
+    "tool": "seafile",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Fast syncing of very large libraries.",
+    "watchFor": "Files are stored in a special format on the server."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-power-bi",
+  "name": "Microsoft Power BI",
+  "maker": "Microsoft",
+  "website": "https://www.microsoft.com/power-platform/products/power-bi",
+  "category": "data",
+  "purpose": "Business dashboards and reports",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "moderate",
+  "data": "vendor",
+  "capabilities": [
+   "Drag-and-drop charts",
+   "Many data sources",
+   "Data modelling",
+   "Scheduled reports",
+   "Self-hosting"
+  ],
+  "alternatives": [
+   {
+    "tool": "metabase",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Letting a whole team answer its own questions.",
+    "watchFor": "Lighter data modelling."
+   },
+   {
+    "tool": "superset",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Large-scale dashboards for technical teams.",
+    "watchFor": "Harder to set up."
+   }
+  ]
+ },
+ {
+  "slug": "google-workspace",
+  "name": "Google Workspace",
+  "maker": "Google",
+  "website": "https://workspace.google.com",
+  "category": "productivity",
+  "purpose": "Email, files and documents for teams",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "File storage",
+   "Editing documents together",
+   "Calendar",
+   "Email hosting",
+   "Video meetings",
+   "Admin controls"
+  ],
+  "alternatives": [
+   {
+    "tool": "nextcloud",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "One private home for files, calendars and calls.",
+    "watchFor": "Document editing needs an extra office server, and mail hosting is separate."
+   }
+  ]
+ },
+ {
+  "slug": "google-photos",
+  "name": "Google Photos",
+  "maker": "Google",
+  "website": "https://photos.google.com",
+  "category": "photo",
+  "purpose": "Backing up and searching photos",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Automatic phone backup",
+   "Search by content",
+   "Face grouping",
+   "Shared albums",
+   "Memories",
+   "No server needed"
+  ],
+  "alternatives": [
+   {
+    "tool": "immich",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "The closest match, on your own server.",
+    "watchFor": "You must run it and keep backups."
+   },
+   {
+    "tool": "photoprism",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "no"
+    ],
+    "bestFor": "Browsing a large archive in a browser.",
+    "watchFor": "Phone backup uses other apps."
+   }
+  ]
+ },
+ {
+  "slug": "google-drive",
+  "name": "Google Drive",
+  "maker": "Google",
+  "website": "https://www.google.com/drive/",
+  "category": "files",
+  "purpose": "Storing and sharing files online",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Sync between devices",
+   "Share by link",
+   "Editing documents together",
+   "Phone apps",
+   "Client-side encryption"
+  ],
+  "alternatives": [
+   {
+    "tool": "nextcloud",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Files, sharing and editing on your own terms.",
+    "watchFor": "You need to run or rent a server."
+   },
+   {
+    "tool": "syncthing",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "no",
+     "no",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Private syncing with no server at all.",
+    "watchFor": "No sharing by link."
+   },
+   {
+    "tool": "cryptomator",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "no",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Staying on Google Drive while hiding files from Google.",
+    "watchFor": "It protects cloud storage but does not replace it."
+   }
+  ]
+ },
+ {
+  "slug": "google-analytics",
+  "name": "Google Analytics",
+  "maker": "Google",
+  "website": "https://marketingplatform.google.com/about/analytics/",
+  "category": "marketing",
+  "purpose": "Measuring website visitors",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web"
+  ],
+  "collaboration": "files",
+  "setup": "moderate",
+  "data": "vendor",
+  "capabilities": [
+   "Traffic sources",
+   "Event tracking",
+   "Funnels",
+   "Advertising attribution",
+   "Works without cookies",
+   "You own the data"
+  ],
+  "alternatives": [
+   {
+    "tool": "umami",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Clear numbers in minutes.",
+    "watchFor": "Less detail for advertisers."
+   },
+   {
+    "tool": "matomo",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Organisations that need depth and control.",
+    "watchFor": "Funnels are a paid plugin, and it takes more upkeep."
+   },
+   {
+    "tool": "plausible",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "One tidy page of essentials.",
+    "watchFor": "The self-hosted edition leaves out funnels."
+   }
+  ]
+ },
+ {
+  "slug": "google-maps",
+  "name": "Google Maps",
+  "maker": "Google",
+  "website": "https://www.google.com/maps",
+  "category": "mobile",
+  "purpose": "Finding places and directions",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Driving directions",
+   "Walking and cycling",
+   "Works offline",
+   "Live traffic",
+   "Business reviews",
+   "No tracking"
+  ],
+  "alternatives": [
+   {
+    "tool": "organic-maps",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Travel, hiking and patchy signal.",
+    "watchFor": "No live traffic or reviews."
+   },
+   {
+    "tool": "comaps",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "The same strengths under community governance.",
+    "watchFor": "Smaller, younger project."
+   }
+  ]
+ },
+ {
+  "slug": "google-chrome",
+  "name": "Google Chrome",
+  "maker": "Google",
+  "website": "https://www.google.com/chrome/",
+  "category": "browsers",
+  "purpose": "Browsing the web",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "ios",
+   "android"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Extensions",
+   "Sync between devices",
+   "Blocks trackers by default",
+   "Full ad blockers",
+   "Phone apps",
+   "Casting to TVs"
+  ],
+  "alternatives": [
+   {
+    "tool": "firefox",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "The best all-round replacement.",
+    "watchFor": "A few sites are tested only in Chrome."
+   },
+   {
+    "tool": "zen-browser",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Tidy vertical tabs and workspaces.",
+    "watchFor": "No phone app of its own, though it syncs with Firefox."
+   },
+   {
+    "tool": "librewolf",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Strong privacy from the first launch.",
+    "watchFor": "Strict settings can break sites."
+   },
+   {
+    "tool": "helium",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "no",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Chrome extensions without Google.",
+    "watchFor": "New, with a small team."
+   }
+  ]
+ },
+ {
+  "slug": "chatgpt",
+  "name": "ChatGPT",
+  "maker": "OpenAI",
+  "website": "https://chatgpt.com",
+  "category": "local-llms",
+  "purpose": "Chatting with an AI model",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Conversation",
+   "Works offline",
+   "Chats stay with you",
+   "Chat with files",
+   "Image generation",
+   "Phone apps"
+  ],
+  "alternatives": [
+   {
+    "tool": "jan",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "no"
+    ],
+    "bestFor": "A private assistant on one computer.",
+    "watchFor": "Local models are less capable than the largest hosted ones."
+   },
+   {
+    "tool": "librechat",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "partial",
+     "partial"
+    ],
+    "bestFor": "A ChatGPT-style site for a family or team.",
+    "watchFor": "You supply models or pay for API use."
+   },
+   {
+    "tool": "ollama",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "no"
+    ],
+    "bestFor": "A local engine that other apps can use.",
+    "watchFor": "Its own app is basic."
+   },
+   {
+    "tool": "anythingllm",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Questions about your own documents.",
+    "watchFor": "Answer quality depends on the model you choose."
+   }
+  ]
+ },
+ {
+  "slug": "github-copilot",
+  "name": "GitHub Copilot",
+  "maker": "GitHub",
+  "website": "https://github.com/features/copilot",
+  "category": "dev",
+  "purpose": "AI help while coding",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Edits several files",
+   "Works in the terminal",
+   "Choice of model",
+   "Works with local models",
+   "Inline completions"
+  ],
+  "alternatives": [
+   {
+    "tool": "opencode",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Agent-style work with any model.",
+    "watchFor": "No inline completions, and hosted models cost money."
+   },
+   {
+    "tool": "zed",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "An editor with assistance built in.",
+    "watchFor": "You need to switch editors."
+   }
+  ]
+ },
+ {
+  "slug": "midjourney",
+  "name": "Midjourney",
+  "maker": "Midjourney",
+  "website": "https://www.midjourney.com",
+  "category": "ai",
+  "purpose": "Generating images from text",
+  "pricing": "Subscription",
+  "platforms": [
+   "web"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Text to image",
+   "Edit parts of an image",
+   "Runs on your computer",
+   "No usage limits",
+   "Good results without setup"
+  ],
+  "alternatives": [
+   {
+    "tool": "comfyui",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Total control over every step.",
+    "watchFor": "Needs a strong GPU and patience."
+   },
+   {
+    "tool": "invokeai",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "A friendlier canvas for artists.",
+    "watchFor": "Still needs a capable GPU and a model download."
+   }
+  ]
+ },
+ {
+  "slug": "elevenlabs",
+  "name": "ElevenLabs",
+  "maker": "ElevenLabs",
+  "website": "https://elevenlabs.io",
+  "category": "ai",
+  "purpose": "Generating speech",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Text to speech",
+   "Voice cloning",
+   "Many languages",
+   "Runs offline",
+   "Dubbing"
+  ],
+  "alternatives": [
+   {
+    "tool": "voicebox",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Private voice work on your own machine.",
+    "watchFor": "Needs a decent computer, and quality varies by model."
+   }
+  ]
+ },
+ {
+  "slug": "grammarly",
+  "name": "Grammarly",
+  "maker": "Superhuman",
+  "website": "https://www.grammarly.com",
+  "category": "writing",
+  "purpose": "Checking grammar and style",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Grammar and spelling",
+   "Works in the browser",
+   "Text stays private",
+   "Many languages",
+   "Rewrites with AI"
+  ],
+  "alternatives": [
+   {
+    "tool": "harper",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Fast, private English checking.",
+    "watchFor": "English only, with fewer style suggestions."
+   },
+   {
+    "tool": "languagetool",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Checking many languages on your own server.",
+    "watchFor": "The official browser add-ons are not open source."
+   }
+  ]
+ },
+ {
+  "slug": "otter-ai",
+  "name": "Otter.ai",
+  "maker": "Otter.ai",
+  "website": "https://otter.ai",
+  "category": "ai",
+  "purpose": "Transcribing speech",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Transcribes recordings",
+   "Live dictation",
+   "Runs offline",
+   "Many languages",
+   "Meeting summaries"
+  ],
+  "alternatives": [
+   {
+    "tool": "whisper-cpp",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Accurate transcripts of recordings.",
+    "watchFor": "A command-line tool with no meeting features."
+   },
+   {
+    "tool": "handy",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Dictating into any app.",
+    "watchFor": "Made for dictation, not for meetings."
+   }
+  ]
+ },
+ {
+  "slug": "notion",
+  "name": "Notion",
+  "maker": "Notion Labs",
+  "website": "https://www.notion.com",
+  "category": "notes",
+  "purpose": "Notes, documents and databases in one place",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Pages and blocks",
+   "Databases and boards",
+   "Editing together live",
+   "Works offline",
+   "Phone apps",
+   "Public pages"
+  ],
+  "alternatives": [
+   {
+    "tool": "docmost",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "no",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "A shared team wiki you host.",
+    "watchFor": "Databases are lighter, and it needs a connection."
+   },
+   {
+    "tool": "appflowy",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "A Notion-style workspace on one computer.",
+    "watchFor": "Open-source use is local. The sync server is commercial."
+   },
+   {
+    "tool": "siyuan",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Block-based personal knowledge.",
+    "watchFor": "Made for one person, and some sync options are paid."
+   },
+   {
+    "tool": "trilium",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "no",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "A deep personal knowledge base.",
+    "watchFor": "No official phone app and no co-editing."
+   }
+  ]
+ },
+ {
+  "slug": "evernote",
+  "name": "Evernote",
+  "maker": "Bending Spoons",
+  "website": "https://evernote.com",
+  "category": "notes",
+  "purpose": "Collecting notes and clippings",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Notes and notebooks",
+   "Web clipper",
+   "Sync between devices",
+   "Searches scanned text",
+   "Imports Evernote files"
+  ],
+  "alternatives": [
+   {
+    "tool": "joplin",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "The most natural move from Evernote.",
+    "watchFor": "You choose and set up a sync service."
+   },
+   {
+    "tool": "trilium",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "A growing personal archive.",
+    "watchFor": "No official phone app."
+   }
+  ]
+ },
+ {
+  "slug": "obsidian",
+  "name": "Obsidian",
+  "maker": "Dynalist",
+  "website": "https://obsidian.md",
+  "category": "notes",
+  "purpose": "Linked notes in local files",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "ios",
+   "android"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "local",
+  "capabilities": [
+   "Local Markdown files",
+   "Links and backlinks",
+   "Graph view",
+   "Plugins",
+   "Phone apps"
+  ],
+  "alternatives": [
+   {
+    "tool": "logseq",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Thinking in outlines and daily journals.",
+    "watchFor": "Everything is a bullet list."
+   },
+   {
+    "tool": "joplin",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "partial",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Straightforward notes with reliable sync.",
+    "watchFor": "Notes live in a database, and links are simpler."
+   },
+   {
+    "tool": "zettlr",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Academic writing with citations.",
+    "watchFor": "Desktop only."
+   }
+  ]
+ },
+ {
+  "slug": "confluence",
+  "name": "Confluence",
+  "maker": "Atlassian",
+  "website": "https://www.atlassian.com/software/confluence",
+  "category": "notes",
+  "purpose": "Team documentation",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "moderate",
+  "data": "vendor",
+  "capabilities": [
+   "Page hierarchy",
+   "Editing together live",
+   "Permissions",
+   "Page history",
+   "Diagrams",
+   "Self-hosting"
+  ],
+  "alternatives": [
+   {
+    "tool": "bookstack",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Documentation anyone can follow.",
+    "watchFor": "No simultaneous editing."
+   },
+   {
+    "tool": "docmost",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "A modern shared editor.",
+    "watchFor": "Younger, with some features for paying customers."
+   }
+  ]
+ },
+ {
+  "slug": "figma",
+  "name": "Figma",
+  "maker": "Figma",
+  "website": "https://www.figma.com",
+  "category": "design",
+  "purpose": "Designing interfaces together",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "moderate",
+  "data": "vendor",
+  "capabilities": [
+   "Editing together live",
+   "Components and variants",
+   "Prototypes",
+   "Developer handoff",
+   "Works offline",
+   "Large plugin library"
+  ],
+  "alternatives": [
+   {
+    "tool": "penpot",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "partial"
+    ],
+    "bestFor": "Product teams that want open files and self-hosting.",
+    "watchFor": "Slower with huge files, and there are fewer plugins."
+   }
+  ]
+ },
+ {
+  "slug": "canva",
+  "name": "Canva",
+  "maker": "Canva",
+  "website": "https://www.canva.com",
+  "category": "design",
+  "purpose": "Quick graphics and presentations",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Ready-made templates",
+   "Drag and drop",
+   "Stock photos",
+   "Print designs",
+   "Editing together live"
+  ],
+  "alternatives": [
+   {
+    "tool": "penpot",
+    "fit": "different",
+    "capabilities": [
+     "partial",
+     "yes",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Teams making reusable layouts.",
+    "watchFor": "Few templates and no stock library."
+   },
+   {
+    "tool": "inkscape",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "partial",
+     "no",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Original logos, posters and graphics.",
+    "watchFor": "You start from a blank page."
+   },
+   {
+    "tool": "scribus",
+    "fit": "different",
+    "capabilities": [
+     "partial",
+     "partial",
+     "no",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Printed flyers and brochures.",
+    "watchFor": "More technical, with few templates."
+   }
+  ]
+ },
+ {
+  "slug": "miro",
+  "name": "Miro",
+  "maker": "Miro",
+  "website": "https://miro.com",
+  "category": "design",
+  "purpose": "Online whiteboards",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Infinite canvas",
+   "Editing together live",
+   "Works without an account",
+   "Workshop templates",
+   "Voting and timers"
+  ],
+  "alternatives": [
+   {
+    "tool": "excalidraw",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Sketching ideas together in seconds.",
+    "watchFor": "No workshop tools."
+   },
+   {
+    "tool": "penpot",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "no"
+    ],
+    "bestFor": "Whiteboarding beside design work.",
+    "watchFor": "Made for design, not workshops."
+   }
+  ]
+ },
+ {
+  "slug": "slack",
+  "name": "Slack",
+  "maker": "Salesforce",
+  "website": "https://slack.com",
+  "category": "communication",
+  "purpose": "Team chat",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Channels and threads",
+   "Full message history",
+   "Calls",
+   "Many integrations",
+   "Chats with other companies",
+   "Self-hosting"
+  ],
+  "alternatives": [
+   {
+    "tool": "zulip",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Busy teams that lose track of conversations.",
+    "watchFor": "Topics take some getting used to."
+   },
+   {
+    "tool": "element",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Encrypted chat across organisations.",
+    "watchFor": "Fewer business integrations."
+   }
+  ]
+ },
+ {
+  "slug": "discord",
+  "name": "Discord",
+  "maker": "Discord",
+  "website": "https://discord.com",
+  "category": "communication",
+  "purpose": "Community chat and voice",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Servers and channels",
+   "Voice rooms",
+   "Screen sharing",
+   "Bots",
+   "Self-hosting",
+   "End-to-end encryption"
+  ],
+  "alternatives": [
+   {
+    "tool": "stoat",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "partial",
+     "partial",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "The most familiar layout.",
+    "watchFor": "Smaller, with voice features still growing."
+   },
+   {
+    "tool": "element",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Communities that care about privacy.",
+    "watchFor": "Setup and moderation feel more technical."
+   },
+   {
+    "tool": "mumble",
+    "fit": "different",
+    "capabilities": [
+     "partial",
+     "yes",
+     "no",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Low-delay voice for gaming.",
+    "watchFor": "Voice only, with minimal chat."
+   }
+  ]
+ },
+ {
+  "slug": "zoom",
+  "name": "Zoom",
+  "maker": "Zoom",
+  "website": "https://www.zoom.com",
+  "category": "communication",
+  "purpose": "Video meetings",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Join from a browser",
+   "Screen sharing",
+   "Breakout rooms",
+   "Recording",
+   "No time limit",
+   "Self-hosting"
+  ],
+  "alternatives": [
+   {
+    "tool": "jitsi-meet",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Quick meetings with no installation.",
+    "watchFor": "Big meetings need a strong server, and recording needs setup."
+   },
+   {
+    "tool": "bigbluebutton",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Teaching and training.",
+    "watchFor": "Needs its own server."
+   }
+  ]
+ },
+ {
+  "slug": "whatsapp",
+  "name": "WhatsApp",
+  "maker": "Meta",
+  "website": "https://www.whatsapp.com",
+  "category": "communication",
+  "purpose": "Private messaging",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "End-to-end encryption",
+   "Voice and video calls",
+   "Group chats",
+   "Little data collected",
+   "No phone number needed"
+  ],
+  "alternatives": [
+   {
+    "tool": "signal",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "The simplest private switch.",
+    "watchFor": "Friends must join too, and it needs a phone number."
+   },
+   {
+    "tool": "element",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Messaging without a phone number.",
+    "watchFor": "More to learn."
+   },
+   {
+    "tool": "jami",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Contact without any company in between.",
+    "watchFor": "Both people usually need to be online."
+   }
+  ]
+ },
+ {
+  "slug": "x-twitter",
+  "name": "X (Twitter)",
+  "maker": "X Corp.",
+  "website": "https://x.com",
+  "category": "communication",
+  "purpose": "Short public posts",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Short posts",
+   "Chronological by default",
+   "No adverts",
+   "Take followers with you",
+   "Large mainstream audience"
+  ],
+  "alternatives": [
+   {
+    "tool": "mastodon",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "A calmer timeline run by communities.",
+    "watchFor": "Smaller audience, and you must pick a server."
+   }
+  ]
+ },
+ {
+  "slug": "trello",
+  "name": "Trello",
+  "maker": "Atlassian",
+  "website": "https://trello.com",
+  "category": "projects",
+  "purpose": "Kanban boards",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Boards and cards",
+   "Checklists",
+   "Automation rules",
+   "Calendar view",
+   "Phone apps",
+   "Imports from Trello"
+  ],
+  "alternatives": [
+   {
+    "tool": "wekan",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Trello-style boards on your own server.",
+    "watchFor": "Plainer, with no phone app."
+   },
+   {
+    "tool": "vikunja",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "partial",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Tasks as lists, boards or a timeline.",
+    "watchFor": "Less automation."
+   },
+   {
+    "tool": "kanboard",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "no"
+    ],
+    "bestFor": "A small, fast board.",
+    "watchFor": "In maintenance mode and visually plain."
+   }
+  ]
+ },
+ {
+  "slug": "asana",
+  "name": "Asana",
+  "maker": "Asana",
+  "website": "https://asana.com",
+  "category": "projects",
+  "purpose": "Managing team tasks",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "moderate",
+  "data": "vendor",
+  "capabilities": [
+   "Lists, boards and timelines",
+   "Goals",
+   "Workload planning",
+   "Automation",
+   "Self-hosting"
+  ],
+  "alternatives": [
+   {
+    "tool": "openproject",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Structured projects with budgets.",
+    "watchFor": "Heavier interface."
+   },
+   {
+    "tool": "leantime",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Small teams that find project tools overwhelming.",
+    "watchFor": "Fewer features at scale."
+   },
+   {
+    "tool": "vikunja",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "no",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Simple shared tasks.",
+    "watchFor": "No goals or workload tools."
+   }
+  ]
+ },
+ {
+  "slug": "jira",
+  "name": "Jira",
+  "maker": "Atlassian",
+  "website": "https://www.atlassian.com/software/jira",
+  "category": "projects",
+  "purpose": "Tracking software work",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "macos",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "technical",
+  "data": "vendor",
+  "capabilities": [
+   "Sprints and backlogs",
+   "Custom workflows",
+   "Roadmaps",
+   "Reports",
+   "Self-hosting"
+  ],
+  "alternatives": [
+   {
+    "tool": "plane",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "A faster, cleaner tracker for product teams.",
+    "watchFor": "Advanced workflow controls are paid."
+   },
+   {
+    "tool": "openproject",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Agile and classic planning together.",
+    "watchFor": "Takes time to configure."
+   },
+   {
+    "tool": "taiga",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Small Scrum teams.",
+    "watchFor": "Development has slowed."
+   }
+  ]
+ },
+ {
+  "slug": "todoist",
+  "name": "Todoist",
+  "maker": "Doist",
+  "website": "https://www.todoist.com",
+  "category": "productivity",
+  "purpose": "Personal to-do lists",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Quick natural-language entry",
+   "Reminders",
+   "Shared lists",
+   "Phone apps",
+   "Works offline"
+  ],
+  "alternatives": [
+   {
+    "tool": "vikunja",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Shared and personal tasks you host.",
+    "watchFor": "Phone apps are less polished."
+   },
+   {
+    "tool": "super-productivity",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "yes",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Focus and time tracking.",
+    "watchFor": "For one person."
+   },
+   {
+    "tool": "tasks-org",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "yes",
+     "partial",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "A fast Android list with location reminders.",
+    "watchFor": "Android only."
+   }
+  ]
+ },
+ {
+  "slug": "calendly",
+  "name": "Calendly",
+  "maker": "Calendly",
+  "website": "https://calendly.com",
+  "category": "productivity",
+  "purpose": "Letting people book your time",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Booking page",
+   "Calendar connection",
+   "Team scheduling",
+   "Payments",
+   "No server needed"
+  ],
+  "alternatives": [
+   {
+    "tool": "cal-diy",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "partial",
+     "no"
+    ],
+    "bestFor": "A modern booking page for individuals.",
+    "watchFor": "Team features were removed, and you host it."
+   },
+   {
+    "tool": "easyappointments",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Clinics, salons and other local services.",
+    "watchFor": "Plainer pages, and no payments."
+   }
+  ]
+ },
+ {
+  "slug": "docusign",
+  "name": "Docusign",
+  "maker": "Docusign",
+  "website": "https://www.docusign.com",
+  "category": "business",
+  "purpose": "Signing documents online",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Send for signature",
+   "Templates",
+   "Audit trail",
+   "API",
+   "Identity checks"
+  ],
+  "alternatives": [
+   {
+    "tool": "docuseal",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Everyday agreements and forms.",
+    "watchFor": "Check local rules for regulated signatures."
+   },
+   {
+    "tool": "documenso",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Adding signing to your own product.",
+    "watchFor": "Self-hosting needs a certificate."
+   }
+  ]
+ },
+ {
+  "slug": "salesforce",
+  "name": "Salesforce",
+  "maker": "Salesforce",
+  "website": "https://www.salesforce.com",
+  "category": "business",
+  "purpose": "Managing customers and sales",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "technical",
+  "data": "vendor",
+  "capabilities": [
+   "Contacts and deals",
+   "Custom objects",
+   "Workflow automation",
+   "Reports",
+   "Large app marketplace",
+   "Self-hosting"
+  ],
+  "alternatives": [
+   {
+    "tool": "twenty",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "yes"
+    ],
+    "bestFor": "A modern CRM for growing teams.",
+    "watchFor": "Far fewer add-ons and reports."
+   },
+   {
+    "tool": "espocrm",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Small teams that want quick setup.",
+    "watchFor": "Advanced workflows are a paid extension."
+   },
+   {
+    "tool": "odoo",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "partial",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Sales linked with stock and invoices.",
+    "watchFor": "Some modules are Enterprise only."
+   }
+  ]
+ },
+ {
+  "slug": "quickbooks",
+  "name": "QuickBooks",
+  "maker": "Intuit",
+  "website": "https://quickbooks.intuit.com",
+  "category": "finance",
+  "purpose": "Small business accounting",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "moderate",
+  "data": "vendor",
+  "capabilities": [
+   "Double-entry books",
+   "Invoices",
+   "Bank feeds",
+   "Payroll",
+   "Several users"
+  ],
+  "alternatives": [
+   {
+    "tool": "gnucash",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "no"
+    ],
+    "bestFor": "Solid local bookkeeping.",
+    "watchFor": "One user at a time, and no payroll."
+   },
+   {
+    "tool": "erpnext",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Accounting joined with stock and sales.",
+    "watchFor": "A bigger system to set up."
+   },
+   {
+    "tool": "dolibarr",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Small firms and associations.",
+    "watchFor": "Plainer interface."
+   }
+  ]
+ },
+ {
+  "slug": "ynab",
+  "name": "YNAB",
+  "maker": "YNAB",
+  "website": "https://www.ynab.com",
+  "category": "finance",
+  "purpose": "Envelope budgeting",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Envelope budgeting",
+   "Bank sync",
+   "Phone apps",
+   "Reports",
+   "Imports YNAB budgets"
+  ],
+  "alternatives": [
+   {
+    "tool": "actual",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "partial",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "The same method, private and fast.",
+    "watchFor": "Bank sync relies on outside services, and phones use the web app."
+   },
+   {
+    "tool": "firefly-iii",
+    "fit": "different",
+    "capabilities": [
+     "partial",
+     "partial",
+     "partial",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Detailed analysis of your spending.",
+    "watchFor": "Based on accounting more than envelopes."
+   }
+  ]
+ },
+ {
+  "slug": "autocad",
+  "name": "AutoCAD",
+  "maker": "Autodesk",
+  "website": "https://www.autodesk.com/products/autocad",
+  "category": "3d",
+  "purpose": "Technical drawing and CAD",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "technical",
+  "data": "both",
+  "capabilities": [
+   "2D drafting",
+   "3D modelling",
+   "Opens DWG files",
+   "Parametric design",
+   "Building design"
+  ],
+  "alternatives": [
+   {
+    "tool": "freecad",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "yes",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Parametric parts and buildings.",
+    "watchFor": "2D drafting is slower, and DWG needs a converter."
+   }
+  ]
+ },
+ {
+  "slug": "fusion-360",
+  "name": "Autodesk Fusion",
+  "maker": "Autodesk",
+  "website": "https://www.autodesk.com/products/fusion-360",
+  "category": "3d",
+  "purpose": "Designing parts for manufacture",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web"
+  ],
+  "collaboration": "live",
+  "setup": "technical",
+  "data": "vendor",
+  "capabilities": [
+   "Parametric modelling",
+   "Assemblies",
+   "CNC toolpaths",
+   "Simulation",
+   "Works offline",
+   "Editing together live"
+  ],
+  "alternatives": [
+   {
+    "tool": "freecad",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Makers who want to own their files.",
+    "watchFor": "Less polished, with more steps for the same result."
+   },
+   {
+    "tool": "openscad",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "partial",
+     "no",
+     "no",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Customisable parts described in code.",
+    "watchFor": "No visual modelling."
+   }
+  ]
+ },
+ {
+  "slug": "maya",
+  "name": "Autodesk Maya",
+  "maker": "Autodesk",
+  "website": "https://www.autodesk.com/products/maya",
+  "category": "3d",
+  "purpose": "3D animation and effects",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "collaboration": "files",
+  "setup": "technical",
+  "data": "local",
+  "capabilities": [
+   "Modelling",
+   "Character rigging",
+   "Rendering",
+   "Simulation",
+   "Studio pipeline tools"
+  ],
+  "alternatives": [
+   {
+    "tool": "blender",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Everything from modelling to final render.",
+    "watchFor": "Some large studios still standardise on Maya."
+   }
+  ]
+ },
+ {
+  "slug": "unity",
+  "name": "Unity",
+  "maker": "Unity",
+  "website": "https://unity.com",
+  "category": "games",
+  "purpose": "Making games",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "collaboration": "files",
+  "setup": "technical",
+  "data": "local",
+  "capabilities": [
+   "2D games",
+   "3D games",
+   "C# scripting",
+   "Mobile and web export",
+   "No royalties or fees",
+   "Large asset store"
+  ],
+  "alternatives": [
+   {
+    "tool": "godot",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Independent 2D and 3D games.",
+    "watchFor": "Consoles need a partner, and there are fewer ready-made assets."
+   }
+  ]
+ },
+ {
+  "slug": "ableton-live",
+  "name": "Ableton Live",
+  "maker": "Ableton",
+  "website": "https://www.ableton.com/live/",
+  "category": "audio",
+  "purpose": "Producing and performing music",
+  "pricing": "One-off purchase",
+  "platforms": [
+   "windows",
+   "macos"
+  ],
+  "collaboration": "none",
+  "setup": "moderate",
+  "data": "local",
+  "capabilities": [
+   "MIDI and piano roll",
+   "Audio recording",
+   "Launching clips live",
+   "Built-in instruments",
+   "Plugins"
+  ],
+  "alternatives": [
+   {
+    "tool": "lmms",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "no",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Making beats and electronic tracks.",
+    "watchFor": "No audio recording in stable releases."
+   },
+   {
+    "tool": "ardour",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Recording bands and mixing.",
+    "watchFor": "Fewer instruments included."
+   }
+  ]
+ },
+ {
+  "slug": "sibelius",
+  "name": "Sibelius",
+  "maker": "Avid",
+  "website": "https://www.avid.com/sibelius",
+  "category": "audio",
+  "purpose": "Writing sheet music",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "ios"
+  ],
+  "collaboration": "files",
+  "setup": "technical",
+  "data": "local",
+  "capabilities": [
+   "Full notation",
+   "Realistic playback",
+   "Part extraction",
+   "MusicXML exchange",
+   "Scanning printed music"
+  ],
+  "alternatives": [
+   {
+    "tool": "musescore",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Composers, teachers and students.",
+    "watchFor": "No scanning built in."
+   }
+  ]
+ },
+ {
+  "slug": "spotify",
+  "name": "Spotify",
+  "maker": "Spotify",
+  "website": "https://www.spotify.com",
+  "category": "media",
+  "purpose": "Streaming music",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Huge built-in catalogue",
+   "Works with files you own",
+   "Phone listening",
+   "Offline playback",
+   "No adverts",
+   "Recommendations"
+  ],
+  "alternatives": [
+   {
+    "tool": "navidrome",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Streaming a collection you already own.",
+    "watchFor": "There is no catalogue. You bring the music."
+   },
+   {
+    "tool": "spotube",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "partial",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "A light player with plugin sources.",
+    "watchFor": "Relies on outside services that can change or stop."
+   },
+   {
+    "tool": "nuclear",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "partial",
+     "no",
+     "partial",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Playing freely available music on the desktop.",
+    "watchFor": "Playback can break when sources change."
+   }
+  ]
+ },
+ {
+  "slug": "plex",
+  "name": "Plex",
+  "maker": "Plex",
+  "website": "https://www.plex.tv",
+  "category": "media",
+  "purpose": "Streaming your own media",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "moderate",
+  "data": "both",
+  "capabilities": [
+   "Films, TV and music",
+   "TV and phone apps",
+   "Hardware transcoding",
+   "Live TV and recording",
+   "Easy remote access",
+   "No account needed"
+  ],
+  "alternatives": [
+   {
+    "tool": "jellyfin",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Every feature with nothing locked away.",
+    "watchFor": "Remote access is yours to set up."
+   },
+   {
+    "tool": "kodi",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "partial",
+     "no",
+     "yes",
+     "no",
+     "yes"
+    ],
+    "bestFor": "One television with a powerful local player.",
+    "watchFor": "Not a streaming server."
+   }
+  ]
+ },
+ {
+  "slug": "audible",
+  "name": "Audible",
+  "maker": "Amazon",
+  "website": "https://www.audible.com",
+  "category": "media",
+  "purpose": "Listening to audiobooks",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Built-in bookshop",
+   "Syncs your position",
+   "Offline listening",
+   "Keeps books you own",
+   "Podcasts"
+  ],
+  "alternatives": [
+   {
+    "tool": "audiobookshelf",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "A library of audiobooks you already have.",
+    "watchFor": "There is no shop, and you host it."
+   }
+  ]
+ },
+ {
+  "slug": "kindle",
+  "name": "Amazon Kindle app",
+  "maker": "Amazon",
+  "website": "https://www.amazon.com/kindle-dbs/fd/kcp",
+  "category": "media",
+  "purpose": "Reading ebooks",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Reads EPUB",
+   "Library management",
+   "Converts formats",
+   "Built-in bookshop",
+   "Reads on e-ink devices"
+  ],
+  "alternatives": [
+   {
+    "tool": "calibre",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "partial"
+    ],
+    "bestFor": "Managing and converting a whole library.",
+    "watchFor": "Not a phone app, and it can't open protected books."
+   },
+   {
+    "tool": "koreader",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Better reading on Kindle and Kobo devices.",
+    "watchFor": "Installing it takes effort."
+   }
+  ]
+ },
+ {
+  "slug": "youtube",
+  "name": "YouTube",
+  "maker": "Google",
+  "website": "https://www.youtube.com",
+  "category": "media",
+  "purpose": "Watching and sharing videos",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Watch YouTube videos",
+   "No adverts",
+   "No tracking account",
+   "Host your own videos",
+   "Phone apps"
+  ],
+  "alternatives": [
+   {
+    "tool": "freetube",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Private viewing on a computer.",
+    "watchFor": "Breaks now and then when YouTube changes."
+   },
+   {
+    "tool": "newpipe",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Light, private viewing on Android.",
+    "watchFor": "Android only, and not on Google Play."
+   },
+   {
+    "tool": "peertube",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Publishing videos on your own terms.",
+    "watchFor": "A much smaller audience."
+   }
+  ]
+ },
+ {
+  "slug": "1password",
+  "name": "1Password",
+  "maker": "AgileBits",
+  "website": "https://1password.com",
+  "category": "security",
+  "purpose": "Storing passwords",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Autofill",
+   "Passkeys",
+   "Sync without setup",
+   "Family sharing",
+   "Works offline",
+   "One-time codes"
+  ],
+  "alternatives": [
+   {
+    "tool": "keepassxc",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Full control with no cloud.",
+    "watchFor": "You arrange syncing, for example with Syncthing."
+   },
+   {
+    "tool": "keepassdx",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "The same vault on Android.",
+    "watchFor": "Android only."
+   },
+   {
+    "tool": "vaultwarden",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Syncing and sharing from your own server.",
+    "watchFor": "You maintain the server."
+   }
+  ]
+ },
+ {
+  "slug": "lastpass",
+  "name": "LastPass",
+  "maker": "LastPass",
+  "website": "https://www.lastpass.com",
+  "category": "security",
+  "purpose": "Storing passwords",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Autofill",
+   "Sync without setup",
+   "Vault never leaves you",
+   "Imports LastPass files",
+   "Sharing"
+  ],
+  "alternatives": [
+   {
+    "tool": "keepassxc",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "no",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Keeping your vault entirely offline.",
+    "watchFor": "No built-in sync."
+   },
+   {
+    "tool": "vaultwarden",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "A shared family or team vault.",
+    "watchFor": "Runs on a server you look after."
+   }
+  ]
+ },
+ {
+  "slug": "authy",
+  "name": "Authy",
+  "maker": "Twilio",
+  "website": "https://www.authy.com",
+  "category": "security",
+  "purpose": "Two-factor login codes",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Encrypted backup",
+   "Several devices",
+   "Export your codes",
+   "Desktop app",
+   "No phone number needed"
+  ],
+  "alternatives": [
+   {
+    "tool": "ente-auth",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Codes on every device.",
+    "watchFor": "Sync uses its servers unless you host your own."
+   },
+   {
+    "tool": "aegis",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "no",
+     "yes",
+     "no",
+     "yes"
+    ],
+    "bestFor": "An offline vault on Android.",
+    "watchFor": "One device, Android only."
+   }
+  ]
+ },
+ {
+  "slug": "nordvpn",
+  "name": "NordVPN",
+  "maker": "Nord Security",
+  "website": "https://nordvpn.com",
+  "category": "security",
+  "purpose": "Hiding traffic with a VPN",
+  "pricing": "Subscription",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "ios",
+   "android"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Ready-made worldwide servers",
+   "Reach your home network",
+   "You control the server",
+   "Fast",
+   "Hides you from websites"
+  ],
+  "alternatives": [
+   {
+    "tool": "wireguard",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "A fast private tunnel you control.",
+    "watchFor": "You need a server at the other end."
+   },
+   {
+    "tool": "netbird",
+    "fit": "different",
+    "capabilities": [
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Linking your own devices.",
+    "watchFor": "Not a way to change your apparent country."
+   },
+   {
+    "tool": "tor-browser",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "no",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Strong anonymity while browsing.",
+    "watchFor": "Slow, and covers only the browser."
+   }
+  ]
+ },
+ {
+  "slug": "dropbox",
+  "name": "Dropbox",
+  "maker": "Dropbox",
+  "website": "https://www.dropbox.com",
+  "category": "files",
+  "purpose": "Syncing and sharing files",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Sync between devices",
+   "Share by link",
+   "Version history",
+   "Phone apps",
+   "No server needed"
+  ],
+  "alternatives": [
+   {
+    "tool": "nextcloud",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Everything Dropbox does, and much more.",
+    "watchFor": "You need to run or rent a server."
+   },
+   {
+    "tool": "syncthing",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "no",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Free, unlimited syncing between your devices.",
+    "watchFor": "No links, and devices must be online together."
+   },
+   {
+    "tool": "seafile",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Fast sync for large folders.",
+    "watchFor": "Files are stored in a special format."
+   }
+  ]
+ },
+ {
+  "slug": "airdrop",
+  "name": "AirDrop",
+  "maker": "Apple",
+  "website": "https://support.apple.com/102635",
+  "category": "files",
+  "purpose": "Sending files to nearby devices",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "macos",
+   "ios"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "local",
+  "capabilities": [
+   "Nearby transfer",
+   "Works on Windows, Linux and Android",
+   "No internet needed",
+   "Built into the system"
+  ],
+  "alternatives": [
+   {
+    "tool": "localsend",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Mixed households and offices.",
+    "watchFor": "Everyone needs the app and the same network."
+   },
+   {
+    "tool": "kde-connect",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Pairing your own phone and computer.",
+    "watchFor": "You pair devices in advance."
+   }
+  ]
+ },
+ {
+  "slug": "winrar",
+  "name": "WinRAR",
+  "maker": "RARLAB",
+  "website": "https://www.win-rar.com",
+  "category": "files",
+  "purpose": "Opening and making archives",
+  "pricing": "One-off purchase",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "android"
+  ],
+  "collaboration": "none",
+  "setup": "simple",
+  "data": "local",
+  "capabilities": [
+   "Opens RAR files",
+   "Creates RAR files",
+   "Creates ZIP and 7z",
+   "Encrypted archives",
+   "Repairs archives"
+  ],
+  "alternatives": [
+   {
+    "tool": "7zip",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "no",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Fast, tiny and dependable.",
+    "watchFor": "It cannot create RAR files."
+   },
+   {
+    "tool": "peazip",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "no",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "A clearer interface with more formats.",
+    "watchFor": "It cannot create RAR files."
+   }
+  ]
+ },
+ {
+  "slug": "teamviewer",
+  "name": "TeamViewer",
+  "maker": "TeamViewer",
+  "website": "https://www.teamviewer.com",
+  "category": "system",
+  "purpose": "Controlling a computer remotely",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Remote control",
+   "File transfer",
+   "Unattended access",
+   "Self-hosting",
+   "Commercial use at no cost"
+  ],
+  "alternatives": [
+   {
+    "tool": "rustdesk",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Helping family or managing your own machines.",
+    "watchFor": "The public server can be busy, and team features need the paid server."
+   }
+  ]
+ },
+ {
+  "slug": "airtable",
+  "name": "Airtable",
+  "maker": "Airtable",
+  "website": "https://www.airtable.com",
+  "category": "databases",
+  "purpose": "Databases that look like spreadsheets",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Linked tables",
+   "Forms",
+   "Kanban and calendar views",
+   "Automation",
+   "Unlimited rows",
+   "API"
+  ],
+  "alternatives": [
+   {
+    "tool": "baserow",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "The closest feel for a team.",
+    "watchFor": "Kanban and calendar views are paid."
+   },
+   {
+    "tool": "grist",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "partial",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Heavier formulas and strict access rules.",
+    "watchFor": "Fewer templates."
+   }
+  ]
+ },
+ {
+  "slug": "zapier",
+  "name": "Zapier",
+  "maker": "Zapier",
+  "website": "https://zapier.com",
+  "category": "automation",
+  "purpose": "Connecting apps together",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Visual builder",
+   "Thousands of ready-made apps",
+   "Unlimited runs",
+   "Webhooks",
+   "Custom code",
+   "Self-hosting"
+  ],
+  "alternatives": [
+   {
+    "tool": "activepieces",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Office automation without coding.",
+    "watchFor": "Hundreds of apps, not thousands."
+   },
+   {
+    "tool": "node-red",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Smart homes, sensors and tinkering.",
+    "watchFor": "Few connectors for business apps."
+   },
+   {
+    "tool": "huginn",
+    "fit": "different",
+    "capabilities": [
+     "partial",
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Watching websites and filtering news.",
+    "watchFor": "Technical to configure."
+   }
+  ]
+ },
+ {
+  "slug": "mailchimp",
+  "name": "Mailchimp",
+  "maker": "Intuit",
+  "website": "https://mailchimp.com",
+  "category": "marketing",
+  "purpose": "Sending email campaigns",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Campaign editor",
+   "Mailing lists",
+   "Automated journeys",
+   "Delivery included",
+   "No contact limits"
+  ],
+  "alternatives": [
+   {
+    "tool": "listmonk",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Large newsletters at very low cost.",
+    "watchFor": "You need a mail delivery service."
+   },
+   {
+    "tool": "mautic",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Automated, multi-step campaigns.",
+    "watchFor": "More to learn and maintain."
+   }
+  ]
+ },
+ {
+  "slug": "hootsuite",
+  "name": "Hootsuite",
+  "maker": "Hootsuite",
+  "website": "https://www.hootsuite.com",
+  "category": "marketing",
+  "purpose": "Managing social media",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "moderate",
+  "data": "vendor",
+  "capabilities": [
+   "Schedule posts",
+   "Many networks",
+   "Team approval",
+   "Analytics",
+   "Social inbox"
+  ],
+  "alternatives": [
+   {
+    "tool": "postiz",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "partial",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Planning and scheduling posts.",
+    "watchFor": "You register your own apps with each network."
+   }
+  ]
+ },
+ {
+  "slug": "surveymonkey",
+  "name": "SurveyMonkey",
+  "maker": "SurveyMonkey",
+  "website": "https://www.surveymonkey.com",
+  "category": "marketing",
+  "purpose": "Running surveys",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Many question types",
+   "Branching logic",
+   "Unlimited responses",
+   "Analysis tools",
+   "In-app surveys"
+  ],
+  "alternatives": [
+   {
+    "tool": "limesurvey",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Research and complex questionnaires.",
+    "watchFor": "An older-looking editor."
+   },
+   {
+    "tool": "formbricks",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "Product feedback inside your site or app.",
+    "watchFor": "Fewer research tools."
+   }
+  ]
+ },
+ {
+  "slug": "squarespace",
+  "name": "Squarespace",
+  "maker": "Squarespace",
+  "website": "https://www.squarespace.com",
+  "category": "websites",
+  "purpose": "Building a website",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Visual editing",
+   "Themes",
+   "Online shop",
+   "Hosting included",
+   "Move to another host",
+   "Blog"
+  ],
+  "alternatives": [
+   {
+    "tool": "wordpress",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Almost any website, with room to grow.",
+    "watchFor": "You arrange hosting and updates."
+   },
+   {
+    "tool": "webstudio",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "no",
+     "partial",
+     "yes",
+     "partial"
+    ],
+    "bestFor": "Designers who want full CSS control.",
+    "watchFor": "Assumes some web knowledge."
+   },
+   {
+    "tool": "ghost",
+    "fit": "partial",
+    "capabilities": [
+     "partial",
+     "yes",
+     "partial",
+     "no",
+     "yes",
+     "yes"
+    ],
+    "bestFor": "Blogs, newsletters and memberships.",
+    "watchFor": "Made for publishing, not general sites."
+   }
+  ]
+ },
+ {
+  "slug": "substack",
+  "name": "Substack",
+  "maker": "Substack",
+  "website": "https://substack.com",
+  "category": "websites",
+  "purpose": "Newsletters with paid subscribers",
+  "pricing": "Free, with a cut of sales",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Newsletters",
+   "Paid subscriptions",
+   "Takes no cut",
+   "Your own domain and design",
+   "Built-in discovery",
+   "No setup"
+  ],
+  "alternatives": [
+   {
+    "tool": "ghost",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Writers who want to own their audience.",
+    "watchFor": "Hosting and email delivery cost money."
+   },
+   {
+    "tool": "listmonk",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "no",
+     "yes",
+     "yes",
+     "no",
+     "no"
+    ],
+    "bestFor": "Free newsletters at scale.",
+    "watchFor": "No website or payments."
+   }
+  ]
+ },
+ {
+  "slug": "shopify",
+  "name": "Shopify",
+  "maker": "Shopify",
+  "website": "https://www.shopify.com",
+  "category": "ecommerce",
+  "purpose": "Running an online shop",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Product catalogue",
+   "Payments",
+   "Themes",
+   "Large app library",
+   "Hosting included",
+   "No platform fees"
+  ],
+  "alternatives": [
+   {
+    "tool": "woocommerce",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Shops that also want a full website.",
+    "watchFor": "You handle hosting, and many extensions cost money."
+   },
+   {
+    "tool": "prestashop",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Classic shops, especially in Europe.",
+    "watchFor": "Useful modules are often paid."
+   },
+   {
+    "tool": "medusa",
+    "fit": "different",
+    "capabilities": [
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "no",
+     "yes"
+    ],
+    "bestFor": "Developers building a custom shop.",
+    "watchFor": "There is no ready-made shopfront builder."
+   }
+  ]
+ },
+ {
+  "slug": "home-assistants",
+  "name": "Google Home and Amazon Alexa",
+  "maker": "Google and Amazon",
+  "website": "https://home.google.com",
+  "category": "automation",
+  "purpose": "Controlling a smart home",
+  "pricing": "Free, closed source",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Many device brands",
+   "Voice control",
+   "Works without internet",
+   "Advanced automations",
+   "Data stays at home",
+   "No setup effort"
+  ],
+  "alternatives": [
+   {
+    "tool": "home-assistant",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "A reliable, private smart home.",
+    "watchFor": "It needs a small always-on computer and some learning."
+   }
+  ]
+ },
+ {
+  "slug": "jaws",
+  "name": "JAWS",
+  "maker": "Freedom Scientific",
+  "website": "https://www.freedomscientific.com/products/software/jaws/",
+  "category": "accessibility",
+  "purpose": "Reading the screen aloud",
+  "pricing": "Subscription or one-off purchase",
+  "platforms": [
+   "windows"
+  ],
+  "collaboration": "none",
+  "setup": "technical",
+  "data": "local",
+  "capabilities": [
+   "Speech and braille",
+   "Web browsing",
+   "Office support",
+   "Custom scripts",
+   "Portable copy"
+  ],
+  "alternatives": [
+   {
+    "tool": "nvda",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes"
+    ],
+    "bestFor": "A complete screen reader at no cost.",
+    "watchFor": "Fewer ready-made scripts for specialist software."
+   }
+  ]
+ },
+ {
+  "slug": "heroku",
+  "name": "Heroku",
+  "maker": "Salesforce",
+  "website": "https://www.heroku.com",
+  "category": "self-hosting",
+  "purpose": "Deploying web apps",
+  "pricing": "Subscription",
+  "platforms": [
+   "web",
+   "cli"
+  ],
+  "collaboration": "files",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Deploy with Git",
+   "Managed databases",
+   "Automatic HTTPS",
+   "Runs on your own server",
+   "Nothing to maintain"
+  ],
+  "alternatives": [
+   {
+    "tool": "coolify",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "A friendly dashboard on your own server.",
+    "watchFor": "You look after the server."
+   },
+   {
+    "tool": "dokku",
+    "fit": "partial",
+    "capabilities": [
+     "yes",
+     "partial",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "A tiny command-line platform.",
+    "watchFor": "No official web dashboard."
+   }
+  ]
+ },
+ {
+  "slug": "postman",
+  "name": "Postman",
+  "maker": "Postman",
+  "website": "https://www.postman.com",
+  "category": "dev",
+  "purpose": "Testing APIs",
+  "pricing": "Free with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web"
+  ],
+  "collaboration": "live",
+  "setup": "simple",
+  "data": "vendor",
+  "capabilities": [
+   "Send requests",
+   "Automated tests",
+   "Works without an account",
+   "Files you can version",
+   "Team workspaces",
+   "Mock servers"
+  ],
+  "alternatives": [
+   {
+    "tool": "bruno",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "no"
+    ],
+    "bestFor": "Developers who keep everything in Git.",
+    "watchFor": "Teams share through Git, not a cloud workspace."
+   },
+   {
+    "tool": "hoppscotch",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "partial",
+     "yes",
+     "no"
+    ],
+    "bestFor": "Quick requests from a browser.",
+    "watchFor": "Some local APIs need the desktop app."
+   }
+  ]
+ },
+ {
+  "slug": "terraform",
+  "name": "HashiCorp Terraform",
+  "maker": "IBM",
+  "website": "https://developer.hashicorp.com/terraform",
+  "category": "dev",
+  "purpose": "Managing cloud infrastructure",
+  "pricing": "Source-available, with paid tiers",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "cli"
+  ],
+  "collaboration": "files",
+  "setup": "technical",
+  "data": "both",
+  "capabilities": [
+   "Existing provider plugins",
+   "Plan before applying",
+   "Built-in state encryption",
+   "Open governance",
+   "Hosted service"
+  ],
+  "alternatives": [
+   {
+    "tool": "opentofu",
+    "fit": "close",
+    "capabilities": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no"
+    ],
+    "bestFor": "A near drop-in replacement.",
+    "watchFor": "New features are starting to differ."
+   }
+  ]
+ }
+]

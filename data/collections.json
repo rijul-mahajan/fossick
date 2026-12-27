@@ -1,0 +1,14 @@
+[
+ {"slug":"adobe-alternatives","name":"Leave Adobe behind","blurb":"Free, open replacements for the Creative Cloud apps people use most.","maker":"Adobe"},
+ {"slug":"google-alternatives","name":"Life after Google","blurb":"Photos, files, maps, analytics and browsing without a Google account.","maker":"Google"},
+ {"slug":"microsoft-alternatives","name":"Beyond Microsoft","blurb":"Office, OneNote, Teams, even Windows itself.","maker":"Microsoft"},
+ {"slug":"privacy-first","name":"The privacy starter kit","blurb":"A sensible first set for keeping your messages, passwords and browsing to yourself.","tools":["signal","firefox","ublock-origin","keepassxc","ente-auth","cryptomator","tor-browser","organic-maps","localsend","harper"]},
+ {"slug":"first-home-server","name":"Your first home server","blurb":"Start with a spare computer and add these one at a time.","tools":["yunohost","immich","jellyfin","nextcloud","home-assistant","pihole","vaultwarden","uptime-kuma","paperless-ngx","caddy"]},
+ {"slug":"private-ai","name":"AI that stays on your machine","blurb":"Chat, transcribe, speak and create images without sending anything to the cloud.","tools":["jan","ollama","llama-cpp","anythingllm","handy","whisper-cpp","voicebox","comfyui","invokeai","koboldcpp"]},
+ {"slug":"everyday-productivity","name":"A complete free office","blurb":"Documents, email, notes, tasks and PDFs, with nothing to subscribe to.","tools":["libreoffice","onlyoffice","thunderbird","joplin","super-productivity","bentopdf","pdfsam","drawio","espanso","flameshot"]},
+ {"slug":"cancel-the-subscription","name":"Cancel the subscription","blurb":"Small organisations can replace a surprising number of monthly bills with these.","tools":["zulip","jitsi-meet","docuseal","twenty","umami","listmonk","baserow","activepieces","openproject","docmost","coolify"]},
+ {"slug":"students","name":"For students","blurb":"Take notes, cite sources, revise and analyse data on any budget.","tools":["zotero","anki","ankidroid","xournalpp","libreoffice","jasp","typst","kiwix","stellarium","jupyterlab"]},
+ {"slug":"creators","name":"The creator's studio","blurb":"Film it, record it, edit it, draw it and publish it.","tools":["obs-studio","kdenlive","losslesscut","audacity","gimp","krita","inkscape","blender","darktable","ghost"]},
+ {"slug":"new-computer","name":"First things to install","blurb":"Ten downloads that make any new computer better.","tools":["firefox","ublock-origin","vlc","libreoffice","keepassxc","localsend","7zip","flameshot","syncthing","powertoys"]},
+ {"slug":"developers","name":"A developer's toolbelt","blurb":"Editors, clients and command-line favourites with nothing locked.","tools":["vscodium","neovim","zed","opencode","bruno","dbeaver","lazygit","ripgrep","fzf","podman-desktop","ghostty"]}
+]

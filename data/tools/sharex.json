@@ -1,0 +1,38 @@
+{
+  "name": "ShareX",
+  "tagline": "Capture, annotate and share anything on screen",
+  "overview": "Screenshots, screen recordings, GIFs and text recognition, followed by any actions you choose.",
+  "features": [
+    "Every capture mode imaginable",
+    "Built-in image editor",
+    "GIF and video recording",
+    "Custom upload workflows"
+  ],
+  "limitations": "Windows only, with a large number of settings.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/ShareX/ShareX",
+  "website": "https://getsharex.com",
+  "docs": "https://github.com/ShareX/ShareX#readme",
+  "categories": [
+    "system",
+    "productivity"
+  ],
+  "tags": [
+    "screenshot",
+    "screen recording",
+    "sharing"
+  ],
+  "integrations": [
+    "Imgur",
+    "Dropbox",
+    "FTP"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

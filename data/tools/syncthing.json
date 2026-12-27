@@ -1,0 +1,39 @@
+{
+  "name": "Syncthing",
+  "tagline": "Keep folders in step, device to device",
+  "overview": "Files travel directly between your own machines, encrypted, with no cloud storing a copy.",
+  "features": [
+    "Direct encrypted sync",
+    "File versioning",
+    "No account",
+    "Works on nearly any system"
+  ],
+  "limitations": "Devices must be online together to sync. There is no official iPhone app, and Android uses a community fork.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/syncthing/syncthing",
+  "website": "https://syncthing.net",
+  "docs": "https://docs.syncthing.net",
+  "categories": [
+    "files"
+  ],
+  "tags": [
+    "file sync",
+    "peer-to-peer",
+    "backup"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "pick": true,
+  "brew": "syncthing",
+  "added": "2026-12-27"
+}

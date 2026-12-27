@@ -1,0 +1,41 @@
+{
+  "name": "LMMS",
+  "tagline": "Make beats and melodies",
+  "overview": "A pattern-based music studio with built-in synthesizers, samples and a piano roll, aimed at electronic music.",
+  "features": [
+    "Song, pattern and piano roll editors",
+    "Built-in synthesizers",
+    "Automation",
+    "MIDI input"
+  ],
+  "limitations": "It does not record live audio in stable releases.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/LMMS/lmms",
+  "website": "https://lmms.io",
+  "docs": "https://docs.lmms.io",
+  "categories": [
+    "audio"
+  ],
+  "tags": [
+    "daw",
+    "beats",
+    "midi",
+    "synth"
+  ],
+  "integrations": [
+    "VST",
+    "LV2"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "io.lmms.LMMS",
+  "brew": "cask:lmms",
+  "added": "2026-12-27"
+}

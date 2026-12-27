@@ -1,0 +1,41 @@
+{
+  "name": "Playwright",
+  "tagline": "Reliable end-to-end testing for every browser engine",
+  "overview": "Playwright drives Chromium, Firefox and WebKit through one API and waits for elements automatically, which removes most of the flakiness from browser tests.",
+  "features": [
+    "Chromium, Firefox and WebKit",
+    "Trace viewer and code generator",
+    "Parallel test runner",
+    "JavaScript, Python, Java and .NET"
+  ],
+  "limitations": "WebKit here is a build of the engine rather than Safari itself.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/microsoft/playwright",
+  "website": "https://playwright.dev",
+  "docs": "https://playwright.dev/docs/intro",
+  "categories": [
+    "dev",
+    "automation"
+  ],
+  "tags": [
+    "testing",
+    "browser automation",
+    "e2e"
+  ],
+  "integrations": [
+    "Node.js",
+    "Python",
+    "Java"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

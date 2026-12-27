@@ -1,0 +1,40 @@
+{
+  "name": "NVDA",
+  "tagline": "A world-class screen reader, free for everyone",
+  "overview": "NVDA reads the Windows desktop, documents and web aloud or in braille. Blind developers started it, and a charity keeps it going.",
+  "features": [
+    "Speech in over 50 languages",
+    "Braille display support",
+    "Excellent web support",
+    "Portable version",
+    "Add-ons"
+  ],
+  "limitations": "Windows only. Learning any screen reader takes practice.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/nvaccess/nvda",
+  "website": "https://www.nvaccess.org",
+  "docs": "https://www.nvaccess.org/documentation/",
+  "categories": [
+    "accessibility",
+    "system"
+  ],
+  "tags": [
+    "screen reader",
+    "blind",
+    "speech",
+    "braille"
+  ],
+  "integrations": [
+    "Braille displays"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later, with two exceptions that allow certain plugins and speech drivers."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Polars",
+  "tagline": "Very fast data frames",
+  "overview": "A data frame library for Python and Rust that uses every core and plans queries before running them.",
+  "features": [
+    "Lazy query optimiser",
+    "Multi-threaded",
+    "Handles data larger than memory",
+    "Expressive syntax"
+  ],
+  "limitations": "Its syntax differs from pandas, so existing code needs rewriting.",
+  "license": "MIT",
+  "repo": "https://github.com/pola-rs/polars",
+  "website": "https://pola.rs",
+  "docs": "https://docs.pola.rs",
+  "categories": [
+    "data",
+    "science"
+  ],
+  "tags": [
+    "dataframe",
+    "python",
+    "rust"
+  ],
+  "integrations": [
+    "Python",
+    "Parquet"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

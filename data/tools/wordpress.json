@@ -1,0 +1,41 @@
+{
+  "name": "WordPress",
+  "tagline": "The software behind a large part of the web",
+  "overview": "Start with a blog and grow into almost any kind of site, using blocks, themes and tens of thousands of plugins.",
+  "features": [
+    "Block editor",
+    "Huge plugin and theme directory",
+    "Runs on nearly any host",
+    "Full export"
+  ],
+  "limitations": "Keep plugins few and updated. This is the software from WordPress.org, not the WordPress.com hosting service.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/WordPress/WordPress",
+  "website": "https://wordpress.org",
+  "docs": "https://wordpress.org/documentation/",
+  "categories": [
+    "websites",
+    "marketing"
+  ],
+  "tags": [
+    "cms",
+    "blog",
+    "website builder"
+  ],
+  "integrations": [
+    "API",
+    "WooCommerce"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "pick": true,
+  "brew": "cask:wordpress-studio",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later."
+}

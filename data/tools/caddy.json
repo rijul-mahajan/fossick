@@ -1,0 +1,42 @@
+{
+  "name": "Caddy",
+  "tagline": "A web server with HTTPS switched on",
+  "overview": "Caddy obtains and renews certificates by itself and is configured with a file short enough to read aloud.",
+  "features": [
+    "Automatic HTTPS",
+    "Reverse proxy",
+    "Simple Caddyfile",
+    "HTTP/3"
+  ],
+  "limitations": "Extra plugins mean using a custom build.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/caddyserver/caddy",
+  "website": "https://caddyserver.com",
+  "docs": "https://caddyserver.com/docs/",
+  "categories": [
+    "self-hosting",
+    "websites"
+  ],
+  "tags": [
+    "web server",
+    "https",
+    "reverse proxy"
+  ],
+  "integrations": [
+    "Let's Encrypt",
+    "Docker"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "caddy",
+  "added": "2026-12-27"
+}

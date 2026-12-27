@@ -1,0 +1,44 @@
+{
+  "name": "Krita",
+  "tagline": "A painting studio made by artists",
+  "overview": "Krita is built for illustration, concept art and comics, with a superb brush engine and stabilisers that make tablet drawing feel natural.",
+  "features": [
+    "Over 100 brushes with a deep engine",
+    "Layers, masks and filters",
+    "Frame-by-frame animation",
+    "Comic and manga tools",
+    "Colour management including CMYK"
+  ],
+  "limitations": "Photo retouching and text layout are not its focus.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/KDE/krita",
+  "website": "https://krita.org",
+  "docs": "https://docs.krita.org",
+  "categories": [
+    "illustration",
+    "photo"
+  ],
+  "tags": [
+    "digital painting",
+    "drawing",
+    "animation",
+    "comics"
+  ],
+  "integrations": [
+    "PSD"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.kde.krita",
+  "brew": "cask:krita",
+  "added": "2026-12-27"
+}

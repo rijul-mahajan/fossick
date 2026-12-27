@@ -1,0 +1,42 @@
+{
+  "name": "llama.cpp",
+  "tagline": "The engine under much of local AI",
+  "overview": "Efficient C and C++ inference that lets large language models run on everyday hardware, with a simple built-in web interface and server.",
+  "features": [
+    "Runs on CPU and many GPUs",
+    "Quantised GGUF models",
+    "OpenAI-compatible server",
+    "Built-in web chat"
+  ],
+  "limitations": "More hands-on than Ollama or Jan. You choose models and settings yourself.",
+  "license": "MIT",
+  "repo": "https://github.com/ggml-org/llama.cpp",
+  "website": "https://github.com/ggml-org/llama.cpp",
+  "docs": "https://github.com/ggml-org/llama.cpp/tree/master/docs",
+  "categories": [
+    "local-llms",
+    "ai"
+  ],
+  "tags": [
+    "llm",
+    "inference",
+    "quantization"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "gpu": true,
+  "brew": "llama.cpp",
+  "added": "2026-12-27"
+}

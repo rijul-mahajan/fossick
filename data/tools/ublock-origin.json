@@ -1,0 +1,37 @@
+{
+  "name": "uBlock Origin",
+  "tagline": "Blocks adverts and trackers efficiently",
+  "overview": "The most respected content blocker, light on memory and refusing payment to let adverts through.",
+  "features": [
+    "Blocks adverts, trackers and malware sites",
+    "Element picker",
+    "Custom filter lists",
+    "Low memory use"
+  ],
+  "limitations": "Chrome no longer supports the full version. Use Firefox or a Firefox-based browser to get everything it can do.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/gorhill/uBlock",
+  "website": "https://ublockorigin.com",
+  "docs": "https://github.com/gorhill/uBlock/wiki",
+  "categories": [
+    "browsers",
+    "security"
+  ],
+  "tags": [
+    "ad blocker",
+    "privacy",
+    "browser extension"
+  ],
+  "integrations": [
+    "Firefox"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "added": "2026-12-27"
+}

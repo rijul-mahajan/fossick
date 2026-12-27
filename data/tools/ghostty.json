@@ -1,0 +1,35 @@
+{
+  "name": "Ghostty",
+  "tagline": "A quick, native terminal with sensible defaults",
+  "overview": "Ghostty uses the platform's own interface toolkit and GPU rendering, so it feels at home on macOS and Linux and needs little or no configuration.",
+  "features": [
+    "Native tabs and splits",
+    "Hundreds of built-in themes",
+    "GPU rendering",
+    "Zero-config defaults"
+  ],
+  "limitations": "There is no official Windows version.",
+  "license": "MIT",
+  "repo": "https://github.com/ghostty-org/ghostty",
+  "website": "https://ghostty.org",
+  "docs": "https://ghostty.org/docs",
+  "categories": [
+    "terminal"
+  ],
+  "tags": [
+    "terminal emulator",
+    "gpu",
+    "zig"
+  ],
+  "integrations": [],
+  "platforms": [
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "brew": "cask:ghostty",
+  "added": "2026-12-27"
+}

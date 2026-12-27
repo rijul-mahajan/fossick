@@ -1,0 +1,41 @@
+{
+  "name": "Mumble",
+  "tagline": "Low-delay voice chat for groups",
+  "overview": "Gamers and podcasters value Mumble for its clear sound, tiny delay and positional audio.",
+  "features": [
+    "Very low latency",
+    "Encrypted by default",
+    "Positional audio",
+    "Runs on tiny servers"
+  ],
+  "limitations": "Voice first. Text chat is basic and there is no video.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/mumble-voip/mumble",
+  "website": "https://www.mumble.info",
+  "docs": "https://www.mumble.info/documentation/",
+  "categories": [
+    "communication",
+    "games"
+  ],
+  "tags": [
+    "voice chat",
+    "gaming",
+    "low latency"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "live",
+  "gem": true,
+  "flathub": "info.mumble.Mumble",
+  "brew": "cask:mumble",
+  "added": "2026-12-27",
+  "licenseNote": "BSD-3-Clause."
+}

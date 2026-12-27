@@ -1,0 +1,40 @@
+{
+  "name": "Uptime Kuma",
+  "tagline": "Know when your sites go down",
+  "overview": "A charming monitor for websites and services, with public status pages and alerts through dozens of channels.",
+  "features": [
+    "HTTP, TCP, DNS and ping checks",
+    "Status pages",
+    "Over 90 notification services",
+    "Certificate expiry checks"
+  ],
+  "limitations": "It watches from one place, so run it somewhere other than the server you are monitoring.",
+  "license": "MIT",
+  "repo": "https://github.com/louislam/uptime-kuma",
+  "website": "https://uptimekuma.org",
+  "docs": "https://github.com/louislam/uptime-kuma/wiki",
+  "categories": [
+    "self-hosting",
+    "dev"
+  ],
+  "tags": [
+    "monitoring",
+    "status page",
+    "alerts"
+  ],
+  "integrations": [
+    "Slack",
+    "Telegram",
+    "Discord",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

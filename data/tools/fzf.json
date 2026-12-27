@@ -1,0 +1,40 @@
+{
+  "name": "fzf",
+  "tagline": "Fuzzy-find anything in the terminal",
+  "overview": "Pipe a list into fzf and narrow it by typing a few letters. Files, commands, branches and processes all become searchable.",
+  "features": [
+    "Instant fuzzy filtering",
+    "Shell key bindings",
+    "Live previews",
+    "Scriptable in any language"
+  ],
+  "limitations": "Its real power comes from wiring it into your own shell setup.",
+  "license": "MIT",
+  "repo": "https://github.com/junegunn/fzf",
+  "website": "https://junegunn.github.io/fzf/",
+  "docs": "https://junegunn.github.io/fzf/getting-started/",
+  "categories": [
+    "terminal"
+  ],
+  "tags": [
+    "fuzzy finder",
+    "shell",
+    "search"
+  ],
+  "integrations": [
+    "Git",
+    "Neovim"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "fzf",
+  "added": "2026-12-27"
+}

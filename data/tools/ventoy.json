@@ -1,0 +1,34 @@
+{
+  "name": "Ventoy",
+  "tagline": "One USB stick, every installer",
+  "overview": "Copy ISO files onto a prepared drive and pick one at start-up. No reformatting for each system.",
+  "features": [
+    "Many ISOs on one drive",
+    "Just copy files",
+    "Secure Boot support",
+    "Persistent storage"
+  ],
+  "limitations": "The project includes some prebuilt binary components, which has drawn criticism from people who want fully reproducible builds.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/ventoy/Ventoy",
+  "website": "https://www.ventoy.net",
+  "docs": "https://www.ventoy.net/en/doc_start.html",
+  "categories": [
+    "system"
+  ],
+  "tags": [
+    "usb",
+    "bootable",
+    "iso"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

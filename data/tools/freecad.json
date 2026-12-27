@@ -1,0 +1,43 @@
+{
+  "name": "FreeCAD",
+  "tagline": "Parametric CAD for real objects",
+  "overview": "Design mechanical parts, assemblies and buildings, then go back and change any dimension. Workbenches cover machining, simulation and architecture.",
+  "features": [
+    "Parametric modelling",
+    "Assembly and technical drawing",
+    "CNC toolpaths and finite element analysis",
+    "STEP, IGES and STL support"
+  ],
+  "limitations": "Expect a steeper start than Fusion or SolidWorks, and very complex models can break when edited early in their history.",
+  "license": "LGPL-2.1",
+  "repo": "https://github.com/FreeCAD/FreeCAD",
+  "website": "https://www.freecad.org",
+  "docs": "https://wiki.freecad.org",
+  "categories": [
+    "3d",
+    "science"
+  ],
+  "tags": [
+    "cad",
+    "parametric",
+    "engineering",
+    "3d printing"
+  ],
+  "integrations": [
+    "STEP",
+    "Python"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.freecad.FreeCAD",
+  "brew": "cask:freecad",
+  "added": "2026-12-27"
+}

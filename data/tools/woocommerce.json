@@ -1,0 +1,39 @@
+{
+  "name": "WooCommerce",
+  "tagline": "Turn WordPress into a shop",
+  "overview": "Sell physical goods, downloads or services from a site you own, with thousands of extensions.",
+  "features": [
+    "Products, orders and stock",
+    "Many payment methods",
+    "Large extension library",
+    "No sales commission"
+  ],
+  "limitations": "The core is free, though popular extensions, hosting and payment processing cost money.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/woocommerce/woocommerce",
+  "website": "https://woocommerce.com",
+  "docs": "https://woocommerce.com/documentation/woocommerce/",
+  "categories": [
+    "ecommerce",
+    "websites"
+  ],
+  "tags": [
+    "online shop",
+    "wordpress",
+    "payments"
+  ],
+  "integrations": [
+    "WordPress",
+    "Stripe",
+    "PayPal"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27",
+  "licenseNote": "WooCommerce is GPL software. Files in the repository are marked GPL-2.0 or GPL-3.0."
+}

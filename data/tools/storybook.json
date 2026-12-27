@@ -1,0 +1,44 @@
+{
+  "name": "Storybook",
+  "tagline": "A workshop for interface components",
+  "overview": "Build, test and document components away from the app they live in. Designers and developers get one shared reference for every state.",
+  "features": [
+    "Works with most front-end frameworks",
+    "Interaction and accessibility tests",
+    "Automatic documentation",
+    "Add-on ecosystem"
+  ],
+  "limitations": "It adds another build to maintain, and large projects need tuning to start quickly.",
+  "license": "MIT",
+  "repo": "https://github.com/storybookjs/storybook",
+  "website": "https://storybook.js.org",
+  "docs": "https://storybook.js.org/docs",
+  "categories": [
+    "dev",
+    "design"
+  ],
+  "tags": [
+    "components",
+    "design system",
+    "testing",
+    "documentation"
+  ],
+  "integrations": [
+    "React",
+    "Vue",
+    "Angular",
+    "Figma"
+  ],
+  "platforms": [
+    "web",
+    "cli",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

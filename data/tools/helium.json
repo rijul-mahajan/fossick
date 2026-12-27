@@ -1,0 +1,39 @@
+{
+  "name": "Helium",
+  "tagline": "A quiet, private Chromium browser",
+  "overview": "Helium strips Google services from Chromium, blocks adverts by default and keeps the interface compact.",
+  "features": [
+    "Google services removed",
+    "Ad blocking built in",
+    "Split view",
+    "Chrome extensions"
+  ],
+  "limitations": "It is new and small, so weigh how quickly security updates arrive.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/imputnet/helium",
+  "website": "https://helium.computer",
+  "docs": "https://github.com/imputnet/helium#readme",
+  "categories": [
+    "browsers"
+  ],
+  "tags": [
+    "browser",
+    "privacy",
+    "chromium"
+  ],
+  "integrations": [
+    "uBlock Origin"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "brew": "cask:helium-browser",
+  "added": "2026-12-27"
+}

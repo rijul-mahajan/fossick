@@ -1,0 +1,41 @@
+{
+  "name": "PhotoCraft",
+  "tagline": "A new image editor with a familiar layout",
+  "overview": "Written from scratch in Rust, PhotoCraft follows the menus and shortcuts Photoshop users already know, including adjustment layers and layer styles.",
+  "features": [
+    "Layers, masks and adjustment layers",
+    "Layer styles and vector shapes",
+    "PSD import",
+    "Desktop and browser versions"
+  ],
+  "limitations": "Early alpha, first published in autumn 2026. Keep backups and use GIMP or Krita for important work.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/storytold/photocraft",
+  "website": "https://photocraft.im",
+  "docs": "https://github.com/storytold/photocraft/blob/main/docs/user/index.md",
+  "categories": [
+    "photo",
+    "design"
+  ],
+  "tags": [
+    "image editor",
+    "layers",
+    "psd",
+    "rust"
+  ],
+  "integrations": [
+    "PSD"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gpu": true,
+  "added": "2026-12-27"
+}

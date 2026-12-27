@@ -1,0 +1,39 @@
+{
+  "name": "Saleor",
+  "tagline": "A GraphQL commerce platform for larger shops",
+  "overview": "High-volume and multi-market shops use Saleor's API-first backend with their own storefronts.",
+  "features": [
+    "GraphQL API",
+    "Multiple channels and warehouses",
+    "Promotions",
+    "App extensions"
+  ],
+  "limitations": "Too much for a small shop, and it needs engineering time.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/saleor/saleor",
+  "website": "https://saleor.io",
+  "docs": "https://docs.saleor.io",
+  "categories": [
+    "ecommerce",
+    "dev"
+  ],
+  "tags": [
+    "headless commerce",
+    "graphql",
+    "api"
+  ],
+  "integrations": [
+    "GraphQL",
+    "Stripe",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

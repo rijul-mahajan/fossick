@@ -1,0 +1,38 @@
+{
+  "name": "Valkey",
+  "tagline": "A high-speed key-value store under neutral governance",
+  "overview": "The Linux Foundation hosts Valkey, a fork of Redis made when Redis moved away from an open licence. It handles caching, queues and session storage.",
+  "features": [
+    "Drop-in for Redis 7.2 clients",
+    "Clustering and replication",
+    "Lists, sets, streams and more",
+    "Multi-threaded I/O"
+  ],
+  "limitations": "Newer Redis-only features may not have an equivalent.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/valkey-io/valkey",
+  "website": "https://valkey.io",
+  "docs": "https://valkey.io/topics/",
+  "categories": [
+    "databases"
+  ],
+  "tags": [
+    "cache",
+    "key-value",
+    "in-memory"
+  ],
+  "integrations": [
+    "Redis"
+  ],
+  "platforms": [
+    "linux",
+    "macos",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "valkey",
+  "added": "2026-12-27"
+}

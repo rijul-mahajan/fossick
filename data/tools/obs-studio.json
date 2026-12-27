@@ -1,0 +1,44 @@
+{
+  "name": "OBS Studio",
+  "tagline": "Record and stream like a studio",
+  "overview": "The standard tool for live streaming and screen recording. Combine cameras, windows, images and audio into scenes and switch between them live.",
+  "features": [
+    "Unlimited scenes and sources",
+    "Audio mixer with filters",
+    "Streams to any RTMP service",
+    "Large plugin library"
+  ],
+  "limitations": "It records but does not edit. The first setup can be puzzling.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/obsproject/obs-studio",
+  "website": "https://obsproject.com",
+  "docs": "https://obsproject.com/kb",
+  "categories": [
+    "video",
+    "games",
+    "communication"
+  ],
+  "tags": [
+    "screen recording",
+    "streaming",
+    "broadcast"
+  ],
+  "integrations": [
+    "Twitch",
+    "YouTube",
+    "RTMP"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "com.obsproject.Studio",
+  "brew": "cask:obs",
+  "added": "2026-12-27"
+}

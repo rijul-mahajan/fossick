@@ -1,0 +1,44 @@
+{
+  "name": "Jitsi Meet",
+  "tagline": "Video meetings from a link",
+  "overview": "Create a room, share the link and talk. Guests join from a browser without installing anything.",
+  "features": [
+    "No app needed",
+    "Screen sharing",
+    "Chat, polls and breakout rooms",
+    "Optional end-to-end encryption"
+  ],
+  "limitations": "The public server now asks the host to sign in. Large meetings need a well-sized server of your own.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/jitsi/jitsi-meet",
+  "website": "https://jitsi.org",
+  "docs": "https://jitsi.github.io/handbook/",
+  "categories": [
+    "communication"
+  ],
+  "tags": [
+    "video conferencing",
+    "meetings",
+    "webrtc"
+  ],
+  "integrations": [
+    "API",
+    "Etherpad"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "live",
+  "flathub": "org.jitsi.jitsi-meet",
+  "brew": "cask:jitsi-meet",
+  "added": "2026-12-27"
+}

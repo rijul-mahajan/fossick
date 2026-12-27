@@ -1,0 +1,41 @@
+{
+  "name": "Grist",
+  "tagline": "A spreadsheet with a database's discipline",
+  "overview": "Grist joins the ease of a grid with linked tables, Python formulas and precise access rules.",
+  "features": [
+    "Python formulas",
+    "Custom layouts and dashboards",
+    "Row and column access rules",
+    "Files are portable SQLite"
+  ],
+  "limitations": "This listing covers grist-core. Some administration features are part of the paid full edition.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/gristlabs/grist-core",
+  "website": "https://www.getgrist.com",
+  "docs": "https://support.getgrist.com",
+  "categories": [
+    "databases",
+    "productivity",
+    "data"
+  ],
+  "tags": [
+    "spreadsheet",
+    "no-code",
+    "airtable",
+    "python"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks",
+    "OIDC"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,3221 @@
+{
+ "0ad": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "0ad-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Maurya village with buildings and farms",
+    "from": "Flathub"
+   },
+   {
+    "file": "0ad-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Carthaginian biremes in a tranquil cove",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "7zip": {
+  "logo": true,
+  "shots": []
+ },
+ "accessibility-insights": {
+  "logo": true,
+  "shots": []
+ },
+ "activepieces": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "activepieces-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "activepieces.com"
+   }
+  ]
+ },
+ "activitywatch": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "activitywatch-1.webp",
+    "width": 820,
+    "height": 360,
+    "caption": "",
+    "from": "activitywatch.net"
+   }
+  ]
+ },
+ "actual": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "actual-1.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Budget screen",
+    "from": "Flathub"
+   },
+   {
+    "file": "actual-2.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Transactions screen",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "adguard-home": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "adguard-home-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "adguard.com"
+   }
+  ]
+ },
+ "aegis": {
+  "logo": true,
+  "shots": []
+ },
+ "airflow": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "airflow-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "airflow.apache.org"
+   }
+  ]
+ },
+ "alacritty": {
+  "logo": true,
+  "shots": []
+ },
+ "anki": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "anki-1.webp",
+    "width": 467,
+    "height": 423,
+    "caption": "Flashcard and answer",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "ankidroid": {
+  "logo": true,
+  "shots": []
+ },
+ "antennapod": {
+  "logo": true,
+  "shots": []
+ },
+ "anythingllm": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "anythingllm-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "anythingllm.com"
+   }
+  ]
+ },
+ "appflowy": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "appflowy-1.webp",
+    "width": 960,
+    "height": 582,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "appflowy-2.webp",
+    "width": 960,
+    "height": 492,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "ardour": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "ardour-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "The Editor window where you can arrange audio and MIDI data along a timeline",
+    "from": "Flathub"
+   },
+   {
+    "file": "ardour-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "The Mixer window which includes channel strips for each track and bus",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "astro": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "astro-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "astro.build"
+   }
+  ]
+ },
+ "audacity": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "audacity-1.webp",
+    "width": 960,
+    "height": 710,
+    "caption": "Main Window",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "audiobookshelf": {
+  "logo": true,
+  "shots": []
+ },
+ "authentik": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "authentik-1.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "",
+    "from": "goauthentik.io"
+   }
+  ]
+ },
+ "autohotkey": {
+  "logo": true,
+  "shots": []
+ },
+ "axe-core": {
+  "logo": true,
+  "shots": []
+ },
+ "bagisto": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "bagisto-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "bagisto.com"
+   }
+  ]
+ },
+ "baserow": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "baserow-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "baserow.io"
+   }
+  ]
+ },
+ "bentopdf": {
+  "logo": true,
+  "shots": []
+ },
+ "bigbluebutton": {
+  "logo": true,
+  "shots": []
+ },
+ "bleachbit": {
+  "logo": true,
+  "shots": []
+ },
+ "blender": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "blender-1.webp",
+    "width": 960,
+    "height": 541,
+    "caption": "Sculpt",
+    "from": "Flathub"
+   },
+   {
+    "file": "blender-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Model",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "bookstack": {
+  "logo": true,
+  "shots": []
+ },
+ "breezy-weather": {
+  "logo": false,
+  "shots": []
+ },
+ "bruno": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "bruno-1.webp",
+    "width": 960,
+    "height": 610,
+    "caption": "Bruno API Client",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "caddy": {
+  "logo": true,
+  "shots": []
+ },
+ "cal-diy": {
+  "logo": false,
+  "shots": []
+ },
+ "calibre": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "calibre-1.webp",
+    "width": 752,
+    "height": 423,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "calibre-2.webp",
+    "width": 752,
+    "height": 423,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "comaps": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "comaps-1.webp",
+    "width": 960,
+    "height": 705,
+    "caption": "Route from Scotland to Belgium",
+    "from": "Flathub"
+   },
+   {
+    "file": "comaps-2.webp",
+    "width": 960,
+    "height": 705,
+    "caption": "Route from Scotland to Belgium",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "comfyui": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "comfyui-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "comfy.org"
+   }
+  ]
+ },
+ "coolify": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "coolify-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "coolify.io"
+   }
+  ]
+ },
+ "copyparty": {
+  "logo": false,
+  "shots": []
+ },
+ "cryptomator": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "cryptomator-1.webp",
+    "width": 841,
+    "height": 652,
+    "caption": "Encrypts your data, protects your privacy",
+    "from": "Flathub"
+   },
+   {
+    "file": "cryptomator-2.webp",
+    "width": 841,
+    "height": 652,
+    "caption": "Dark theme available",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "darktable": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "darktable-1.webp",
+    "width": 960,
+    "height": 560,
+    "caption": "Virtual light table, showing a collection",
+    "from": "Flathub"
+   },
+   {
+    "file": "darktable-2.webp",
+    "width": 960,
+    "height": 560,
+    "caption": "Virtual dark room with an opened image",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "dbeaver": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "dbeaver-1.webp",
+    "width": 960,
+    "height": 518,
+    "caption": "General overview",
+    "from": "Flathub"
+   },
+   {
+    "file": "dbeaver-2.webp",
+    "width": 960,
+    "height": 515,
+    "caption": "Entity Relationship Diagram",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "debian": {
+  "logo": true,
+  "shots": []
+ },
+ "digikam": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "digikam-1.webp",
+    "width": 960,
+    "height": 511,
+    "caption": "digiKam Batch Queue Manager",
+    "from": "Flathub"
+   },
+   {
+    "file": "digikam-2.webp",
+    "width": 960,
+    "height": 465,
+    "caption": "digiKam Image Editor",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "discourse": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "discourse-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "discourse.org"
+   }
+  ]
+ },
+ "docmost": {
+  "logo": false,
+  "shots": [
+   {
+    "file": "docmost-1.webp",
+    "width": 960,
+    "height": 566,
+    "caption": "",
+    "from": "docmost.com"
+   }
+  ]
+ },
+ "documenso": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "documenso-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "documenso.com"
+   }
+  ]
+ },
+ "docusaurus": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "docusaurus-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "docusaurus.io"
+   }
+  ]
+ },
+ "docuseal": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "docuseal-1.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "",
+    "from": "docuseal.com"
+   }
+  ]
+ },
+ "dokku": {
+  "logo": true,
+  "shots": []
+ },
+ "dolibarr": {
+  "logo": true,
+  "shots": []
+ },
+ "drawio": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "drawio-1.webp",
+    "width": 960,
+    "height": 631,
+    "caption": "The main draw.io window",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "duckdb": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "duckdb-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "duckdb.org"
+   }
+  ]
+ },
+ "easyappointments": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "easyappointments-1.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "",
+    "from": "easyappointments.org"
+   }
+  ]
+ },
+ "element": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "element-1.webp",
+    "width": 960,
+    "height": 522,
+    "caption": "Element logged-in frontend",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "ente-auth": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "ente-auth-1.webp",
+    "width": 960,
+    "height": 708,
+    "caption": "Import codes and access your saved 2FA tokens across devices",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "erpnext": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "erpnext-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "frappe.io"
+   }
+  ]
+ },
+ "espanso": {
+  "logo": false,
+  "shots": []
+ },
+ "espocrm": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "espocrm-1.webp",
+    "width": 700,
+    "height": 461,
+    "caption": "",
+    "from": "espocrm.com"
+   }
+  ]
+ },
+ "excalidraw": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "excalidraw-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "excalidraw.com"
+   }
+  ]
+ },
+ "fdroid": {
+  "logo": true,
+  "shots": []
+ },
+ "ffmpeg": {
+  "logo": true,
+  "shots": []
+ },
+ "firefly-iii": {
+  "logo": true,
+  "shots": []
+ },
+ "firefox": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "firefox-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "firefox-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "flameshot": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "flameshot-1.webp",
+    "width": 960,
+    "height": 411,
+    "caption": "Flameshot Usage",
+    "from": "Flathub"
+   },
+   {
+    "file": "flameshot-2.webp",
+    "width": 519,
+    "height": 353,
+    "caption": "Demo of Pixelation, Arrow, Box, And Counter Bubble",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "flutter": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "flutter-1.webp",
+    "width": 937,
+    "height": 461,
+    "caption": "",
+    "from": "flutter.dev"
+   }
+  ]
+ },
+ "fontforge": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "fontforge-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Fontforge showing a glyph being edited",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "forgejo": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "forgejo-1.webp",
+    "width": 960,
+    "height": 502,
+    "caption": "",
+    "from": "forgejo.org"
+   }
+  ]
+ },
+ "formbricks": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "formbricks-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "formbricks.com"
+   }
+  ]
+ },
+ "frappe-hr": {
+  "logo": false,
+  "shots": [
+   {
+    "file": "frappe-hr-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "frappe.io"
+   }
+  ]
+ },
+ "freecad": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "freecad-1.webp",
+    "width": 960,
+    "height": 591,
+    "caption": "Part Design",
+    "from": "Flathub"
+   },
+   {
+    "file": "freecad-2.webp",
+    "width": 960,
+    "height": 591,
+    "caption": "Assembly",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "freetube": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "freetube-1.webp",
+    "width": 960,
+    "height": 671,
+    "caption": "Watching a video",
+    "from": "Flathub"
+   },
+   {
+    "file": "freetube-2.webp",
+    "width": 960,
+    "height": 671,
+    "caption": "Browse videos from subscribed channels",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "freshrss": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "freshrss-1.webp",
+    "width": 600,
+    "height": 300,
+    "caption": "",
+    "from": "freshrss.org"
+   }
+  ]
+ },
+ "fzf": {
+  "logo": true,
+  "shots": []
+ },
+ "gcompris": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "gcompris-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "GCompris main menu",
+    "from": "Flathub"
+   },
+   {
+    "file": "gcompris-2.webp",
+    "width": 960,
+    "height": 632,
+    "caption": "\"Click on an uppercase letter\" activity",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "ghost": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "ghost-1.webp",
+    "width": 960,
+    "height": 481,
+    "caption": "",
+    "from": "ghost.org"
+   }
+  ]
+ },
+ "ghostfolio": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "ghostfolio-1.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "",
+    "from": "ghostfol.io"
+   }
+  ]
+ },
+ "ghostty": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "ghostty-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "ghostty.org"
+   }
+  ]
+ },
+ "gimp": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "gimp-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Scene 4 cut 15 of \"ZeMarmot\" being edited in GIMP. Illustration by Aryeom (CC by-sa 4.0 International)",
+    "from": "Flathub"
+   },
+   {
+    "file": "gimp-2.webp",
+    "width": 960,
+    "height": 524,
+    "caption": "Gull on beach photograph being edited in GIMP. Photo by Iana (CC by-sa 4.0 International)",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "gitea": {
+  "logo": true,
+  "shots": []
+ },
+ "gitleaks": {
+  "logo": false,
+  "shots": []
+ },
+ "gnucash": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "gnucash-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "The account overview page is the starting point for managing your finances",
+    "from": "Flathub"
+   },
+   {
+    "file": "gnucash-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "The checkbook-style register - used for entering financial transactions",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "godot": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "godot-1.webp",
+    "width": 960,
+    "height": 552,
+    "caption": "Texture Viewer",
+    "from": "Flathub"
+   },
+   {
+    "file": "godot-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Godot Editor (2D/UI view)",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "grafana": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "grafana-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "grafana.com"
+   }
+  ]
+ },
+ "grapesjs": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "grapesjs-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "grapesjs.com"
+   }
+  ]
+ },
+ "grist": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "grist-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "getgrist.com"
+   }
+  ]
+ },
+ "handbrake": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "handbrake-1.webp",
+    "width": 624,
+    "height": 351,
+    "caption": "Main window and settings summary",
+    "from": "Flathub"
+   },
+   {
+    "file": "handbrake-2.webp",
+    "width": 624,
+    "height": 351,
+    "caption": "Video resolution and cropping settings",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "handy": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "handy-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "handy.computer"
+   }
+  ]
+ },
+ "harper": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "harper-1.webp",
+    "width": 960,
+    "height": 611,
+    "caption": "",
+    "from": "writewithharper.com"
+   }
+  ]
+ },
+ "heliboard": {
+  "logo": false,
+  "shots": []
+ },
+ "helium": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "helium-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "helium.computer"
+   }
+  ]
+ },
+ "helix": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "helix-1.webp",
+    "width": 960,
+    "height": 725,
+    "caption": "Helix with default theme",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "heroic": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "heroic-1.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Library",
+    "from": "Flathub"
+   },
+   {
+    "file": "heroic-2.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "GamePage",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "home-assistant": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "home-assistant-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "home-assistant.io"
+   }
+  ]
+ },
+ "hoppscotch": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "hoppscotch-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "hoppscotch.io"
+   }
+  ]
+ },
+ "huginn": {
+  "logo": false,
+  "shots": []
+ },
+ "hugo": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "hugo-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "gohugo.io"
+   }
+  ]
+ },
+ "immich": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "immich-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "immich.app"
+   }
+  ]
+ },
+ "inkscape": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "inkscape-1.webp",
+    "width": 960,
+    "height": 590,
+    "caption": "Editing a Flatpak Logo",
+    "from": "Flathub"
+   },
+   {
+    "file": "inkscape-2.webp",
+    "width": 960,
+    "height": 588,
+    "caption": "Multipage editing",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "invokeai": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "invokeai-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "invoke.ai"
+   }
+  ]
+ },
+ "jami": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "jami-1.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "Share, freely and privately",
+    "from": "Flathub"
+   },
+   {
+    "file": "jami-2.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "Group calls with an unlimited number of participants",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "jan": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "jan-1.webp",
+    "width": 960,
+    "height": 743,
+    "caption": "Blank Jan page with 0 threads",
+    "from": "Flathub"
+   },
+   {
+    "file": "jan-2.webp",
+    "width": 960,
+    "height": 737,
+    "caption": "Jan using a search MCP to gather information",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "jasp": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "jasp-1.webp",
+    "width": 960,
+    "height": 681,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "jellyfin": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "jellyfin-1.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Home screen",
+    "from": "Flathub"
+   },
+   {
+    "file": "jellyfin-2.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Movie overview",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "jenkins": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "jenkins-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "jenkins.io"
+   }
+  ]
+ },
+ "jitsi-meet": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "jitsi-meet-1.webp",
+    "width": 519,
+    "height": 760,
+    "caption": "Jitsi Meet launch window with input to join a meeting and recent meetings saved locally.",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "joplin": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "joplin-1.webp",
+    "width": 960,
+    "height": 585,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "joplin-2.webp",
+    "width": 941,
+    "height": 760,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "jupyterlab": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "jupyterlab-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "jupyter.org"
+   }
+  ]
+ },
+ "kanboard": {
+  "logo": true,
+  "shots": []
+ },
+ "kde-connect": {
+  "logo": true,
+  "shots": []
+ },
+ "kdenlive": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "kdenlive-1.webp",
+    "width": 752,
+    "height": 445,
+    "caption": "Dark theme",
+    "from": "Flathub"
+   },
+   {
+    "file": "kdenlive-2.webp",
+    "width": 960,
+    "height": 548,
+    "caption": "Default interface",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "keepassdx": {
+  "logo": false,
+  "shots": []
+ },
+ "keepassxc": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "keepassxc-1.webp",
+    "width": 960,
+    "height": 730,
+    "caption": "Organize with Groups and Entries",
+    "from": "Flathub"
+   },
+   {
+    "file": "keepassxc-2.webp",
+    "width": 960,
+    "height": 683,
+    "caption": "Unlock database",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "kestra": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "kestra-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "kestra.io"
+   }
+  ]
+ },
+ "keycloak": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "keycloak-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "keycloak.org"
+   }
+  ]
+ },
+ "kiwix": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "kiwix-1.webp",
+    "width": 960,
+    "height": 575,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "kiwix-2.webp",
+    "width": 960,
+    "height": 575,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "koboldcpp": {
+  "logo": false,
+  "shots": []
+ },
+ "kodi": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "kodi-1.webp",
+    "width": 752,
+    "height": 423,
+    "caption": "The homescreen keeps your media organized",
+    "from": "Flathub"
+   },
+   {
+    "file": "kodi-2.webp",
+    "width": 752,
+    "height": 423,
+    "caption": "Easily browse your movies and series",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "kolibri": {
+  "logo": false,
+  "shots": []
+ },
+ "kopia": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "kopia-1.webp",
+    "width": 960,
+    "height": 474,
+    "caption": "",
+    "from": "kopia.io"
+   }
+  ]
+ },
+ "koreader": {
+  "logo": true,
+  "shots": []
+ },
+ "krita": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "krita-1.webp",
+    "width": 960,
+    "height": 521,
+    "caption": "Krita is a full-featured digital painting studio",
+    "from": "Flathub"
+   },
+   {
+    "file": "krita-2.webp",
+    "width": 960,
+    "height": 521,
+    "caption": "The startup window now also gives you the latest news about Krita",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "label-studio": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "label-studio-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "labelstud.io"
+   }
+  ]
+ },
+ "languagetool": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "languagetool-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "languagetool.org"
+   }
+  ]
+ },
+ "lazygit": {
+  "logo": false,
+  "shots": []
+ },
+ "leantime": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "leantime-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "leantime.io"
+   }
+  ]
+ },
+ "librechat": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "librechat-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "librechat.ai"
+   }
+  ]
+ },
+ "libreoffice": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "libreoffice-1.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Sample Writer document",
+    "from": "Flathub"
+   },
+   {
+    "file": "libreoffice-2.webp",
+    "width": 752,
+    "height": 436,
+    "caption": "Sample Calc document",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "librewolf": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "librewolf-1.webp",
+    "width": 946,
+    "height": 760,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "limesurvey": {
+  "logo": true,
+  "shots": []
+ },
+ "linux-mint": {
+  "logo": true,
+  "shots": []
+ },
+ "listmonk": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "listmonk-1.webp",
+    "width": 960,
+    "height": 667,
+    "caption": "",
+    "from": "listmonk.app"
+   }
+  ]
+ },
+ "llama-cpp": {
+  "logo": false,
+  "shots": []
+ },
+ "lmms": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "lmms-1.webp",
+    "width": 752,
+    "height": 423,
+    "caption": "The main LMMS window",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "localsend": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "localsend-1.webp",
+    "width": 960,
+    "height": 704,
+    "caption": "Receiving interface",
+    "from": "Flathub"
+   },
+   {
+    "file": "localsend-2.webp",
+    "width": 960,
+    "height": 704,
+    "caption": "Sending interface",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "logseq": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "logseq-1.webp",
+    "width": 882,
+    "height": 760,
+    "caption": "Logseq default page",
+    "from": "Flathub"
+   },
+   {
+    "file": "logseq-2.webp",
+    "width": 882,
+    "height": 760,
+    "caption": "Search in Logseq",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "losslesscut": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "losslesscut-1.webp",
+    "width": 960,
+    "height": 607,
+    "caption": "A screenshot of the main window of LosslessCut",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "luanti": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "luanti-1.webp",
+    "width": 960,
+    "height": 507,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "luanti-2.webp",
+    "width": 752,
+    "height": 457,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "lutris": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "lutris-1.webp",
+    "width": 960,
+    "height": 621,
+    "caption": "Main window",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "mariadb": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "mariadb-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "mariadb.org"
+   }
+  ]
+ },
+ "mastodon": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "mastodon-1.webp",
+    "width": 960,
+    "height": 640,
+    "caption": "",
+    "from": "joinmastodon.org"
+   }
+  ]
+ },
+ "material-maker": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "material-maker-1.webp",
+    "width": 960,
+    "height": 552,
+    "caption": "Editing a procedurally generated texture",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "matomo": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "matomo-1.webp",
+    "width": 960,
+    "height": 606,
+    "caption": "",
+    "from": "matomo.org"
+   }
+  ]
+ },
+ "mautic": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "mautic-1.webp",
+    "width": 960,
+    "height": 320,
+    "caption": "",
+    "from": "mautic.org"
+   }
+  ]
+ },
+ "medusa": {
+  "logo": true,
+  "shots": []
+ },
+ "memos": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "memos-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "usememos.com"
+   }
+  ]
+ },
+ "metabase": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "metabase-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "metabase.com"
+   }
+  ]
+ },
+ "mixxx": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "mixxx-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Mixxx with the default LateNight PaleMoon skin",
+    "from": "Flathub"
+   },
+   {
+    "file": "mixxx-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Mixxx with the LateNight Classic skin",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "mlflow": {
+  "logo": true,
+  "shots": []
+ },
+ "mole": {
+  "logo": false,
+  "shots": []
+ },
+ "moodle": {
+  "logo": true,
+  "shots": []
+ },
+ "mpv": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "mpv-1.webp",
+    "width": 960,
+    "height": 605,
+    "caption": "The main window showing the application in action",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "mumble": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "mumble-1.webp",
+    "width": 960,
+    "height": 567,
+    "caption": "Light and Dark Theme",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "musescore": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "musescore-1.webp",
+    "width": 700,
+    "height": 557,
+    "caption": "Start Center",
+    "from": "Flathub"
+   },
+   {
+    "file": "musescore-2.webp",
+    "width": 960,
+    "height": 539,
+    "caption": "Main application window",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "mypaint": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "mypaint-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "navidrome": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "navidrome-1.webp",
+    "width": 960,
+    "height": 685,
+    "caption": "",
+    "from": "navidrome.org"
+   }
+  ]
+ },
+ "neovim": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "neovim-1.webp",
+    "width": 696,
+    "height": 447,
+    "caption": "Live :substitute feature",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "netbird": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "netbird-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "netbird.io"
+   }
+  ]
+ },
+ "newpipe": {
+  "logo": true,
+  "shots": []
+ },
+ "nextcloud": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "nextcloud-1.webp",
+    "width": 762,
+    "height": 760,
+    "caption": "The options dialog",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "node-red": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "node-red-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "nodered.org"
+   }
+  ]
+ },
+ "novelwriter": {
+  "logo": true,
+  "shots": []
+ },
+ "nuclear": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "nuclear-1.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "",
+    "from": "nuclearplayer.com"
+   }
+  ]
+ },
+ "nvda": {
+  "logo": true,
+  "shots": []
+ },
+ "obs-studio": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "obs-studio-1.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "The OBS Studio window showing a card game, the project website, a video, and a purple rectangle",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "octave": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "octave-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Graphical user interface",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "odoo": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "odoo-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "odoo.com"
+   }
+  ]
+ },
+ "ollama": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "ollama-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "ollama.com"
+   }
+  ]
+ },
+ "onlyoffice": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "onlyoffice-1.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Home",
+    "from": "Flathub"
+   },
+   {
+    "file": "onlyoffice-2.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Docs",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "openboard": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "openboard-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Board mode",
+    "from": "Flathub"
+   },
+   {
+    "file": "openboard-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Web browser",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "openclaw": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "openclaw-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "openclaw.ai"
+   }
+  ]
+ },
+ "opencode": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "opencode-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "opencode.ai"
+   }
+  ]
+ },
+ "opencut": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "opencut-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "opencut.app"
+   }
+  ]
+ },
+ "opencv": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "opencv-1.webp",
+    "width": 720,
+    "height": 405,
+    "caption": "",
+    "from": "opencv.org"
+   }
+  ]
+ },
+ "openproject": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "openproject-1.webp",
+    "width": 960,
+    "height": 502,
+    "caption": "",
+    "from": "openproject.org"
+   }
+  ]
+ },
+ "openrefine": {
+  "logo": true,
+  "shots": []
+ },
+ "openscad": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "openscad-1.webp",
+    "width": 800,
+    "height": 437,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "openscad-2.webp",
+    "width": 800,
+    "height": 465,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "openshot": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "openshot-1.webp",
+    "width": 960,
+    "height": 627,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "openshot-2.webp",
+    "width": 780,
+    "height": 555,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "opentofu": {
+  "logo": true,
+  "shots": []
+ },
+ "openttd": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "openttd-1.webp",
+    "width": 960,
+    "height": 600,
+    "caption": "Plan and manage a growing transport empire",
+    "from": "Flathub"
+   },
+   {
+    "file": "openttd-2.webp",
+    "width": 960,
+    "height": 508,
+    "caption": "Expand your company by connecting towns with rail and road routes",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "optikey": {
+  "logo": false,
+  "shots": []
+ },
+ "orca": {
+  "logo": true,
+  "shots": []
+ },
+ "organic-maps": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "organic-maps-1.webp",
+    "width": 960,
+    "height": 548,
+    "caption": "Routing in light mode",
+    "from": "Flathub"
+   },
+   {
+    "file": "organic-maps-2.webp",
+    "width": 960,
+    "height": 548,
+    "caption": "Routing in dark mode",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "paperless-ngx": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "paperless-ngx-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "docs.paperless-ngx.com"
+   }
+  ]
+ },
+ "payload": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "payload-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "payloadcms.com"
+   }
+  ]
+ },
+ "pdfsam": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "pdfsam-1.webp",
+    "width": 960,
+    "height": 567,
+    "caption": "",
+    "from": "pdfsam.org"
+   }
+  ]
+ },
+ "peazip": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "peazip-1.webp",
+    "width": 960,
+    "height": 613,
+    "caption": "PeaZip file / archive manager",
+    "from": "Flathub"
+   },
+   {
+    "file": "peazip-2.webp",
+    "width": 960,
+    "height": 612,
+    "caption": "Create archive",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "peertube": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "peertube-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "joinpeertube.org"
+   }
+  ]
+ },
+ "pencil2d": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "pencil2d-1.webp",
+    "width": 960,
+    "height": 705,
+    "caption": "The Pencil2D main window.",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "penpot": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "penpot-1.webp",
+    "width": 960,
+    "height": 564,
+    "caption": "",
+    "from": "penpot.app"
+   }
+  ]
+ },
+ "photocraft": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "photocraft-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "photocraft.im"
+   }
+  ]
+ },
+ "photoprism": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "photoprism-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "photoprism.app"
+   }
+  ]
+ },
+ "pihole": {
+  "logo": true,
+  "shots": []
+ },
+ "pixelorama": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "pixelorama-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "A screenshot of Pixelorama's User Interface",
+    "from": "Flathub"
+   },
+   {
+    "file": "pixelorama-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "A screenshot of Pixelorama's User Interface",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "plane": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "plane-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "plane.so"
+   }
+  ]
+ },
+ "plausible": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "plausible-1.webp",
+    "width": 960,
+    "height": 502,
+    "caption": "",
+    "from": "plausible.io"
+   }
+  ]
+ },
+ "playwright": {
+  "logo": false,
+  "shots": []
+ },
+ "podman-desktop": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "podman-desktop-1.webp",
+    "width": 752,
+    "height": 501,
+    "caption": "Main dashboard",
+    "from": "Flathub"
+   },
+   {
+    "file": "podman-desktop-2.webp",
+    "width": 752,
+    "height": 502,
+    "caption": "Main dashboard",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "polars": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "polars-1.webp",
+    "width": 960,
+    "height": 496,
+    "caption": "",
+    "from": "pola.rs"
+   }
+  ]
+ },
+ "portainer": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "portainer-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "portainer.io"
+   }
+  ]
+ },
+ "postgresql": {
+  "logo": true,
+  "shots": []
+ },
+ "postiz": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "postiz-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "postiz.com"
+   }
+  ]
+ },
+ "powertoys": {
+  "logo": false,
+  "shots": []
+ },
+ "prestashop": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "prestashop-1.webp",
+    "width": 960,
+    "height": 489,
+    "caption": "",
+    "from": "prestashop.com"
+   }
+  ]
+ },
+ "prusaslicer": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "prusaslicer-1.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Clear and simple UI",
+    "from": "Flathub"
+   },
+   {
+    "file": "prusaslicer-2.webp",
+    "width": 960,
+    "height": 672,
+    "caption": "Detailed GCode preview",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "pytorch": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "pytorch-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "pytorch.org"
+   }
+  ]
+ },
+ "qgis": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "qgis-1.webp",
+    "width": 752,
+    "height": 364,
+    "caption": "QGIS",
+    "from": "Flathub"
+   },
+   {
+    "file": "qgis-2.webp",
+    "width": 960,
+    "height": 545,
+    "caption": "3D Map View",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "qutebrowser": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "qutebrowser-1.webp",
+    "width": 752,
+    "height": 423,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "qutebrowser-2.webp",
+    "width": 752,
+    "height": 423,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "rapidraw": {
+  "logo": false,
+  "shots": []
+ },
+ "rawtherapee": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "rawtherapee-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Color correction",
+    "from": "Flathub"
+   },
+   {
+    "file": "rawtherapee-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "File browser",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "react-native": {
+  "logo": true,
+  "shots": []
+ },
+ "rectangle": {
+  "logo": true,
+  "shots": []
+ },
+ "restic": {
+  "logo": true,
+  "shots": []
+ },
+ "retroarch": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "retroarch-1.webp",
+    "width": 752,
+    "height": 413,
+    "caption": "RetroArch main menu",
+    "from": "Flathub"
+   },
+   {
+    "file": "retroarch-2.webp",
+    "width": 768,
+    "height": 672,
+    "caption": "RetroArch running the NES",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "ripgrep": {
+  "logo": false,
+  "shots": []
+ },
+ "rufus": {
+  "logo": true,
+  "shots": []
+ },
+ "rustdesk": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "rustdesk-1.webp",
+    "width": 752,
+    "height": 376,
+    "caption": "Remote desktop session",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "sagemath": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "sagemath-1.webp",
+    "width": 472,
+    "height": 130,
+    "caption": "",
+    "from": "sagemath.org"
+   }
+  ]
+ },
+ "saleor": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "saleor-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "saleor.io"
+   }
+  ]
+ },
+ "scikit-learn": {
+  "logo": true,
+  "shots": []
+ },
+ "scratch": {
+  "logo": false,
+  "shots": [
+   {
+    "file": "scratch-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "scratch.mit.edu"
+   }
+  ]
+ },
+ "scrcpy": {
+  "logo": false,
+  "shots": []
+ },
+ "scribus": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "scribus-1.webp",
+    "width": 960,
+    "height": 680,
+    "caption": "Main Window with blank page",
+    "from": "Flathub"
+   },
+   {
+    "file": "scribus-2.webp",
+    "width": 960,
+    "height": 674,
+    "caption": "Properties window",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "seafile": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "seafile-1.webp",
+    "width": 960,
+    "height": 501,
+    "caption": "The Seafile main window and the built-in cloud file browser",
+    "from": "Flathub"
+   },
+   {
+    "file": "seafile-2.webp",
+    "width": 960,
+    "height": 648,
+    "caption": "The Seafile setup window on the page to add an account",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "seaweedfs": {
+  "logo": true,
+  "shots": []
+ },
+ "servo": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "servo-1.webp",
+    "width": 407,
+    "height": 186,
+    "caption": "",
+    "from": "servo.org"
+   }
+  ]
+ },
+ "sharex": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "sharex-1.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "",
+    "from": "getsharex.com"
+   }
+  ]
+ },
+ "shotcut": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "shotcut-1.webp",
+    "width": 960,
+    "height": 593,
+    "caption": "Wide Format Support",
+    "from": "Flathub"
+   },
+   {
+    "file": "shotcut-2.webp",
+    "width": 736,
+    "height": 500,
+    "caption": "Audio Features",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "signal": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "signal-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "signal.org"
+   }
+  ]
+ },
+ "siyuan": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "siyuan-1.webp",
+    "width": 960,
+    "height": 603,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "siyuan-2.webp",
+    "width": 960,
+    "height": 599,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "spotube": {
+  "logo": true,
+  "shots": []
+ },
+ "sqlitebrowser": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "sqlitebrowser-1.webp",
+    "width": 647,
+    "height": 553,
+    "caption": "DB Browser for SQLite, executing query",
+    "from": "Flathub"
+   },
+   {
+    "file": "sqlitebrowser-2.webp",
+    "width": 879,
+    "height": 552,
+    "caption": "DB Browser for SQLite, browsing data with plot",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "starship": {
+  "logo": true,
+  "shots": []
+ },
+ "stats": {
+  "logo": false,
+  "shots": []
+ },
+ "stellarium": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "stellarium-1.webp",
+    "width": 670,
+    "height": 501,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "stellarium-2.webp",
+    "width": 670,
+    "height": 501,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "stoat": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "stoat-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "stoat.chat"
+   }
+  ]
+ },
+ "storybook": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "storybook-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "storybook.js.org"
+   }
+  ]
+ },
+ "strapi": {
+  "logo": true,
+  "shots": []
+ },
+ "strawberry": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "strawberry-1.webp",
+    "width": 960,
+    "height": 558,
+    "caption": "Song playing showing context",
+    "from": "Flathub"
+   },
+   {
+    "file": "strawberry-2.webp",
+    "width": 960,
+    "height": 558,
+    "caption": "Collection overview",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "strix": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "strix-1.webp",
+    "width": 960,
+    "height": 502,
+    "caption": "",
+    "from": "strix.ai"
+   }
+  ]
+ },
+ "sumatrapdf": {
+  "logo": false,
+  "shots": []
+ },
+ "supabase": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "supabase-1.webp",
+    "width": 960,
+    "height": 480,
+    "caption": "",
+    "from": "supabase.com"
+   }
+  ]
+ },
+ "super-productivity": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "super-productivity-1.webp",
+    "width": 960,
+    "height": 729,
+    "caption": "Today view with scheduled tasks and current work",
+    "from": "Flathub"
+   },
+   {
+    "file": "super-productivity-2.webp",
+    "width": 960,
+    "height": 729,
+    "caption": "Weekly planner for arranging tasks across upcoming days",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "superset": {
+  "logo": true,
+  "shots": []
+ },
+ "supertuxkart": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "supertuxkart-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Normal Race",
+    "from": "Flathub"
+   },
+   {
+    "file": "supertuxkart-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "Battle",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "sure": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "sure-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "sure.am"
+   }
+  ]
+ },
+ "syncthing": {
+  "logo": true,
+  "shots": []
+ },
+ "synfig": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "synfig-1.webp",
+    "width": 960,
+    "height": 598,
+    "caption": "Synfig Studio main window",
+    "from": "Flathub"
+   },
+   {
+    "file": "synfig-2.webp",
+    "width": 960,
+    "height": 598,
+    "caption": "Synfig Studio main window",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "taiga": {
+  "logo": true,
+  "shots": []
+ },
+ "tasks-org": {
+  "logo": false,
+  "shots": []
+ },
+ "tauri": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "tauri-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "tauri.app"
+   }
+  ]
+ },
+ "tenacity": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "tenacity-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "thunderbird": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "thunderbird-1.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "thunderbird-2.webp",
+    "width": 960,
+    "height": 540,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "tor-browser": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "tor-browser-1.webp",
+    "width": 935,
+    "height": 760,
+    "caption": "Window to change Tor Browser Launcher settings",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "trilium": {
+  "logo": false,
+  "shots": []
+ },
+ "twenty": {
+  "logo": true,
+  "shots": []
+ },
+ "typst": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "typst-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "typst.app"
+   }
+  ]
+ },
+ "ublock-origin": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "ublock-origin-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "ublockorigin.com"
+   }
+  ]
+ },
+ "umami": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "umami-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "umami.is"
+   }
+  ]
+ },
+ "uptime-kuma": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "uptime-kuma-1.webp",
+    "width": 960,
+    "height": 679,
+    "caption": "",
+    "from": "uptimekuma.org"
+   }
+  ]
+ },
+ "valkey": {
+  "logo": true,
+  "shots": []
+ },
+ "vaultwarden": {
+  "logo": true,
+  "shots": []
+ },
+ "ventoy": {
+  "logo": false,
+  "shots": []
+ },
+ "veracrypt": {
+  "logo": false,
+  "shots": []
+ },
+ "vikunja": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "vikunja-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "vikunja.io"
+   }
+  ]
+ },
+ "virtualbox": {
+  "logo": true,
+  "shots": []
+ },
+ "vlc": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "vlc-1.webp",
+    "width": 960,
+    "height": 662,
+    "caption": "",
+    "from": "Flathub"
+   },
+   {
+    "file": "vlc-2.webp",
+    "width": 940,
+    "height": 719,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "voicebox": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "voicebox-1.webp",
+    "width": 960,
+    "height": 502,
+    "caption": "",
+    "from": "voicebox.sh"
+   }
+  ]
+ },
+ "vscodium": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "vscodium-1.webp",
+    "width": 752,
+    "height": 506,
+    "caption": "Reading a Markdown file",
+    "from": "Flathub"
+   },
+   {
+    "file": "vscodium-2.webp",
+    "width": 752,
+    "height": 506,
+    "caption": "Reading a Python example file",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "warp": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "warp-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "warp.dev"
+   }
+  ]
+ },
+ "webstudio": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "webstudio-1.webp",
+    "width": 960,
+    "height": 541,
+    "caption": "",
+    "from": "webstudio.is"
+   }
+  ]
+ },
+ "wekan": {
+  "logo": true,
+  "shots": []
+ },
+ "whisper-cpp": {
+  "logo": false,
+  "shots": []
+ },
+ "wireguard": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "wireguard-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "wireguard.com"
+   }
+  ]
+ },
+ "woocommerce": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "woocommerce-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "woocommerce.com"
+   }
+  ]
+ },
+ "wordpress": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "wordpress-1.webp",
+    "width": 960,
+    "height": 504,
+    "caption": "",
+    "from": "wordpress.org"
+   }
+  ]
+ },
+ "xournalpp": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "xournalpp-1.webp",
+    "width": 960,
+    "height": 505,
+    "caption": "Note taking",
+    "from": "Flathub"
+   },
+   {
+    "file": "xournalpp-2.webp",
+    "width": 960,
+    "height": 505,
+    "caption": "PDF annotation",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "yunohost": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "yunohost-1.webp",
+    "width": 960,
+    "height": 576,
+    "caption": "",
+    "from": "yunohost.org"
+   }
+  ]
+ },
+ "zed": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "zed-1.webp",
+    "width": 960,
+    "height": 735,
+    "caption": "Zed with a large project open, showing language server and gitblame support",
+    "from": "Flathub"
+   },
+   {
+    "file": "zed-2.webp",
+    "width": 960,
+    "height": 735,
+    "caption": "Zed with a file open and a channel message thread in the right sidebar",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "zen-browser": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "zen-browser-1.webp",
+    "width": 960,
+    "height": 662,
+    "caption": "",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "zettlr": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "zettlr-1.webp",
+    "width": 960,
+    "height": 523,
+    "caption": "Zettlr's frontpage in dark mode",
+    "from": "Flathub"
+   },
+   {
+    "file": "zettlr-2.webp",
+    "width": 600,
+    "height": 400,
+    "caption": "Theme's supported by Zettlr",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "zotero": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "zotero-1.webp",
+    "width": 960,
+    "height": 612,
+    "caption": "Zotero main window",
+    "from": "Flathub"
+   },
+   {
+    "file": "zotero-2.webp",
+    "width": 960,
+    "height": 612,
+    "caption": "Zotero built-in PDF reader",
+    "from": "Flathub"
+   }
+  ]
+ },
+ "zulip": {
+  "logo": true,
+  "shots": [
+   {
+    "file": "zulip-1.webp",
+    "width": 960,
+    "height": 655,
+    "caption": "Light theme",
+    "from": "Flathub"
+   },
+   {
+    "file": "zulip-2.webp",
+    "width": 960,
+    "height": 655,
+    "caption": "Dark theme",
+    "from": "Flathub"
+   }
+  ]
+ }
+}

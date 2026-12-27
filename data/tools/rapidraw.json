@@ -1,0 +1,36 @@
+{
+  "name": "RapidRAW",
+  "tagline": "A fresh, fast take on RAW editing",
+  "overview": "A young GPU-accelerated RAW editor with a clean, modern interface inspired by familiar photo workflows.",
+  "features": [
+    "Non-destructive edits",
+    "GPU rendering",
+    "Masking",
+    "Library view"
+  ],
+  "limitations": "It is a new project, so expect rough edges and quick change.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/CyberTimon/RapidRAW",
+  "website": "https://github.com/CyberTimon/RapidRAW",
+  "docs": "https://github.com/CyberTimon/RapidRAW#readme",
+  "categories": [
+    "photo"
+  ],
+  "tags": [
+    "raw",
+    "photography",
+    "gpu"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

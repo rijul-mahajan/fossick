@@ -1,0 +1,40 @@
+{
+  "name": "listmonk",
+  "tagline": "Newsletters at any scale",
+  "overview": "A single fast program that handles mailing lists, templates and campaigns, even with millions of subscribers.",
+  "features": [
+    "Very high throughput",
+    "Templates and visual editor",
+    "Segments using SQL",
+    "Bounce handling"
+  ],
+  "limitations": "You need your own email sending service, and deliverability is up to you.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/knadh/listmonk",
+  "website": "https://listmonk.app",
+  "docs": "https://listmonk.app/docs/",
+  "categories": [
+    "marketing",
+    "communication"
+  ],
+  "tags": [
+    "newsletter",
+    "email",
+    "mailing list"
+  ],
+  "integrations": [
+    "SMTP",
+    "API",
+    "OIDC"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "BigBlueButton",
+  "tagline": "A virtual classroom built for teaching",
+  "overview": "Video, shared whiteboards, breakout rooms and polls, designed with teachers and connected to common learning platforms.",
+  "features": [
+    "Multi-user whiteboard",
+    "Breakout rooms and polls",
+    "Recording with playback",
+    "Moodle and Canvas integration"
+  ],
+  "limitations": "It needs a dedicated Linux server with good bandwidth.",
+  "license": "LGPL-3.0",
+  "repo": "https://github.com/bigbluebutton/bigbluebutton",
+  "website": "https://bigbluebutton.org",
+  "docs": "https://docs.bigbluebutton.org",
+  "categories": [
+    "education",
+    "communication"
+  ],
+  "tags": [
+    "online classes",
+    "video conferencing",
+    "whiteboard"
+  ],
+  "integrations": [
+    "Moodle",
+    "LTI",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

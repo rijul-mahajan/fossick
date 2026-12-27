@@ -1,0 +1,44 @@
+{
+  "name": "NetBird",
+  "tagline": "Connect all your machines into one private network",
+  "overview": "NetBird builds encrypted links between laptops, servers and phones, with access rules managed from a web dashboard.",
+  "features": [
+    "WireGuard mesh",
+    "Access policies",
+    "Single sign-on",
+    "Self-hosted control server"
+  ],
+  "limitations": "The server components use AGPL, while clients are BSD. Some enterprise features are paid.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/netbirdio/netbird",
+  "website": "https://netbird.io",
+  "docs": "https://docs.netbird.io",
+  "categories": [
+    "security",
+    "self-hosting"
+  ],
+  "tags": [
+    "vpn",
+    "mesh network",
+    "zero trust"
+  ],
+  "integrations": [
+    "WireGuard",
+    "OIDC"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker",
+    "cli"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "added": "2026-12-27",
+  "licenseNote": "Clients are BSD-3-Clause. The management, signal and relay servers are AGPL-3.0."
+}

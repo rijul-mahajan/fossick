@@ -1,0 +1,38 @@
+{
+  "name": "EspoCRM",
+  "tagline": "A tidy CRM that small teams can manage",
+  "overview": "Track leads, contacts, deals and support cases in a light interface you can reshape without code.",
+  "features": [
+    "Leads and opportunities",
+    "Email integration",
+    "Custom fields and layouts",
+    "Calendar and calls"
+  ],
+  "limitations": "Advanced workflows and reports are sold as paid extensions.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/espocrm/espocrm",
+  "website": "https://www.espocrm.com",
+  "docs": "https://docs.espocrm.com",
+  "categories": [
+    "business"
+  ],
+  "tags": [
+    "crm",
+    "sales",
+    "contacts"
+  ],
+  "integrations": [
+    "API",
+    "LDAP",
+    "OIDC"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

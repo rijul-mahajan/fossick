@@ -1,0 +1,42 @@
+{
+  "name": "OpenTofu",
+  "tagline": "Infrastructure as code that stays open",
+  "overview": "The Linux Foundation's fork of Terraform lets you describe cloud infrastructure in files and apply changes safely.",
+  "features": [
+    "Compatible with Terraform providers",
+    "State encryption",
+    "Plan before you apply",
+    "Neutral governance"
+  ],
+  "limitations": "Differences from recent Terraform versions are growing, so check before you switch.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/opentofu/opentofu",
+  "website": "https://opentofu.org",
+  "docs": "https://opentofu.org/docs/",
+  "categories": [
+    "dev",
+    "automation"
+  ],
+  "tags": [
+    "infrastructure as code",
+    "cloud",
+    "terraform"
+  ],
+  "integrations": [
+    "AWS",
+    "Azure",
+    "Google Cloud"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "brew": "opentofu",
+  "added": "2026-12-27"
+}

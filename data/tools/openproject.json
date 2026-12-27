@@ -1,0 +1,41 @@
+{
+  "name": "OpenProject",
+  "tagline": "Serious project management, self-hosted",
+  "overview": "Classic, agile and hybrid planning with Gantt charts, boards, budgets and time tracking, used by public bodies and engineering teams.",
+  "features": [
+    "Gantt charts and roadmaps",
+    "Scrum and kanban boards",
+    "Time and cost tracking",
+    "Meetings and wikis"
+  ],
+  "limitations": "This listing covers the Community edition. Some board types and single sign-on options need the enterprise add-on.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/opf/openproject",
+  "website": "https://www.openproject.org",
+  "docs": "https://www.openproject.org/docs/",
+  "categories": [
+    "projects",
+    "business"
+  ],
+  "tags": [
+    "project management",
+    "gantt",
+    "agile",
+    "time tracking"
+  ],
+  "integrations": [
+    "Nextcloud",
+    "API",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

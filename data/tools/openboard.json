@@ -1,0 +1,37 @@
+{
+  "name": "OpenBoard",
+  "tagline": "An interactive whiteboard for teachers",
+  "overview": "Write over documents, images and web pages, on a projector or an interactive display. Made with schools in mind.",
+  "features": [
+    "Works with pens and displays",
+    "Annotate the desktop",
+    "Page library",
+    "Podcast recording"
+  ],
+  "limitations": "Not designed for remote collaboration.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/OpenBoard-org/OpenBoard",
+  "website": "https://openboard.ch",
+  "docs": "https://github.com/OpenBoard-org/OpenBoard/wiki",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "whiteboard",
+    "teaching",
+    "classroom"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "ch.openboard.OpenBoard",
+  "brew": "cask:openboard",
+  "added": "2026-12-27"
+}

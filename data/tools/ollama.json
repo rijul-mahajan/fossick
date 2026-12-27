@@ -1,0 +1,43 @@
+{
+  "name": "Ollama",
+  "tagline": "Run open language models with one command",
+  "overview": "Ollama downloads, configures and serves models on your own computer. Many chat apps and editors in this directory can use it as their engine.",
+  "features": [
+    "One-line model downloads",
+    "Local API for other apps",
+    "CPU and GPU support",
+    "Windows, macOS and Linux"
+  ],
+  "limitations": "Model weights have their own licences, some of them restrictive. Optional cloud models are a separate paid service.",
+  "license": "MIT",
+  "repo": "https://github.com/ollama/ollama",
+  "website": "https://ollama.com",
+  "docs": "https://docs.ollama.com",
+  "categories": [
+    "local-llms",
+    "ai"
+  ],
+  "tags": [
+    "llm",
+    "local ai",
+    "model runner"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "none",
+  "gpu": true,
+  "pick": true,
+  "brew": "ollama",
+  "added": "2026-12-27"
+}

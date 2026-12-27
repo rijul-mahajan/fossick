@@ -1,0 +1,44 @@
+{
+  "name": "OpenClaw",
+  "tagline": "A personal AI assistant you host and message",
+  "overview": "OpenClaw runs on your own hardware, answers through the chat apps you already use and carries out tasks on your behalf.",
+  "features": [
+    "Works through familiar chat apps",
+    "Local-first gateway",
+    "Skills and scheduled tasks",
+    "Choice of models"
+  ],
+  "limitations": "An agent with access to your accounts can be tricked by malicious messages. Limit what it can reach, and expect to pay for hosted models.",
+  "license": "MIT",
+  "repo": "https://github.com/openclaw/openclaw",
+  "website": "https://openclaw.ai",
+  "docs": "https://docs.openclaw.ai",
+  "categories": [
+    "ai",
+    "automation"
+  ],
+  "tags": [
+    "personal assistant",
+    "ai agent",
+    "chat"
+  ],
+  "integrations": [
+    "WhatsApp",
+    "Telegram",
+    "Slack",
+    "Ollama"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

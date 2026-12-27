@@ -1,0 +1,45 @@
+{
+  "name": "Inkscape",
+  "tagline": "Professional vector drawing with SVG at its heart",
+  "overview": "Logos, icons, diagrams and illustrations, drawn with precise path tools and saved in an open web standard.",
+  "features": [
+    "Node editing and Boolean operations",
+    "Path effects and gradients",
+    "Text on path",
+    "Imports PDF, EPS and AI files",
+    "Extensions"
+  ],
+  "limitations": "CMYK print work is still limited, and the macOS version feels less native than on other systems.",
+  "license": "GPL-2.0",
+  "repo": "https://gitlab.com/inkscape/inkscape",
+  "website": "https://inkscape.org",
+  "docs": "https://inkscape.org/learn/",
+  "categories": [
+    "illustration",
+    "design"
+  ],
+  "tags": [
+    "vector",
+    "svg",
+    "illustration",
+    "logo"
+  ],
+  "integrations": [
+    "SVG",
+    "PDF"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.inkscape.Inkscape",
+  "brew": "cask:inkscape",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later, with parts under GPL-3.0 or later."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Bagisto",
+  "tagline": "A Laravel shop with room to grow",
+  "overview": "A friendly starting point for PHP developers building single shops or larger marketplaces.",
+  "features": [
+    "Several stock locations",
+    "Multiple channels and languages",
+    "Customer groups",
+    "Headless option"
+  ],
+  "limitations": "Marketplace and other large features are paid extensions.",
+  "license": "MIT",
+  "repo": "https://github.com/bagisto/bagisto",
+  "website": "https://bagisto.com",
+  "docs": "https://docs.bagisto.com",
+  "categories": [
+    "ecommerce"
+  ],
+  "tags": [
+    "online shop",
+    "laravel",
+    "marketplace"
+  ],
+  "integrations": [
+    "PayPal",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "gem": true,
+  "added": "2026-12-27"
+}

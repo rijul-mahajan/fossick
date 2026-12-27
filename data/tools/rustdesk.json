@@ -1,0 +1,43 @@
+{
+  "name": "RustDesk",
+  "tagline": "Remote desktop without the middleman",
+  "overview": "Help a relative or reach your office computer, using the public relay or your own server.",
+  "features": [
+    "Works out of the box",
+    "End-to-end encryption",
+    "File transfer",
+    "Self-hosted relay"
+  ],
+  "limitations": "Be wary of strangers asking you to install it, a common scam. Address books and web console features need the paid server.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/rustdesk/rustdesk",
+  "website": "https://rustdesk.com",
+  "docs": "https://rustdesk.com/docs/",
+  "categories": [
+    "system",
+    "business",
+    "communication"
+  ],
+  "tags": [
+    "remote desktop",
+    "support",
+    "screen sharing"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "files",
+  "flathub": "com.rustdesk.RustDesk",
+  "brew": "cask:rustdesk",
+  "added": "2026-12-27"
+}

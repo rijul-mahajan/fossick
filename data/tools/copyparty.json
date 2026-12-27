@@ -1,0 +1,43 @@
+{
+  "name": "copyparty",
+  "tagline": "Turn any device into a file server",
+  "overview": "One Python file gives you resumable uploads, a media player and file sharing through the browser.",
+  "features": [
+    "Resumable, parallel uploads",
+    "WebDAV, FTP and SFTP",
+    "Music and image viewer",
+    "No dependencies needed"
+  ],
+  "limitations": "The interface is playful and packed. Read about permissions before exposing it to the internet.",
+  "license": "MIT",
+  "repo": "https://github.com/9001/copyparty",
+  "website": "https://github.com/9001/copyparty",
+  "docs": "https://github.com/9001/copyparty#readme",
+  "categories": [
+    "files",
+    "self-hosting"
+  ],
+  "tags": [
+    "file server",
+    "upload",
+    "sharing"
+  ],
+  "integrations": [
+    "WebDAV",
+    "FTP"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "docker",
+    "cli"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

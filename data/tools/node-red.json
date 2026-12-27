@@ -1,0 +1,41 @@
+{
+  "name": "Node-RED",
+  "tagline": "Wire together devices and services",
+  "overview": "Drag nodes onto a canvas and connect them. It is loved for home automation, sensors and quick integrations.",
+  "features": [
+    "Visual flow editor",
+    "Thousands of community nodes",
+    "Runs on a Raspberry Pi",
+    "Dashboards"
+  ],
+  "limitations": "Large flows get tangled, and there are few ready-made connectors for business apps.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/node-red/node-red",
+  "website": "https://nodered.org",
+  "docs": "https://nodered.org/docs/",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "low-code",
+    "iot",
+    "flows"
+  ],
+  "integrations": [
+    "MQTT",
+    "Home Assistant",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

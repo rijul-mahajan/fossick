@@ -1,0 +1,41 @@
+{
+  "name": "LanguageTool",
+  "tagline": "Grammar and style checking in many languages",
+  "overview": "The open-source proofreading engine catches grammar, style and spelling mistakes, and you can run it on your own machine.",
+  "features": [
+    "More than 20 languages",
+    "Self-hosted server and API",
+    "LibreOffice integration",
+    "Custom rules"
+  ],
+  "limitations": "This listing covers the open-source engine. The hosted service, its browser add-ons and its premium checks are proprietary.",
+  "license": "LGPL-2.1",
+  "repo": "https://github.com/languagetool-org/languagetool",
+  "website": "https://languagetool.org",
+  "docs": "https://dev.languagetool.org",
+  "categories": [
+    "writing",
+    "accessibility"
+  ],
+  "tags": [
+    "grammar",
+    "spelling",
+    "proofreading"
+  ],
+  "integrations": [
+    "LibreOffice",
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "languagetool",
+  "added": "2026-12-27"
+}

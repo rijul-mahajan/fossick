@@ -1,0 +1,42 @@
+{
+  "name": "Ardour",
+  "tagline": "A professional recording studio in software",
+  "overview": "Record, edit and mix any number of tracks with flexible routing and full automation. Ardour is made for musicians, engineers and composers.",
+  "features": [
+    "Unlimited tracks and routing",
+    "MIDI editing and live clips",
+    "Plugin support",
+    "Video soundtrack tools"
+  ],
+  "limitations": "The project asks for payment for ready-made installers from its site. The source is free, and Linux distributions package it at no cost.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/Ardour/ardour",
+  "website": "https://ardour.org",
+  "docs": "https://manual.ardour.org",
+  "categories": [
+    "audio"
+  ],
+  "tags": [
+    "daw",
+    "recording",
+    "mixing",
+    "midi"
+  ],
+  "integrations": [
+    "VST3",
+    "LV2",
+    "JACK"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "flathub": "org.ardour.Ardour",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later."
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Anki",
+  "tagline": "Remember anything with smart flashcards",
+  "overview": "Anki shows each card just before you would forget it. Medical students and language learners swear by it.",
+  "features": [
+    "Proven spaced repetition",
+    "Audio, images and LaTeX on cards",
+    "Huge library of shared decks",
+    "Add-ons",
+    "Free sync"
+  ],
+  "limitations": "The desktop app and AnkiDroid are free. The official iPhone app is a paid, closed-source product.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/ankitects/anki",
+  "website": "https://apps.ankiweb.net",
+  "docs": "https://docs.ankiweb.net",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "flashcards",
+    "spaced repetition",
+    "memory",
+    "languages"
+  ],
+  "integrations": [
+    "Python"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "net.ankiweb.Anki",
+  "brew": "cask:anki",
+  "added": "2026-12-27",
+  "licenseNote": "AGPL-3.0 or later, with some parts under BSD-3-Clause."
+}

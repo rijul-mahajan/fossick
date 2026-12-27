@@ -1,0 +1,41 @@
+{
+  "name": "KOReader",
+  "tagline": "A better reader for your e-reader",
+  "overview": "Install KOReader on a Kindle, Kobo or PocketBook and gain fine control over type, margins and PDF reflow.",
+  "features": [
+    "EPUB, PDF, DjVu and more",
+    "Reflows scanned PDFs",
+    "Dictionaries and statistics",
+    "Wireless calibre transfer"
+  ],
+  "limitations": "Installing it on a Kindle first requires jailbreaking the device.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/koreader/koreader",
+  "website": "https://koreader.rocks",
+  "docs": "https://koreader.rocks/user_guide/",
+  "categories": [
+    "media",
+    "mobile"
+  ],
+  "tags": [
+    "ebook",
+    "reader",
+    "kindle",
+    "kobo"
+  ],
+  "integrations": [
+    "calibre",
+    "Wikipedia"
+  ],
+  "platforms": [
+    "android",
+    "linux",
+    "macos"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

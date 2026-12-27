@@ -1,0 +1,39 @@
+{
+  "name": "Plane",
+  "tagline": "Issues, cycles and docs for product teams",
+  "overview": "A modern tracker for planning sprints, grouping work into modules and keeping specifications beside the tasks.",
+  "features": [
+    "Issues with several layouts",
+    "Cycles and modules",
+    "Pages for docs",
+    "Analytics"
+  ],
+  "limitations": "This listing covers the Community edition. Epics, time tracking and some integrations belong to paid editions.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/makeplane/plane",
+  "website": "https://plane.so",
+  "docs": "https://docs.plane.so",
+  "categories": [
+    "projects",
+    "dev"
+  ],
+  "tags": [
+    "issue tracking",
+    "sprints",
+    "roadmap"
+  ],
+  "integrations": [
+    "GitHub",
+    "Slack",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

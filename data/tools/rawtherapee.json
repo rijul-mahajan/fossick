@@ -1,0 +1,37 @@
+{
+  "name": "RawTherapee",
+  "tagline": "Detailed control over RAW development",
+  "overview": "A RAW processor prized for its demosaicing, sharpening and noise reduction, with a deep set of colour tools.",
+  "features": [
+    "Several demosaicing algorithms",
+    "Advanced sharpening and noise reduction",
+    "Local adjustments",
+    "Batch processing"
+  ],
+  "limitations": "No photo library or tagging to speak of. It works directly with folders.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/RawTherapee/RawTherapee",
+  "website": "https://www.rawtherapee.com",
+  "docs": "https://rawpedia.rawtherapee.com",
+  "categories": [
+    "photo"
+  ],
+  "tags": [
+    "raw",
+    "photography",
+    "colour"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "flathub": "com.rawtherapee.RawTherapee",
+  "brew": "cask:rawtherapee",
+  "added": "2026-12-27"
+}

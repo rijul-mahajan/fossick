@@ -1,0 +1,41 @@
+{
+  "name": "Coolify",
+  "tagline": "Your own Heroku, on any server",
+  "overview": "Connect a server and deploy apps, databases and hundreds of ready-made services from a web dashboard.",
+  "features": [
+    "Push to deploy from Git",
+    "One-click services",
+    "Automatic HTTPS",
+    "Database backups"
+  ],
+  "limitations": "You still look after the server beneath it. The hosted control panel is an optional paid service.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/coollabsio/coolify",
+  "website": "https://coolify.io",
+  "docs": "https://coolify.io/docs/",
+  "categories": [
+    "self-hosting",
+    "dev"
+  ],
+  "tags": [
+    "paas",
+    "deployment",
+    "docker"
+  ],
+  "integrations": [
+    "Git",
+    "Docker",
+    "S3",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

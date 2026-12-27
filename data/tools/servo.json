@@ -1,0 +1,38 @@
+{
+  "name": "Servo",
+  "tagline": "A new web engine, written in Rust",
+  "overview": "Servo is a fresh, embeddable browser engine hosted by Linux Foundation Europe. It is worth watching if you care about a diverse web.",
+  "features": [
+    "Memory-safe Rust code",
+    "Parallel layout",
+    "Made for embedding",
+    "Regular releases"
+  ],
+  "limitations": "Experimental. It is not ready to be your daily browser.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/servo/servo",
+  "website": "https://servo.org",
+  "docs": "https://book.servo.org",
+  "categories": [
+    "browsers",
+    "dev"
+  ],
+  "tags": [
+    "browser engine",
+    "rust",
+    "web"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

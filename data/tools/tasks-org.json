@@ -1,0 +1,38 @@
+{
+  "name": "Tasks.org",
+  "tagline": "A thoughtful to-do app for Android",
+  "overview": "Tasks offers subtasks, filters, location reminders and widgets, and syncs with services you may already run.",
+  "features": [
+    "Works offline",
+    "CalDAV and Nextcloud sync",
+    "Location reminders",
+    "Highly configurable widgets"
+  ],
+  "limitations": "Its own sync service and some sync options ask for a subscription in the Google Play build. The F-Droid build is free.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/tasks/tasks",
+  "website": "https://tasks.org",
+  "docs": "https://tasks.org/docs/",
+  "categories": [
+    "productivity",
+    "mobile"
+  ],
+  "tags": [
+    "to-do",
+    "reminders",
+    "android"
+  ],
+  "integrations": [
+    "CalDAV",
+    "Google Tasks"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "files",
+  "gem": true,
+  "added": "2026-12-27"
+}

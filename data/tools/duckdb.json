@@ -1,0 +1,46 @@
+{
+  "name": "DuckDB",
+  "tagline": "Analytics on your laptop, at surprising speed",
+  "overview": "Query CSV, Parquet and JSON files directly with SQL. No server and no import step.",
+  "features": [
+    "Queries files directly",
+    "Columnar engine",
+    "Python, R and more",
+    "Single small binary"
+  ],
+  "limitations": "Made for analysis by one process at a time, not as a live application database.",
+  "license": "MIT",
+  "repo": "https://github.com/duckdb/duckdb",
+  "website": "https://duckdb.org",
+  "docs": "https://duckdb.org/docs/",
+  "categories": [
+    "data",
+    "databases"
+  ],
+  "tags": [
+    "sql",
+    "analytics",
+    "parquet",
+    "csv"
+  ],
+  "integrations": [
+    "Python",
+    "R",
+    "Parquet",
+    "S3"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "brew": "duckdb",
+  "added": "2026-12-27"
+}

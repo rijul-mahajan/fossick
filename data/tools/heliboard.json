@@ -1,0 +1,36 @@
+{
+  "name": "HeliBoard",
+  "tagline": "An Android keyboard that keeps secrets",
+  "overview": "A customisable keyboard that never connects to the internet, so nothing you type can leave the phone.",
+  "features": [
+    "No internet permission",
+    "Themes and layouts",
+    "Suggestions in many languages",
+    "Clipboard history"
+  ],
+  "limitations": "Glide typing needs a separate proprietary library, and voice typing needs another app.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/HeliBorg/HeliBoard",
+  "website": "https://github.com/HeliBorg/HeliBoard",
+  "docs": "https://github.com/HeliBorg/HeliBoard/wiki",
+  "categories": [
+    "mobile",
+    "accessibility"
+  ],
+  "tags": [
+    "keyboard",
+    "typing",
+    "privacy",
+    "android"
+  ],
+  "integrations": [],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "added": "2026-12-27"
+}

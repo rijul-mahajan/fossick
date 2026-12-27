@@ -1,0 +1,41 @@
+{
+  "name": "GNU Octave",
+  "tagline": "Numerical computing that reads MATLAB scripts",
+  "overview": "Octave solves linear and non-linear problems, plots results and runs many MATLAB files with little or no change.",
+  "features": [
+    "Largely MATLAB-compatible syntax",
+    "2D and 3D plotting",
+    "Add-on packages",
+    "Desktop interface"
+  ],
+  "limitations": "There is no Simulink equivalent, and it is often slower than MATLAB.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/gnu-octave/octave",
+  "website": "https://octave.org",
+  "docs": "https://docs.octave.org/latest/",
+  "categories": [
+    "science",
+    "education"
+  ],
+  "tags": [
+    "maths",
+    "numerical",
+    "matlab"
+  ],
+  "integrations": [
+    "MATLAB"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "flathub": "org.octave.Octave",
+  "brew": "octave",
+  "added": "2026-12-27"
+}

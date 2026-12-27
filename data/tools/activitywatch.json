@@ -1,0 +1,40 @@
+{
+  "name": "ActivityWatch",
+  "tagline": "See where your screen time goes, privately",
+  "overview": "ActivityWatch quietly records which apps and sites you use and turns them into timelines. Nothing leaves your device.",
+  "features": [
+    "Automatic tracking",
+    "Browser and editor add-ons",
+    "Categories and timelines",
+    "All data stored locally"
+  ],
+  "limitations": "Devices don't sync by default, and there is no built-in blocking.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/ActivityWatch/activitywatch",
+  "website": "https://activitywatch.net",
+  "docs": "https://docs.activitywatch.net",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "time tracking",
+    "privacy",
+    "analytics"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "brew": "cask:activitywatch",
+  "added": "2026-12-27"
+}

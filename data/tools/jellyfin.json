@@ -1,0 +1,48 @@
+{
+  "name": "Jellyfin",
+  "tagline": "Stream your own films, shows and music",
+  "overview": "Jellyfin turns a folder of media into a private streaming service with apps for phones and televisions. Every feature is included.",
+  "features": [
+    "Films, shows, music and books",
+    "Hardware transcoding",
+    "Live TV and recording",
+    "Apps for most devices"
+  ],
+  "limitations": "You supply the media. Watching away from home means setting up remote access yourself.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/jellyfin/jellyfin",
+  "website": "https://jellyfin.org",
+  "docs": "https://jellyfin.org/docs/",
+  "categories": [
+    "media",
+    "self-hosting"
+  ],
+  "tags": [
+    "media server",
+    "streaming",
+    "movies",
+    "music"
+  ],
+  "integrations": [
+    "LDAP",
+    "DLNA",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "pick": true,
+  "flathub": "org.jellyfin.JellyfinServer",
+  "brew": "cask:jellyfin",
+  "added": "2026-12-27"
+}

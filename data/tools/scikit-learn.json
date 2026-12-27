@@ -1,0 +1,39 @@
+{
+  "name": "scikit-learn",
+  "tagline": "Classic machine learning, beautifully documented",
+  "overview": "Classification, regression, clustering and more behind one consistent Python interface. The user guide doubles as an excellent course.",
+  "features": [
+    "Consistent estimator API",
+    "Model selection tools",
+    "Preprocessing pipelines",
+    "Excellent documentation"
+  ],
+  "limitations": "It is not meant for deep learning or large language models.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/scikit-learn/scikit-learn",
+  "website": "https://scikit-learn.org",
+  "docs": "https://scikit-learn.org/stable/user_guide.html",
+  "categories": [
+    "ai",
+    "data",
+    "science"
+  ],
+  "tags": [
+    "machine learning",
+    "python",
+    "statistics"
+  ],
+  "integrations": [
+    "Python"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

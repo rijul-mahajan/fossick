@@ -1,0 +1,43 @@
+{
+  "name": "AnythingLLM",
+  "tagline": "Chat with your own documents, privately",
+  "overview": "Drop in PDFs, notes and web pages, then ask questions about them using a local or hosted model.",
+  "features": [
+    "Document workspaces",
+    "Built-in local model runner",
+    "Agents",
+    "Multi-user mode in Docker"
+  ],
+  "limitations": "Answer quality depends on the model you choose, and answers should be checked against the source.",
+  "license": "MIT",
+  "repo": "https://github.com/Mintplex-Labs/anything-llm",
+  "website": "https://anythingllm.com",
+  "docs": "https://docs.anythingllm.com",
+  "categories": [
+    "local-llms"
+  ],
+  "tags": [
+    "chat",
+    "documents",
+    "rag",
+    "local ai"
+  ],
+  "integrations": [
+    "Ollama",
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "files",
+  "gpu": true,
+  "brew": "cask:anythingllm",
+  "added": "2026-12-27"
+}

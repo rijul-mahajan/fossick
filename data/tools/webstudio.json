@@ -1,0 +1,38 @@
+{
+  "name": "Webstudio",
+  "tagline": "Visual web design with the full power of CSS",
+  "overview": "A browser-based builder that shows real CSS controls and lets you export and host the result anywhere.",
+  "features": [
+    "Full CSS control",
+    "Connects to any CMS",
+    "Export and host anywhere",
+    "Reusable components"
+  ],
+  "limitations": "The easy route is the project's hosted service, whose larger plans are paid.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/webstudio-is/webstudio",
+  "website": "https://webstudio.is",
+  "docs": "https://docs.webstudio.is",
+  "categories": [
+    "websites",
+    "design"
+  ],
+  "tags": [
+    "website builder",
+    "visual",
+    "css"
+  ],
+  "integrations": [
+    "CSS",
+    "API"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "gem": true,
+  "added": "2026-12-27"
+}

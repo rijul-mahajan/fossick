@@ -1,0 +1,39 @@
+{
+  "name": "WireGuard",
+  "tagline": "A lean, modern VPN protocol",
+  "overview": "WireGuard replaces sprawling VPN software with a small, fast, carefully reviewed design built into the Linux kernel.",
+  "features": [
+    "Very fast",
+    "Small code base",
+    "Modern cryptography",
+    "Apps for all major systems"
+  ],
+  "limitations": "It is a building block. You need your own server or a provider.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/WireGuard/wireguard-linux",
+  "website": "https://www.wireguard.com",
+  "docs": "https://www.wireguard.com/quickstart/",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "vpn",
+    "network",
+    "encryption"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "wireguard-tools",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 for the Linux kernel module. Apps for other systems use MIT or Apache-2.0."
+}

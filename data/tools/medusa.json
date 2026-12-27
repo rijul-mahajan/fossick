@@ -1,0 +1,40 @@
+{
+  "name": "Medusa",
+  "tagline": "Commerce building blocks for developers",
+  "overview": "A modular backend for carts, products, orders and pricing, ready for any storefront.",
+  "features": [
+    "Modular commerce features",
+    "Multiple regions and currencies",
+    "Admin dashboard",
+    "Workflow engine"
+  ],
+  "limitations": "You need a developer to build and run a shop with it.",
+  "license": "MIT",
+  "repo": "https://github.com/medusajs/medusa",
+  "website": "https://medusajs.com",
+  "docs": "https://docs.medusajs.com",
+  "categories": [
+    "ecommerce",
+    "dev"
+  ],
+  "tags": [
+    "headless commerce",
+    "api",
+    "typescript"
+  ],
+  "integrations": [
+    "Stripe",
+    "PostgreSQL",
+    "Next.js"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27",
+  "licenseNote": "MIT, as declared in the published packages."
+}

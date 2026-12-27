@@ -1,0 +1,41 @@
+{
+  "name": "axe-core",
+  "tagline": "The accessibility engine inside other tools",
+  "overview": "Add automated WCAG checks to your existing test suite and catch regressions before release.",
+  "features": [
+    "Fits any test framework",
+    "Very few false alarms",
+    "WCAG 2.0 to 2.2 rules",
+    "Fast"
+  ],
+  "limitations": "Automated testing cannot confirm that a page is fully accessible.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/dequelabs/axe-core",
+  "website": "https://www.deque.com/axe/axe-core/",
+  "docs": "https://github.com/dequelabs/axe-core/tree/develop/doc",
+  "categories": [
+    "accessibility",
+    "dev"
+  ],
+  "tags": [
+    "testing",
+    "wcag",
+    "automation"
+  ],
+  "integrations": [
+    "Playwright",
+    "Cypress"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

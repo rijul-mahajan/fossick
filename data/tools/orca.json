@@ -1,0 +1,36 @@
+{
+  "name": "Orca",
+  "tagline": "The screen reader for Linux desktops",
+  "overview": "Orca provides speech and braille access to GNOME and other Linux desktops, and comes installed with many of them.",
+  "features": [
+    "Speech and braille",
+    "Application-specific settings",
+    "Web browsing support",
+    "Included with GNOME"
+  ],
+  "limitations": "Results depend on how accessible each app is.",
+  "license": "LGPL-2.1",
+  "repo": "https://gitlab.gnome.org/GNOME/orca",
+  "website": "https://orca.gnome.org",
+  "docs": "https://help.gnome.org/users/orca/stable/",
+  "categories": [
+    "accessibility"
+  ],
+  "tags": [
+    "screen reader",
+    "speech",
+    "braille",
+    "linux"
+  ],
+  "integrations": [
+    "Braille displays"
+  ],
+  "platforms": [
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

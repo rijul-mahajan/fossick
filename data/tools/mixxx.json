@@ -1,0 +1,42 @@
+{
+  "name": "Mixxx",
+  "tagline": "Everything you need to DJ",
+  "overview": "Mix live with beat matching, effects, looping and support for a wide range of DJ controllers.",
+  "features": [
+    "Four decks with sync",
+    "Controller mappings",
+    "Effects and samplers",
+    "Library with key detection",
+    "Broadcast live"
+  ],
+  "limitations": "It plays music files you own and does not stream from commercial services.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/mixxxdj/mixxx",
+  "website": "https://mixxx.org",
+  "docs": "https://manual.mixxx.org",
+  "categories": [
+    "audio"
+  ],
+  "tags": [
+    "dj",
+    "mixing",
+    "live"
+  ],
+  "integrations": [
+    "MIDI"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.mixxx.Mixxx",
+  "brew": "cask:mixxx",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later."
+}

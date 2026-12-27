@@ -1,0 +1,39 @@
+{
+  "name": "Discourse",
+  "tagline": "The modern community forum",
+  "overview": "A calm, searchable home for long conversations, with trust levels that help communities moderate themselves.",
+  "features": [
+    "Real-time topics",
+    "Trust levels and moderation",
+    "Email participation",
+    "Plugins and themes"
+  ],
+  "limitations": "Self-hosting needs a server with 2 GB of memory and working email delivery.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/discourse/discourse",
+  "website": "https://www.discourse.org",
+  "docs": "https://meta.discourse.org/docs",
+  "categories": [
+    "communication",
+    "websites"
+  ],
+  "tags": [
+    "forum",
+    "community",
+    "discussion"
+  ],
+  "integrations": [
+    "OIDC",
+    "Webhooks",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

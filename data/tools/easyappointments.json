@@ -1,0 +1,40 @@
+{
+  "name": "Easy!Appointments",
+  "tagline": "Online booking for your own website",
+  "overview": "Customers book appointments with your staff through a simple page that you host and brand yourself.",
+  "features": [
+    "Services, staff and working plans",
+    "Google Calendar and CalDAV sync",
+    "Email notifications",
+    "REST API"
+  ],
+  "limitations": "Needs PHP hosting with MySQL, and there is no built-in payment step.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/alextselegidis/easyappointments",
+  "website": "https://easyappointments.org",
+  "docs": "https://easyappointments.org/documentation/",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "tags": [
+    "scheduling",
+    "booking",
+    "appointments"
+  ],
+  "integrations": [
+    "Google Calendar",
+    "CalDAV",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "gem": true,
+  "added": "2026-12-27"
+}

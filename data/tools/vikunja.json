@@ -1,0 +1,43 @@
+{
+  "name": "Vikunja",
+  "tagline": "Lists, boards and timelines on your own server",
+  "overview": "Vikunja covers everything from a grocery list to a team project, with list, Gantt, table and kanban views over the same tasks.",
+  "features": [
+    "Four views of every project",
+    "Sharing and assignments",
+    "Recurring tasks and reminders",
+    "Quick-add with natural language"
+  ],
+  "limitations": "Mobile apps are less complete than the web version.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/go-vikunja/vikunja",
+  "website": "https://vikunja.io",
+  "docs": "https://vikunja.io/docs/",
+  "categories": [
+    "productivity",
+    "projects"
+  ],
+  "tags": [
+    "to-do",
+    "kanban",
+    "gantt",
+    "tasks"
+  ],
+  "integrations": [
+    "CalDAV",
+    "OIDC",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

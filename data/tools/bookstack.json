@@ -1,0 +1,42 @@
+{
+  "name": "BookStack",
+  "tagline": "Documentation organised like a bookshelf",
+  "overview": "Shelves, books, chapters and pages make this wiki easy for anyone to understand, including colleagues who dislike wikis.",
+  "features": [
+    "Visual and Markdown editors",
+    "Clear permissions",
+    "Page revisions",
+    "Built-in diagrams",
+    "Full-text search"
+  ],
+  "limitations": "Pages can't be edited by two people at the same time.",
+  "license": "MIT",
+  "repo": "https://github.com/BookStackApp/BookStack",
+  "website": "https://www.bookstackapp.com",
+  "docs": "https://www.bookstackapp.com/docs/",
+  "categories": [
+    "writing",
+    "business",
+    "notes"
+  ],
+  "tags": [
+    "wiki",
+    "documentation",
+    "knowledge base"
+  ],
+  "integrations": [
+    "OIDC",
+    "LDAP",
+    "API",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

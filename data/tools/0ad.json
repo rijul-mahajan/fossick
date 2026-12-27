@@ -1,0 +1,37 @@
+{
+  "name": "0 A.D.",
+  "tagline": "Ancient warfare, beautifully made",
+  "overview": "A historical real-time strategy game where you grow a civilisation, gather resources and lead armies.",
+  "features": [
+    "More than a dozen civilisations",
+    "Single-player and online",
+    "Map editor",
+    "Fully moddable"
+  ],
+  "limitations": "Still officially in development, with no story campaign yet.",
+  "license": "GPL-2.0",
+  "repo": "https://gitea.wildfiregames.com/0ad/0ad",
+  "website": "https://play0ad.com",
+  "docs": "https://gitea.wildfiregames.com/0ad/0ad/wiki",
+  "categories": [
+    "games"
+  ],
+  "tags": [
+    "strategy",
+    "history",
+    "multiplayer"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "live",
+  "flathub": "com.play0ad.zeroad",
+  "brew": "cask:0-ad",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Espanso",
+  "tagline": "Type less with smart shortcuts",
+  "overview": "Type a short trigger and Espanso replaces it with a phrase, a date, a form or the output of a script, in any app.",
+  "features": [
+    "Works in every app",
+    "Forms and dates",
+    "Shareable packages",
+    "Private and offline"
+  ],
+  "limitations": "Set up by editing text files, with no settings window.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/espanso/espanso",
+  "website": "https://espanso.org",
+  "docs": "https://espanso.org/docs/",
+  "categories": [
+    "automation",
+    "productivity",
+    "accessibility"
+  ],
+  "tags": [
+    "text expander",
+    "snippets",
+    "typing"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gem": true,
+  "brew": "cask:espanso",
+  "added": "2026-12-27"
+}

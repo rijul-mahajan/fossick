@@ -1,0 +1,36 @@
+{
+  "name": "MyPaint",
+  "tagline": "Nothing between you and the canvas",
+  "overview": "A distraction-free painting app with an endless canvas and expressive, natural brushes for pressure-sensitive tablets.",
+  "features": [
+    "Unlimited canvas",
+    "Realistic brush engine",
+    "Full-screen focus",
+    "Layers"
+  ],
+  "limitations": "Development is slow, and it has few editing tools beyond painting.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/mypaint/mypaint",
+  "website": "https://mypaint.app",
+  "docs": "https://github.com/mypaint/mypaint/wiki",
+  "categories": [
+    "illustration"
+  ],
+  "tags": [
+    "digital painting",
+    "drawing",
+    "tablet"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.mypaint.MyPaint",
+  "added": "2026-12-27"
+}

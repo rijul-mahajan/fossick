@@ -1,0 +1,44 @@
+{
+  "name": "Jan",
+  "tagline": "A private AI chat app that works offline",
+  "overview": "Jan looks and feels like a familiar chat assistant, but the model runs on your machine and conversations stay there.",
+  "features": [
+    "Offline chat",
+    "Browse and download models",
+    "Local API server",
+    "Optional connections to cloud models"
+  ],
+  "limitations": "Local models are generally less capable than the largest hosted ones, and need 8 GB of memory or more.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/janhq/jan",
+  "website": "https://jan.ai",
+  "docs": "https://www.jan.ai/docs",
+  "categories": [
+    "local-llms"
+  ],
+  "tags": [
+    "chat",
+    "llm",
+    "local ai",
+    "offline"
+  ],
+  "integrations": [
+    "Ollama",
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "gpu": true,
+  "pick": true,
+  "flathub": "ai.jan.Jan",
+  "brew": "cask:jan",
+  "added": "2026-12-27",
+  "licenseNote": "Apache-2.0, as declared by the project."
+}

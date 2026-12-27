@@ -1,0 +1,43 @@
+{
+  "name": "Kiwix",
+  "tagline": "Wikipedia in your pocket, no internet needed",
+  "overview": "Download Wikipedia, medical guides, TED talks and more as single files, and read them anywhere.",
+  "features": [
+    "Entire Wikipedia offline",
+    "Hundreds of libraries",
+    "Shares over a local hotspot",
+    "Fast search"
+  ],
+  "limitations": "The full English Wikipedia takes a lot of space, over 100 GB with images.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/kiwix/kiwix-desktop",
+  "website": "https://kiwix.org",
+  "docs": "https://wiki.kiwix.org",
+  "categories": [
+    "education",
+    "mobile"
+  ],
+  "tags": [
+    "offline",
+    "wikipedia",
+    "reader"
+  ],
+  "integrations": [
+    "Wikipedia"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "org.kiwix.desktop",
+  "brew": "cask:kiwix",
+  "added": "2026-12-27"
+}

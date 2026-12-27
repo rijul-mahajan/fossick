@@ -1,0 +1,34 @@
+{
+  "name": "Breezy Weather",
+  "tagline": "Detailed weather with a lovely face",
+  "overview": "Forecasts, air quality, pollen and warnings from more than 50 sources, presented with real care.",
+  "features": [
+    "Over 50 weather sources",
+    "Hourly charts",
+    "Air quality and pollen",
+    "Widgets"
+  ],
+  "limitations": "Android only, and it depends on outside weather providers.",
+  "license": "LGPL-3.0",
+  "repo": "https://github.com/breezy-weather/breezy-weather",
+  "website": "https://github.com/breezy-weather/breezy-weather",
+  "docs": "https://github.com/breezy-weather/breezy-weather/blob/main/docs/README.md",
+  "categories": [
+    "mobile"
+  ],
+  "tags": [
+    "weather",
+    "forecast",
+    "android",
+    "widgets"
+  ],
+  "integrations": [],
+  "platforms": [
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

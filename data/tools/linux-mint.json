@@ -1,0 +1,36 @@
+{
+  "name": "Linux Mint",
+  "tagline": "A comfortable place to land after Windows",
+  "overview": "A familiar desktop with a start menu, sensible defaults and years of updates. It breathes new life into older computers.",
+  "features": [
+    "Familiar layout",
+    "Snapshots for easy rollback",
+    "Software manager with Flatpak",
+    "No adverts or forced account"
+  ],
+  "limitations": "Some Windows programs, including Microsoft 365 desktop apps and Adobe apps, do not run. Optional drivers and codecs may be proprietary. The repository linked here is its Cinnamon desktop.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/linuxmint/cinnamon",
+  "website": "https://www.linuxmint.com",
+  "docs": "https://linuxmint-user-guide.readthedocs.io",
+  "categories": [
+    "system"
+  ],
+  "tags": [
+    "operating system",
+    "desktop",
+    "beginner"
+  ],
+  "integrations": [
+    "Flatpak"
+  ],
+  "platforms": [
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "added": "2026-12-27"
+}

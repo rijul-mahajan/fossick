@@ -1,0 +1,46 @@
+{
+  "name": "Thunderbird",
+  "tagline": "Email, calendar and contacts in one place",
+  "overview": "Bring every account together in a dependable desktop client with strong filters, tags and built-in encryption.",
+  "features": [
+    "Unified inbox",
+    "Calendar and tasks",
+    "OpenPGP and S/MIME",
+    "Add-ons",
+    "Android app"
+  ],
+  "limitations": "No official iPhone app yet.",
+  "license": "MPL-2.0",
+  "repo": "https://github.com/mozilla/releases-comm-central",
+  "website": "https://www.thunderbird.net",
+  "docs": "https://support.mozilla.org/products/thunderbird",
+  "categories": [
+    "communication",
+    "productivity"
+  ],
+  "tags": [
+    "email",
+    "calendar",
+    "contacts"
+  ],
+  "integrations": [
+    "IMAP",
+    "CalDAV",
+    "CardDAV",
+    "OpenPGP"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.mozilla.Thunderbird",
+  "brew": "cask:thunderbird",
+  "added": "2026-12-27"
+}

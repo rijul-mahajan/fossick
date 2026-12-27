@@ -1,0 +1,38 @@
+{
+  "name": "Firefly III",
+  "tagline": "Understand where your money goes",
+  "overview": "A self-hosted finance manager with proper double-entry bookkeeping, budgets, rules and detailed reports.",
+  "features": [
+    "Budgets, categories and tags",
+    "Rules for sorting transactions",
+    "Several currencies",
+    "Full API"
+  ],
+  "limitations": "You need to host it, and bank imports use a separate tool.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/firefly-iii/firefly-iii",
+  "website": "https://www.firefly-iii.org",
+  "docs": "https://docs.firefly-iii.org",
+  "categories": [
+    "finance",
+    "self-hosting"
+  ],
+  "tags": [
+    "personal finance",
+    "double-entry",
+    "reports"
+  ],
+  "integrations": [
+    "API",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

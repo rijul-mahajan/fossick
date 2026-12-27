@@ -1,0 +1,41 @@
+{
+  "name": "ComfyUI",
+  "tagline": "Build image and video generation workflows from nodes",
+  "overview": "ComfyUI lays the whole generation process out as a graph you can rearrange, save and share. It runs diffusion models on your own machine.",
+  "features": [
+    "Visual node graph",
+    "Image, video and audio models",
+    "Only re-runs what changed",
+    "Large library of custom nodes"
+  ],
+  "limitations": "Models are downloaded separately, and many carry licences that are not open source. A strong GPU is close to essential.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/Comfy-Org/ComfyUI",
+  "website": "https://www.comfy.org",
+  "docs": "https://docs.comfy.org",
+  "categories": [
+    "ai",
+    "illustration"
+  ],
+  "tags": [
+    "image generation",
+    "video generation",
+    "node editor",
+    "diffusion"
+  ],
+  "integrations": [
+    "Python",
+    "CUDA"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "technical",
+  "collaboration": "files",
+  "gpu": true,
+  "added": "2026-12-27"
+}

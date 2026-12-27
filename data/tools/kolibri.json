@@ -1,0 +1,39 @@
+{
+  "name": "Kolibri",
+  "tagline": "Learning without the internet",
+  "overview": "Kolibri brings lessons, videos and exercises to classrooms with little or no connectivity, sharing them over a local network.",
+  "features": [
+    "Works fully offline",
+    "Large open content library",
+    "Teacher and coach tools",
+    "Runs on low-cost hardware"
+  ],
+  "limitations": "You need a connection once, or a USB drive, to collect the content.",
+  "license": "MIT",
+  "repo": "https://github.com/learningequality/kolibri",
+  "website": "https://learningequality.org/kolibri/",
+  "docs": "https://kolibri.readthedocs.io",
+  "categories": [
+    "education",
+    "accessibility"
+  ],
+  "tags": [
+    "offline learning",
+    "classroom",
+    "lessons"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "files",
+  "gem": true,
+  "added": "2026-12-27"
+}

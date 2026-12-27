@@ -1,0 +1,39 @@
+{
+  "name": "Apache Superset",
+  "tagline": "Data exploration at serious scale",
+  "overview": "A powerful platform for charts and dashboards that connects to nearly any SQL database, governed by the Apache foundation.",
+  "features": [
+    "More than 40 chart types",
+    "SQL editor",
+    "Row-level security",
+    "Every feature is open source"
+  ],
+  "limitations": "Setup and administration are more involved than with Metabase.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/apache/superset",
+  "website": "https://superset.apache.org",
+  "docs": "https://superset.apache.org/docs/intro",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "dashboards",
+    "business intelligence",
+    "sql",
+    "charts"
+  ],
+  "integrations": [
+    "SQL",
+    "OIDC",
+    "LDAP"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

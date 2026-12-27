@@ -1,0 +1,39 @@
+{
+  "name": "Kanboard",
+  "tagline": "Kanban stripped to the essentials",
+  "overview": "A small, fast board that focuses on visualising work and limiting how much is in progress.",
+  "features": [
+    "Work-in-progress limits",
+    "Automatic actions",
+    "Swimlanes and subtasks",
+    "Runs almost anywhere"
+  ],
+  "limitations": "In maintenance mode: it gets fixes but few new features.",
+  "license": "MIT",
+  "repo": "https://github.com/kanboard/kanboard",
+  "website": "https://kanboard.org",
+  "docs": "https://docs.kanboard.org",
+  "categories": [
+    "projects"
+  ],
+  "tags": [
+    "kanban",
+    "minimal",
+    "tasks"
+  ],
+  "integrations": [
+    "LDAP",
+    "API",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "live",
+  "gem": true,
+  "added": "2026-12-27"
+}

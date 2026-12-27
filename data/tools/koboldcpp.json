@@ -1,0 +1,39 @@
+{
+  "name": "KoboldCpp",
+  "tagline": "A single-file AI writing companion",
+  "overview": "One executable runs language models with an interface tuned for stories, adventure games and character chat.",
+  "features": [
+    "No installation",
+    "Story and chat modes",
+    "Text, speech and image models",
+    "Runs GGUF models"
+  ],
+  "limitations": "The interface is dense and geared towards hobbyists.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/LostRuins/koboldcpp",
+  "website": "https://github.com/LostRuins/koboldcpp",
+  "docs": "https://github.com/LostRuins/koboldcpp/wiki",
+  "categories": [
+    "local-llms"
+  ],
+  "tags": [
+    "llm",
+    "creative writing",
+    "local ai"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "gpu": true,
+  "gem": true,
+  "added": "2026-12-27"
+}

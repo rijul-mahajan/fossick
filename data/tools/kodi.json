@@ -1,0 +1,41 @@
+{
+  "name": "Kodi",
+  "tagline": "A home theatre for the big screen",
+  "overview": "Play almost any media file from the sofa, with an interface designed for remote controls.",
+  "features": [
+    "Plays nearly every format",
+    "Library with artwork",
+    "Live TV support",
+    "Skins and add-ons"
+  ],
+  "limitations": "It includes no content. Avoid unofficial add-ons that promise free films.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/xbmc/xbmc",
+  "website": "https://kodi.tv",
+  "docs": "https://kodi.wiki",
+  "categories": [
+    "media"
+  ],
+  "tags": [
+    "media player",
+    "home theater",
+    "tv"
+  ],
+  "integrations": [
+    "PVR",
+    "DLNA"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "tv.kodi.Kodi",
+  "brew": "cask:kodi",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Super Productivity",
+  "tagline": "A to-do list that helps you do the work",
+  "overview": "Plan the day, track time on each task and take breaks before you burn out. Tasks can flow in from issue trackers.",
+  "features": [
+    "Timeboxing and time tracking",
+    "Pomodoro and break reminders",
+    "Imports from Jira, GitHub and GitLab",
+    "No account and no tracking"
+  ],
+  "limitations": "Built for one person. There are no shared lists.",
+  "license": "MIT",
+  "repo": "https://github.com/super-productivity/super-productivity",
+  "website": "https://super-productivity.com",
+  "docs": "https://github.com/super-productivity/super-productivity/wiki",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "to-do",
+    "time tracking",
+    "pomodoro",
+    "focus"
+  ],
+  "integrations": [
+    "Jira",
+    "GitHub",
+    "GitLab",
+    "WebDAV"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "gem": true,
+  "flathub": "com.super_productivity.SuperProductivity",
+  "brew": "cask:super-productivity",
+  "added": "2026-12-27"
+}

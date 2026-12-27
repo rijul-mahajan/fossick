@@ -1,0 +1,40 @@
+{
+  "name": "AdGuard Home",
+  "tagline": "Network-wide blocking in a single program",
+  "overview": "A self-hosted DNS server with adverts, trackers and adult content filters, plus encrypted DNS built in.",
+  "features": [
+    "Encrypted DNS",
+    "Per-device rules",
+    "Parental controls",
+    "Single binary"
+  ],
+  "limitations": "Like any DNS filter, it can't hide adverts inside a video or page from the same source.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/AdguardTeam/AdGuardHome",
+  "website": "https://adguard.com/adguard-home/overview.html",
+  "docs": "https://github.com/AdguardTeam/AdGuardHome/wiki",
+  "categories": [
+    "self-hosting",
+    "security"
+  ],
+  "tags": [
+    "dns",
+    "ad blocker",
+    "parental controls"
+  ],
+  "integrations": [
+    "DNS"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "docker",
+    "web"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

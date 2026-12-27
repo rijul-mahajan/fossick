@@ -1,0 +1,41 @@
+{
+  "name": "Forgejo",
+  "tagline": "Community-run Git hosting for your own server",
+  "overview": "Forgejo is a self-hosted home for repositories, issues, pull requests, packages and CI. A non-profit governs it, and Codeberg runs on it in production.",
+  "features": [
+    "Repositories, issues and pull requests",
+    "Actions-style CI runners",
+    "Package registry",
+    "Light enough for a small VPS"
+  ],
+  "limitations": "CI runners are installed separately, and the workflow syntax is close to GitHub Actions but not identical.",
+  "license": "GPL-3.0",
+  "repo": "https://codeberg.org/forgejo/forgejo",
+  "website": "https://forgejo.org",
+  "docs": "https://forgejo.org/docs/latest/",
+  "categories": [
+    "dev",
+    "self-hosting"
+  ],
+  "tags": [
+    "git hosting",
+    "code review",
+    "ci"
+  ],
+  "integrations": [
+    "Git",
+    "OIDC",
+    "LDAP",
+    "Webhooks"
+  ],
+  "platforms": [
+    "web",
+    "docker",
+    "linux"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

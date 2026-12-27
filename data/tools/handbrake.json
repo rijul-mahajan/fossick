@@ -1,0 +1,42 @@
+{
+  "name": "HandBrake",
+  "tagline": "Convert and shrink video files",
+  "overview": "Choose a preset, press start and get a video that plays on almost any device.",
+  "features": [
+    "Device and web presets",
+    "Batch queue",
+    "Hardware encoding",
+    "Subtitles and chapters"
+  ],
+  "limitations": "It does not break copy protection, and re-encoding always loses a little quality.",
+  "license": "GPL-2.0",
+  "repo": "https://github.com/HandBrake/HandBrake",
+  "website": "https://handbrake.fr",
+  "docs": "https://handbrake.fr/docs/",
+  "categories": [
+    "video",
+    "files"
+  ],
+  "tags": [
+    "video converter",
+    "transcode",
+    "compress"
+  ],
+  "integrations": [
+    "FFmpeg"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "fr.handbrake.ghb",
+  "brew": "cask:handbrake-app",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0, with some files under compatible licences."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Pi-hole",
+  "tagline": "Block adverts for every device at home",
+  "overview": "Pi-hole answers DNS requests for your whole network and drops the ones that lead to adverts and trackers.",
+  "features": [
+    "Covers TVs and phones too",
+    "Clear dashboard",
+    "Custom blocklists",
+    "Runs on a Raspberry Pi"
+  ],
+  "limitations": "It cannot remove adverts served from the same address as the content, such as on YouTube.",
+  "license": "EUPL-1.2",
+  "repo": "https://github.com/pi-hole/pi-hole",
+  "website": "https://pi-hole.net",
+  "docs": "https://docs.pi-hole.net",
+  "categories": [
+    "self-hosting",
+    "security"
+  ],
+  "tags": [
+    "dns",
+    "ad blocker",
+    "network"
+  ],
+  "integrations": [
+    "DNS"
+  ],
+  "platforms": [
+    "linux",
+    "docker",
+    "web"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "added": "2026-12-27",
+  "licenseNote": "EUPL, as declared by the project."
+}

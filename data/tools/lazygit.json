@@ -1,0 +1,40 @@
+{
+  "name": "lazygit",
+  "tagline": "Git without memorising Git",
+  "overview": "A keyboard-driven terminal interface that makes staging lines, interactive rebases and conflict fixes quick and visible.",
+  "features": [
+    "Stage individual lines",
+    "Interactive rebase by keypress",
+    "Undo",
+    "Custom commands"
+  ],
+  "limitations": "It assumes you already understand basic Git ideas such as branches and commits.",
+  "license": "MIT",
+  "repo": "https://github.com/jesseduffield/lazygit",
+  "website": "https://github.com/jesseduffield/lazygit",
+  "docs": "https://github.com/jesseduffield/lazygit/tree/master/docs",
+  "categories": [
+    "terminal",
+    "dev"
+  ],
+  "tags": [
+    "git",
+    "tui"
+  ],
+  "integrations": [
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "pick": true,
+  "brew": "lazygit",
+  "added": "2026-12-27"
+}

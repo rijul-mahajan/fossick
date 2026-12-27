@@ -1,0 +1,41 @@
+{
+  "name": "Heroic Games Launcher",
+  "tagline": "A lighter launcher for Epic, GOG and Amazon",
+  "overview": "Install and play the games you own without the stores' own heavy launchers.",
+  "features": [
+    "Epic, GOG and Amazon libraries",
+    "Cloud saves",
+    "Works on Steam Deck",
+    "Wine and Proton management"
+  ],
+  "limitations": "You still need store accounts, and the games themselves are not open source.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+  "website": "https://heroicgameslauncher.com",
+  "docs": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki",
+  "categories": [
+    "games"
+  ],
+  "tags": [
+    "game launcher",
+    "epic",
+    "gog"
+  ],
+  "integrations": [
+    "Epic Games",
+    "GOG",
+    "Amazon Games"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "flathub": "com.heroicgameslauncher.hgl",
+  "brew": "cask:heroic",
+  "added": "2026-12-27"
+}

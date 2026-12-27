@@ -1,0 +1,40 @@
+{
+  "name": "Excalidraw",
+  "tagline": "A whiteboard with a hand-drawn feel",
+  "overview": "Open the page and start sketching. Diagrams look relaxed and friendly, and live collaboration is end-to-end encrypted.",
+  "features": [
+    "Hand-drawn style shapes",
+    "Encrypted live sessions",
+    "Export to PNG and SVG",
+    "Shape libraries",
+    "Works offline"
+  ],
+  "limitations": "Saved cloud workspaces are part of a paid service. The free editor stores drawings in your browser or as files.",
+  "license": "MIT",
+  "repo": "https://github.com/excalidraw/excalidraw",
+  "website": "https://excalidraw.com",
+  "docs": "https://docs.excalidraw.com",
+  "categories": [
+    "design",
+    "productivity"
+  ],
+  "tags": [
+    "whiteboard",
+    "diagram",
+    "sketch",
+    "collaboration"
+  ],
+  "integrations": [
+    "SVG",
+    "Obsidian"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "simple",
+  "collaboration": "live",
+  "pick": true,
+  "added": "2026-12-27"
+}

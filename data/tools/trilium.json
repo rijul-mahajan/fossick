@@ -1,0 +1,40 @@
+{
+  "name": "Trilium Notes",
+  "tagline": "A deep, structured personal knowledge base",
+  "overview": "Trilium handles tens of thousands of notes in a tree where one note can live in several places, with scripting for those who want it.",
+  "features": [
+    "Hierarchical notes with cloning",
+    "Rich text, code, canvas and mind maps",
+    "Per-note encryption",
+    "Self-hosted sync"
+  ],
+  "limitations": "Built for one person. There is no official mobile app, only a mobile web view.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/TriliumNext/Trilium",
+  "website": "https://triliumnotes.org",
+  "docs": "https://docs.triliumnotes.org",
+  "categories": [
+    "notes"
+  ],
+  "tags": [
+    "notes",
+    "hierarchy",
+    "knowledge base",
+    "encryption"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

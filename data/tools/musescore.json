@@ -1,0 +1,43 @@
+{
+  "name": "MuseScore Studio",
+  "tagline": "Write beautiful sheet music",
+  "overview": "Compose, arrange and print scores of any size, then hear them back with realistic instrument sounds.",
+  "features": [
+    "Full notation and tablature",
+    "Realistic playback",
+    "Part extraction",
+    "MusicXML and MIDI"
+  ],
+  "limitations": "The musescore.com score-sharing site is a separate commercial service. You do not need it to use the program.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/musescore/MuseScore",
+  "website": "https://musescore.org",
+  "docs": "https://handbook.musescore.org",
+  "categories": [
+    "audio",
+    "education"
+  ],
+  "tags": [
+    "sheet music",
+    "notation",
+    "composition"
+  ],
+  "integrations": [
+    "MusicXML",
+    "MIDI",
+    "VST3"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "org.musescore.MuseScore",
+  "brew": "cask:musescore",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-3.0."
+}

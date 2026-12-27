@@ -1,0 +1,42 @@
+{
+  "name": "Organic Maps",
+  "tagline": "Offline maps for walkers, cyclists and drivers",
+  "overview": "Download a region and navigate without signal, using detailed OpenStreetMap data and no tracking.",
+  "features": [
+    "Works fully offline",
+    "Hiking and cycling routes",
+    "Turn-by-turn directions",
+    "No adverts or data collection"
+  ],
+  "limitations": "No live traffic, and business details can be thin compared with Google Maps.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/organicmaps/organicmaps",
+  "website": "https://organicmaps.app",
+  "docs": "https://organicmaps.app/faq/",
+  "categories": [
+    "mobile"
+  ],
+  "tags": [
+    "maps",
+    "offline",
+    "hiking",
+    "navigation"
+  ],
+  "integrations": [
+    "OpenStreetMap"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "app.organicmaps.desktop",
+  "added": "2026-12-27",
+  "licenseNote": "Apache-2.0. Map data comes from OpenStreetMap under the ODbL."
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Blender",
+  "tagline": "The whole 3D pipeline in one free app",
+  "overview": "Modelling, sculpting, rigging, animation, simulation, rendering, compositing and even video editing. Award-winning films have been made entirely in Blender.",
+  "features": [
+    "Modelling and sculpting",
+    "Cycles and EEVEE renderers",
+    "Rigging and animation",
+    "Geometry nodes",
+    "Python API"
+  ],
+  "limitations": "There is a lot to learn, and rendering benefits from a good GPU.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/blender/blender",
+  "website": "https://www.blender.org",
+  "docs": "https://docs.blender.org/manual/en/latest/",
+  "categories": [
+    "3d",
+    "video",
+    "design"
+  ],
+  "tags": [
+    "3d modeling",
+    "animation",
+    "rendering",
+    "vfx"
+  ],
+  "integrations": [
+    "Python",
+    "USD"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "gpu": true,
+  "pick": true,
+  "flathub": "org.blender.Blender",
+  "brew": "cask:blender",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-3.0 as a whole. Individual parts use compatible licences."
+}

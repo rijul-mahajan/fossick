@@ -1,0 +1,37 @@
+{
+  "name": "7-Zip",
+  "tagline": "Open and create almost any archive",
+  "overview": "A tiny Windows utility that unpacks nearly everything and compresses tighter than ZIP.",
+  "features": [
+    "7z, ZIP, RAR, TAR and more",
+    "Strong compression",
+    "AES-256 encryption",
+    "Explorer menu"
+  ],
+  "limitations": "The unRAR code has its own restriction against recreating the RAR compressor. The interface is bare.",
+  "license": "LGPL-2.1",
+  "repo": "https://github.com/ip7z/7zip",
+  "website": "https://www.7-zip.org",
+  "docs": "https://www.7-zip.org/faq.html",
+  "categories": [
+    "files",
+    "system"
+  ],
+  "tags": [
+    "archive",
+    "compression",
+    "zip"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "brew": "sevenzip",
+  "added": "2026-12-27"
+}

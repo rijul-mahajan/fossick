@@ -1,0 +1,41 @@
+{
+  "name": "Hugo",
+  "tagline": "Builds whole websites in milliseconds",
+  "overview": "Turn Markdown files into a secure static site that costs almost nothing to host.",
+  "features": [
+    "Extremely fast builds",
+    "Hundreds of themes",
+    "Image processing",
+    "Single binary"
+  ],
+  "limitations": "The template language takes getting used to, and there is no visual editor.",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/gohugoio/hugo",
+  "website": "https://gohugo.io",
+  "docs": "https://gohugo.io/documentation/",
+  "categories": [
+    "websites",
+    "dev"
+  ],
+  "tags": [
+    "static site",
+    "blog",
+    "markdown"
+  ],
+  "integrations": [
+    "Markdown",
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "hugo",
+  "added": "2026-12-27"
+}

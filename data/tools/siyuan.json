@@ -1,0 +1,44 @@
+{
+  "name": "SiYuan",
+  "tagline": "A block-based, local-first notebook",
+  "overview": "Every paragraph is a block you can link, embed and query, combined with databases and spaced-repetition flashcards.",
+  "features": [
+    "Block references and embeds",
+    "Database views",
+    "Flashcards",
+    "End-to-end encrypted sync"
+  ],
+  "limitations": "Sync through S3 or WebDAV requires a paid licence from the project. Local use is free.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/siyuan-note/siyuan",
+  "website": "https://b3log.org/siyuan/en/",
+  "docs": "https://github.com/siyuan-note/siyuan#readme",
+  "categories": [
+    "notes"
+  ],
+  "tags": [
+    "notes",
+    "blocks",
+    "flashcards",
+    "local-first"
+  ],
+  "integrations": [
+    "S3",
+    "WebDAV"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "org.b3log.siyuan",
+  "brew": "cask:siyuan",
+  "added": "2026-12-27"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Stoat",
+  "tagline": "Community chat with servers and channels",
+  "overview": "Known until 2025 as Revolt, Stoat will feel familiar to Discord users, down to roles, emoji and bots.",
+  "features": [
+    "Servers, channels and roles",
+    "Custom emoji and themes",
+    "Bots",
+    "Self-hosting"
+  ],
+  "limitations": "Smaller and less polished than Discord, and voice and video are still developing.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/stoatchat/stoatchat",
+  "website": "https://stoat.chat",
+  "docs": "https://developers.stoat.chat",
+  "categories": [
+    "communication"
+  ],
+  "tags": [
+    "community chat",
+    "voice",
+    "servers"
+  ],
+  "integrations": [
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "live",
+  "gem": true,
+  "added": "2026-12-27"
+}

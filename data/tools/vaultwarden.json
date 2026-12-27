@@ -1,0 +1,39 @@
+{
+  "name": "Vaultwarden",
+  "tagline": "A tiny server for the Bitwarden apps",
+  "overview": "An independent server, written in Rust, that works with official Bitwarden clients and runs happily on a Raspberry Pi.",
+  "features": [
+    "Works with Bitwarden apps",
+    "Very light",
+    "Organisations and sharing",
+    "One-time codes and attachments"
+  ],
+  "limitations": "It is unofficial, and backups and updates are your responsibility. Since October 2026 the Bitwarden apps from app stores use a commercial licence, so take the GPL builds from their repository to stay fully open source.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/dani-garcia/vaultwarden",
+  "website": "https://github.com/dani-garcia/vaultwarden",
+  "docs": "https://github.com/dani-garcia/vaultwarden/wiki",
+  "categories": [
+    "security",
+    "self-hosting"
+  ],
+  "tags": [
+    "passwords",
+    "encryption",
+    "server"
+  ],
+  "integrations": [
+    "Bitwarden",
+    "OIDC"
+  ],
+  "platforms": [
+    "docker",
+    "linux",
+    "web"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "files",
+  "added": "2026-12-27"
+}

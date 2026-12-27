@@ -1,0 +1,42 @@
+{
+  "name": "FontForge",
+  "tagline": "Create and edit typefaces",
+  "overview": "A complete outline font editor for drawing glyphs, setting kerning and generating font files in every common format.",
+  "features": [
+    "Glyph drawing and hinting",
+    "OpenType features",
+    "Python scripting",
+    "Converts between font formats"
+  ],
+  "limitations": "The interface is dated and takes patience.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/fontforge/fontforge",
+  "website": "https://fontforge.org",
+  "docs": "https://fontforge.org/docs/",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "fonts",
+    "typography",
+    "type design"
+  ],
+  "integrations": [
+    "SVG",
+    "Python"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "gem": true,
+  "flathub": "org.fontforge.FontForge",
+  "brew": "fontforge",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-3.0 or later as a whole, with parts under BSD-3-Clause."
+}

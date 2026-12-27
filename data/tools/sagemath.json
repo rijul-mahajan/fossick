@@ -1,0 +1,41 @@
+{
+  "name": "SageMath",
+  "tagline": "Advanced mathematics, unified",
+  "overview": "SageMath joins nearly a hundred open maths packages under one Python interface, from calculus to number theory.",
+  "features": [
+    "Symbolic and numeric maths",
+    "Algebra, geometry and number theory",
+    "Jupyter notebooks",
+    "Plotting"
+  ],
+  "limitations": "It is a large install, and Windows users need WSL.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/sagemath/sage",
+  "website": "https://www.sagemath.org",
+  "docs": "https://doc.sagemath.org",
+  "categories": [
+    "science",
+    "education"
+  ],
+  "tags": [
+    "maths",
+    "algebra",
+    "python"
+  ],
+  "integrations": [
+    "Python",
+    "Jupyter"
+  ],
+  "platforms": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "cask:sage",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-3.0 or later as a distribution. The packages it bundles keep their own open licences."
+}

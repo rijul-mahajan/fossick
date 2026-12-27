@@ -1,0 +1,37 @@
+{
+  "name": "SumatraPDF",
+  "tagline": "A PDF reader that opens instantly",
+  "overview": "A tiny Windows reader for PDFs, ebooks and comics, with none of the nagging.",
+  "features": [
+    "Opens in a blink",
+    "PDF, EPUB, MOBI, CBZ and DjVu",
+    "Basic annotations",
+    "Portable version"
+  ],
+  "limitations": "Windows only, with limited form filling and annotation.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/sumatrapdfreader/sumatrapdf",
+  "website": "https://www.sumatrapdfreader.org",
+  "docs": "https://www.sumatrapdfreader.org/manual",
+  "categories": [
+    "files",
+    "productivity"
+  ],
+  "tags": [
+    "pdf",
+    "ebook",
+    "reader"
+  ],
+  "integrations": [
+    "PDF",
+    "EPUB"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

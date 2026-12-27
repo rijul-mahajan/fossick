@@ -1,0 +1,42 @@
+{
+  "name": "Luanti",
+  "tagline": "An open voxel world, ready to mod",
+  "overview": "Formerly Minetest, Luanti is a voxel engine with hundreds of community games and thousands of mods, installed from inside the app.",
+  "features": [
+    "Hundreds of games to install",
+    "Lua modding",
+    "Online multiplayer",
+    "Runs on old computers"
+  ],
+  "limitations": "It starts as an engine. Install a game such as VoxeLibre to get a familiar survival experience.",
+  "license": "LGPL-2.1",
+  "repo": "https://github.com/luanti-org/luanti",
+  "website": "https://www.luanti.org",
+  "docs": "https://docs.luanti.org",
+  "categories": [
+    "games"
+  ],
+  "tags": [
+    "voxel",
+    "sandbox",
+    "multiplayer",
+    "modding"
+  ],
+  "integrations": [
+    "Lua"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "live",
+  "flathub": "org.luanti.luanti",
+  "brew": "cask:luanti",
+  "added": "2026-12-27",
+  "licenseNote": "Code is LGPL-2.1 or later. Artwork is under CC BY-SA 3.0."
+}

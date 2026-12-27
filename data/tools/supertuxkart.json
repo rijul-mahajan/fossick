@@ -1,0 +1,40 @@
+{
+  "name": "SuperTuxKart",
+  "tagline": "Kart racing for the whole family",
+  "overview": "Race open-source mascots through colourful tracks, alone, in split-screen or online.",
+  "features": [
+    "Story, race and battle modes",
+    "Local split-screen",
+    "Online play",
+    "Track and kart add-ons"
+  ],
+  "limitations": "The visuals are cheerful, not cutting-edge.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/supertuxkart/stk-code",
+  "website": "https://supertuxkart.net",
+  "docs": "https://supertuxkart.net/FAQ",
+  "categories": [
+    "games"
+  ],
+  "tags": [
+    "racing",
+    "multiplayer",
+    "family"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "live",
+  "flathub": "net.supertuxkart.SuperTuxKart",
+  "brew": "cask:supertuxkart",
+  "added": "2026-12-27",
+  "licenseNote": "Code is GPL-3.0 or later. Artwork uses open Creative Commons licences."
+}

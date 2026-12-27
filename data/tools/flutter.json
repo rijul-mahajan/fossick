@@ -1,0 +1,44 @@
+{
+  "name": "Flutter",
+  "tagline": "One codebase for mobile, web and desktop apps",
+  "overview": "Flutter draws its own widgets, so an app looks the same everywhere. Hot reload shows changes in under a second while you work.",
+  "features": [
+    "Hot reload",
+    "Large widget library",
+    "Compiles to native code",
+    "Mobile, web and desktop targets"
+  ],
+  "limitations": "You will write Dart, and web builds are heavier than a typical site.",
+  "license": "BSD-3-Clause",
+  "repo": "https://github.com/flutter/flutter",
+  "website": "https://flutter.dev",
+  "docs": "https://docs.flutter.dev",
+  "categories": [
+    "dev",
+    "mobile"
+  ],
+  "tags": [
+    "framework",
+    "dart",
+    "cross-platform",
+    "ui"
+  ],
+  "integrations": [
+    "Android Studio",
+    "VS Code"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "web"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "brew": "cask:flutter",
+  "added": "2026-12-27"
+}

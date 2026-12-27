@@ -1,0 +1,41 @@
+{
+  "name": "ripgrep",
+  "tagline": "Searches whole codebases in the blink of an eye",
+  "overview": "A command-line search tool that respects your .gitignore, skips binary files and is fast enough to use on enormous repositories.",
+  "features": [
+    "Recursive regex search",
+    "Honours ignore files",
+    "File type filters",
+    "Compressed file search"
+  ],
+  "limitations": "It is a terminal tool with no graphical interface of its own.",
+  "license": "MIT",
+  "repo": "https://github.com/BurntSushi/ripgrep",
+  "website": "https://github.com/BurntSushi/ripgrep",
+  "docs": "https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md",
+  "categories": [
+    "terminal",
+    "dev"
+  ],
+  "tags": [
+    "search",
+    "grep",
+    "rust"
+  ],
+  "integrations": [
+    "Git"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "brew": "ripgrep",
+  "added": "2026-12-27",
+  "licenseNote": "Dual-licensed: choose MIT or the Unlicense."
+}

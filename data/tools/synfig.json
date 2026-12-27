@@ -1,0 +1,39 @@
+{
+  "name": "Synfig Studio",
+  "tagline": "2D animation without drawing every frame",
+  "overview": "Synfig animates vector shapes between key poses, with bones and dozens of layer effects.",
+  "features": [
+    "Vector tweening",
+    "Bone rigging",
+    "More than 50 layer types",
+    "Sound support"
+  ],
+  "limitations": "The interface is unusual and stability varies between releases.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/synfig/synfig",
+  "website": "https://www.synfig.org",
+  "docs": "https://synfig.readthedocs.io",
+  "categories": [
+    "3d",
+    "video"
+  ],
+  "tags": [
+    "animation",
+    "2d",
+    "vector",
+    "rigging"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "flathub": "org.synfig.SynfigStudio",
+  "brew": "cask:synfigstudio",
+  "added": "2026-12-27"
+}

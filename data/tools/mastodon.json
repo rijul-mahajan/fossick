@@ -1,0 +1,39 @@
+{
+  "name": "Mastodon",
+  "tagline": "Social media with no one in charge of your feed",
+  "overview": "Join a server you like and follow people across thousands of others. The timeline is chronological and has no adverts.",
+  "features": [
+    "Chronological timeline",
+    "Connects to the wider fediverse",
+    "Move servers and keep followers",
+    "Strong moderation tools"
+  ],
+  "limitations": "Choosing a server puts some people off, and search is narrower than on X.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/mastodon/mastodon",
+  "website": "https://joinmastodon.org",
+  "docs": "https://docs.joinmastodon.org",
+  "categories": [
+    "communication"
+  ],
+  "tags": [
+    "social network",
+    "fediverse",
+    "microblog"
+  ],
+  "integrations": [
+    "ActivityPub",
+    "API"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "live",
+  "added": "2026-12-27"
+}

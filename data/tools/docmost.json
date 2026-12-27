@@ -1,0 +1,41 @@
+{
+  "name": "Docmost",
+  "tagline": "A shared wiki that feels modern",
+  "overview": "Teams write together in real time, organise pages into spaces and embed diagrams without leaving the editor.",
+  "features": [
+    "Real-time co-editing",
+    "Spaces and permissions",
+    "Draw.io, Excalidraw and Mermaid diagrams",
+    "Page history and comments"
+  ],
+  "limitations": "Single sign-on and some search and AI features belong to the paid enterprise edition. There is no offline mode.",
+  "license": "AGPL-3.0",
+  "repo": "https://github.com/docmost/docmost",
+  "website": "https://docmost.com",
+  "docs": "https://docmost.com/docs/",
+  "categories": [
+    "notes",
+    "writing",
+    "business"
+  ],
+  "tags": [
+    "wiki",
+    "documentation",
+    "knowledge base",
+    "collaboration"
+  ],
+  "integrations": [
+    "S3",
+    "SMTP"
+  ],
+  "platforms": [
+    "web",
+    "docker"
+  ],
+  "selfHosted": true,
+  "paidHosting": true,
+  "setup": "moderate",
+  "collaboration": "live",
+  "pick": true,
+  "added": "2026-12-27"
+}

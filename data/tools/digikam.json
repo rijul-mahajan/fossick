@@ -1,0 +1,42 @@
+{
+  "name": "digiKam",
+  "tagline": "Organise a photo library of any size",
+  "overview": "Tag, rate, search and group very large collections, with face recognition and duplicate detection that run locally.",
+  "features": [
+    "Face detection and recognition",
+    "Duplicate and similarity search",
+    "Metadata editing",
+    "Batch queue"
+  ],
+  "limitations": "The interface packs in a lot, and the first scan of a big library takes time.",
+  "license": "GPL-2.0",
+  "repo": "https://invent.kde.org/graphics/digikam",
+  "website": "https://www.digikam.org",
+  "docs": "https://docs.digikam.org",
+  "categories": [
+    "photo",
+    "files"
+  ],
+  "tags": [
+    "photo library",
+    "tagging",
+    "face recognition"
+  ],
+  "integrations": [
+    "MySQL",
+    "SQLite"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "moderate",
+  "collaboration": "none",
+  "flathub": "org.kde.digikam",
+  "brew": "cask:digikam",
+  "added": "2026-12-27",
+  "licenseNote": "GPL-2.0 or later."
+}

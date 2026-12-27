@@ -1,0 +1,33 @@
+{
+  "name": "BleachBit",
+  "tagline": "Clear out digital clutter",
+  "overview": "Free disk space and wipe traces left by browsers and thousands of other programs, with no bundled extras.",
+  "features": [
+    "Cleans caches and logs",
+    "Shreds files",
+    "Preview before deleting",
+    "Portable version"
+  ],
+  "limitations": "Cleaning rarely makes a healthy computer faster. Check the preview first.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/bleachbit/bleachbit",
+  "website": "https://www.bleachbit.org",
+  "docs": "https://docs.bleachbit.org",
+  "categories": [
+    "system"
+  ],
+  "tags": [
+    "disk cleanup",
+    "privacy"
+  ],
+  "integrations": [],
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "simple",
+  "collaboration": "none",
+  "added": "2026-12-27"
+}

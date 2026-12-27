@@ -1,0 +1,41 @@
+{
+  "name": "darktable",
+  "tagline": "A virtual darkroom for RAW photographs",
+  "overview": "Organise a shoot, develop RAW files without touching the originals and fine-tune colour with precise, scene-referred tools.",
+  "features": [
+    "Non-destructive RAW processing",
+    "Parametric and drawn masks",
+    "Tagging and collections",
+    "Tethered shooting"
+  ],
+  "limitations": "Powerful but technical. Expect to spend time learning its processing modules.",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/darktable-org/darktable",
+  "website": "https://www.darktable.org",
+  "docs": "https://docs.darktable.org",
+  "categories": [
+    "photo"
+  ],
+  "tags": [
+    "raw",
+    "photography",
+    "darkroom",
+    "colour"
+  ],
+  "integrations": [
+    "Lua"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "selfHosted": false,
+  "paidHosting": false,
+  "setup": "technical",
+  "collaboration": "none",
+  "pick": true,
+  "flathub": "org.darktable.Darktable",
+  "brew": "cask:darktable",
+  "added": "2026-12-27"
+}
