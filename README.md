@@ -2,6 +2,8 @@
 
 Fossick helps people find free, open-source software, and shows what can replace the paid products they use now.
 
+**[Visit the live site](https://fossick-seven.vercel.app)**
+
 *To fossick* is an Australian and New Zealand word for searching for gold in ground others have already walked over. It also starts with FOSS.
 
 ![Fossick](public/og.png)
@@ -34,11 +36,19 @@ Open <http://localhost:3000>. There is no build step and no API key. `npm run de
 
 ## Deploy it
 
-Any host that runs a Node server works: run `npm ci --omit=dev`, then `npm start`. Set `SITE_URL` to your public address, and see [`.env.example`](.env.example) for the other settings.
+### Vercel
+
+The live site runs on Vercel. [Import the repository](https://vercel.com/new), keep the detected Express settings, and add one environment variable: `TRUST_PROXY` set to `1`, so rate limits apply to each visitor.
+
+- With your own domain, also set `SITE_URL` to its full address. Otherwise the Vercel address is used.
+- "Most bookmarked" stays empty, because Vercel has no permanent disk for the counts. Visitors' own saved tools still work.
+
+### Any other Node host
+
+Run `npm ci --omit=dev`, then `npm start`. Set `SITE_URL` to your public address, and see [`.env.example`](.env.example) for the other settings.
 
 - Data is read when the server starts, so redeploy or restart after a refresh.
 - "Most bookmarked" needs a persistent disk. Without one, set `BOOKMARKS_DB=` and the rest of the site works as normal.
-- Hosting on serverless platforms, including Vercel, has not been tested.
 
 ## How it is built
 
