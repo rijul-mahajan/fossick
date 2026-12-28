@@ -1,8 +1,8 @@
 {
  "0ad": {
   "flathub": {
-   "last30": 6921,
-   "monthlyBefore": 4699
+   "last30": 7008,
+   "monthlyBefore": 4660
   },
   "screenshots": [
    {
@@ -31,34 +31,34 @@
    }
   ],
   "archived": false,
-  "pushedAt": "2026-12-24",
+  "pushedAt": "2026-12-28",
   "createdAt": "2024-08-19",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "0.28.0",
    "date": "2026-02-16",
    "url": "https://flathub.org/apps/com.play0ad.zeroad"
   },
   "brew": {
-   "last30": 252
+   "last30": 264
   }
  },
  "7zip": {
-  "stars": 4907,
-  "forks": 560,
+  "stars": 4915,
+  "forks": 564,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-11-07",
   "createdAt": "2022-03-05",
   "detectedLicense": null,
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "25.01",
    "date": "2025-08-03",
    "url": "https://github.com/ip7z/7zip/releases/tag/25.01"
   },
   "brew": {
-   "last30": 27995
+   "last30": 28855
   }
  },
  "accessibility-insights": {
@@ -66,10 +66,10 @@
   "forks": 188,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-24",
+  "pushedAt": "2026-12-28",
   "createdAt": "2018-12-07",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "web@2.49.0",
    "date": "2026-09-08",
@@ -77,14 +77,14 @@
   }
  },
  "activepieces": {
-  "stars": 26327,
-  "forks": 4752,
+  "stars": 26350,
+  "forks": 4757,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-12-03",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "0.95.0",
    "date": "2026-12-14",
@@ -92,40 +92,40 @@
   }
  },
  "activitywatch": {
-  "stars": 20225,
-  "forks": 1141,
+  "stars": 20262,
+  "forks": 1144,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2016-04-27",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.14.3",
    "date": "2026-11-15",
    "url": "https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.3"
   },
   "brew": {
-   "last30": 1181
+   "last30": 1333
   }
  },
  "actual": {
-  "stars": 31073,
-  "forks": 3592,
+  "stars": 31092,
+  "forks": 3604,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-04-29",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "26.12.0",
    "date": "2026-12-01",
    "url": "https://flathub.org/apps/com.actualbudget.actual"
   },
   "flathub": {
-   "last30": 2108,
-   "monthlyBefore": 2419
+   "last30": 2105,
+   "monthlyBefore": 2416
   },
   "screenshots": [
    {
@@ -154,18 +154,18 @@
    }
   ],
   "brew": {
-   "last30": 329
+   "last30": 332
   }
  },
  "adguard-home": {
-  "stars": 39582,
-  "forks": 2690,
+  "stars": 39621,
+  "forks": 2691,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2016-07-06",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.107.79",
    "date": "2026-08-18",
@@ -173,14 +173,14 @@
   }
  },
  "aegis": {
-  "stars": 13944,
-  "forks": 658,
+  "stars": 13960,
+  "forks": 661,
   "language": "Java",
   "archived": false,
   "pushedAt": "2026-11-27",
   "createdAt": "2016-08-15",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.4.2",
    "date": "2026-02-24",
@@ -188,14 +188,14 @@
   }
  },
  "airflow": {
-  "stars": 48095,
-  "forks": 18773,
+  "stars": 48110,
+  "forks": 18788,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-04-13",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "go-sdk/v1.0.0",
    "date": "2026-11-13",
@@ -203,14 +203,14 @@
   }
  },
  "alacritty": {
-  "stars": 66698,
-  "forks": 3767,
+  "stars": 66722,
+  "forks": 3769,
   "language": "Rust",
   "archived": false,
   "pushedAt": "2026-12-20",
   "createdAt": "2016-02-18",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.17.0",
    "date": "2026-04-06",
@@ -218,22 +218,22 @@
   }
  },
  "anki": {
-  "stars": 33754,
-  "forks": 3537,
+  "stars": 33782,
+  "forks": 3538,
   "language": "Rust",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2012-12-21",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "26.11",
    "date": "2026-12-09",
    "url": "https://github.com/ankitects/anki/releases/tag/26.11"
   },
   "flathub": {
-   "last30": 11462,
-   "monthlyBefore": 11506
+   "last30": 11458,
+   "monthlyBefore": 11445
   },
   "screenshots": [
    {
@@ -244,18 +244,18 @@
    }
   ],
   "brew": {
-   "last30": 7536
+   "last30": 7693
   }
  },
  "ankidroid": {
-  "stars": 12550,
-  "forks": 3130,
+  "stars": 12561,
+  "forks": 3134,
   "language": "Kotlin",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-01-20",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.25.3",
    "date": "2026-10-17",
@@ -263,14 +263,14 @@
   }
  },
  "antennapod": {
-  "stars": 8498,
-  "forks": 1947,
+  "stars": 8503,
+  "forks": 1950,
   "language": "Java",
   "archived": false,
-  "pushedAt": "2026-12-23",
+  "pushedAt": "2026-12-27",
   "createdAt": "2012-07-31",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "3.13.0",
    "date": "2026-11-22",
@@ -278,40 +278,40 @@
   }
  },
  "anythingllm": {
-  "stars": 69675,
-  "forks": 7945,
+  "stars": 69719,
+  "forks": 7952,
   "language": "JavaScript",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2023-06-04",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.21.0",
    "date": "2026-12-11",
    "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0"
   },
   "brew": {
-   "last30": 1535
+   "last30": 1593
   }
  },
  "appflowy": {
-  "stars": 80962,
-  "forks": 6541,
+  "stars": 81012,
+  "forks": 6548,
   "language": "Dart",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2021-06-16",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "0.16.0",
    "date": "2026-12-23",
    "url": "https://flathub.org/apps/io.appflowy.AppFlowy"
   },
   "flathub": {
-   "last30": 1687,
-   "monthlyBefore": 2140
+   "last30": 1676,
+   "monthlyBefore": 2121
   },
   "screenshots": [
    {
@@ -340,21 +340,21 @@
    }
   ],
   "brew": {
-   "last30": 810
+   "last30": 865
   }
  },
  "ardour": {
-  "stars": 5561,
-  "forks": 1055,
+  "stars": 5567,
+  "forks": 1057,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-03-13",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 5045,
-   "monthlyBefore": 4847
+   "last30": 5086,
+   "monthlyBefore": 4821
   },
   "screenshots": [
    {
@@ -377,14 +377,14 @@
   }
  },
  "astro": {
-  "stars": 64932,
-  "forks": 4013,
+  "stars": 64971,
+  "forks": 4017,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-03-15",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "@astrojs/vercel@12.0.0",
    "date": "2026-12-01",
@@ -392,22 +392,22 @@
   }
  },
  "audacity": {
-  "stars": 19479,
-  "forks": 2809,
+  "stars": 19490,
+  "forks": 2810,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-03-26",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "Audacity-4.0.2",
    "date": "2026-11-02",
    "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2"
   },
   "flathub": {
-   "last30": 22925,
-   "monthlyBefore": 20946
+   "last30": 23085,
+   "monthlyBefore": 20934
   },
   "screenshots": [
    {
@@ -418,7 +418,7 @@
    }
   ],
   "brew": {
-   "last30": 6574
+   "last30": 6909
   }
  },
  "audiobookshelf": {
@@ -427,24 +427,24 @@
    "date": "2026-12-22",
    "url": "https://github.com/audiobookshelf/audiobookshelf/releases/tag/v3.0.1"
   },
-  "stars": 15471,
-  "forks": 1364,
+  "stars": 15488,
+  "forks": 1366,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-08-17",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "authentik": {
-  "stars": 26786,
-  "forks": 2209,
+  "stars": 26808,
+  "forks": 2216,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-12-30",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "version/2026.5.10",
    "date": "2026-12-10",
@@ -452,14 +452,14 @@
   }
  },
  "autohotkey": {
-  "stars": 13707,
+  "stars": 13720,
   "forks": 1215,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2009-11-25",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.0.33",
    "date": "2026-11-29",
@@ -467,14 +467,14 @@
   }
  },
  "axe-core": {
-  "stars": 8086,
-  "forks": 1050,
+  "stars": 8092,
+  "forks": 1051,
   "language": "HTML",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2015-06-10",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.14.1",
    "date": "2026-11-16",
@@ -482,14 +482,14 @@
   }
  },
  "bagisto": {
-  "stars": 28667,
-  "forks": 3455,
+  "stars": 28691,
+  "forks": 3457,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2018-09-10",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.4.12",
    "date": "2026-09-22",
@@ -497,14 +497,14 @@
   }
  },
  "baserow": {
-  "stars": 6607,
-  "forks": 814,
+  "stars": 6616,
+  "forks": 813,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-24",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-07-20",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.4.1",
    "date": "2026-10-13",
@@ -512,14 +512,14 @@
   }
  },
  "bentopdf": {
-  "stars": 16848,
-  "forks": 1552,
+  "stars": 16864,
+  "forks": 1558,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2025-10-12",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.8.12",
    "date": "2026-11-19",
@@ -527,14 +527,14 @@
   }
  },
  "bigbluebutton": {
-  "stars": 9309,
-  "forks": 5981,
+  "stars": 9310,
+  "forks": 5979,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2010-05-25",
   "detectedLicense": "LGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.0.6",
    "date": "2026-12-07",
@@ -542,14 +542,14 @@
   }
  },
  "bleachbit": {
-  "stars": 7907,
+  "stars": 7915,
   "forks": 499,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2014-03-10",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.0.6",
    "date": "2026-10-22",
@@ -557,17 +557,17 @@
   }
  },
  "blender": {
-  "stars": 24411,
-  "forks": 4039,
+  "stars": 24501,
+  "forks": 4055,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-10-09",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 27513,
-   "monthlyBefore": 24514
+   "last30": 27738,
+   "monthlyBefore": 24532
   },
   "screenshots": [
    {
@@ -601,15 +601,15 @@
    "url": "https://flathub.org/apps/org.blender.Blender"
   },
   "brew": {
-   "last30": 69778
+   "last30": 74102
   }
  },
  "bookstack": {
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2015-08-29",
-  "checkedAt": "2026-12-27",
-  "stars": 19189,
+  "checkedAt": "2026-12-28",
+  "stars": 19191,
   "forks": 2433,
   "language": "PHP",
   "detectedLicense": "MIT",
@@ -620,14 +620,14 @@
   }
  },
  "breezy-weather": {
-  "stars": 12566,
-  "forks": 475,
+  "stars": 12584,
+  "forks": 477,
   "language": "Kotlin",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-27",
   "createdAt": "2022-04-16",
   "detectedLicense": "LGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.2.3",
    "date": "2026-12-16",
@@ -635,22 +635,22 @@
   }
  },
  "bruno": {
-  "stars": 49031,
-  "forks": 3305,
+  "stars": 49050,
+  "forks": 3307,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-09-27",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.3.0",
    "date": "2026-10-22",
    "url": "https://github.com/usebruno/bruno/releases/tag/v4.3.0"
   },
   "flathub": {
-   "last30": 4256,
-   "monthlyBefore": 5324
+   "last30": 3878,
+   "monthlyBefore": 5486
   },
   "screenshots": [
    {
@@ -661,36 +661,36 @@
    }
   ],
   "brew": {
-   "last30": 9461
+   "last30": 9059
   }
  },
  "caddy": {
-  "stars": 80500,
-  "forks": 5483,
+  "stars": 80556,
+  "forks": 5487,
   "language": "Go",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2015-01-13",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.11.9",
    "date": "2026-11-05",
    "url": "https://github.com/caddyserver/caddy/releases/tag/v2.11.9"
   },
   "brew": {
-   "last30": 6569
+   "last30": 6754
   }
  },
  "cal-diy": {
-  "stars": 51133,
-  "forks": 16029,
+  "stars": 51153,
+  "forks": 16036,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-25",
   "createdAt": "2021-03-22",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.2.0",
    "date": "2026-03-01",
@@ -698,22 +698,22 @@
   }
  },
  "calibre": {
-  "stars": 26878,
-  "forks": 2820,
+  "stars": 26892,
+  "forks": 2828,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-05-28",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "9.20.0",
    "date": "2026-12-04",
    "url": "https://flathub.org/apps/com.calibre_ebook.calibre"
   },
   "flathub": {
-   "last30": 11365,
-   "monthlyBefore": 11413
+   "last30": 11470,
+   "monthlyBefore": 11378
   },
   "screenshots": [
    {
@@ -736,59 +736,59 @@
    }
   ],
   "brew": {
-   "last30": 21366
+   "last30": 21836
   }
  },
  "comaps": {
   "flathub": {
-   "last30": 2763,
-   "monthlyBefore": 3090
+   "last30": 2751,
+   "monthlyBefore": 3088
   },
   "screenshots": [
    {
-    "src": "https://dl.flathub.org/media/app/comaps/comaps/96b7db84b10da78747e4024aedeb8c4a/screenshots/image-1_orig.png",
+    "src": "https://dl.flathub.org/media/app/comaps/comaps/c6ee674c1f68b4138b96582c1c7cfda7/screenshots/image-1_orig.png",
     "width": 1130,
     "height": 830,
     "caption": "Route from Scotland to Belgium"
    },
    {
-    "src": "https://dl.flathub.org/media/app/comaps/comaps/96b7db84b10da78747e4024aedeb8c4a/screenshots/image-2_orig.png",
+    "src": "https://dl.flathub.org/media/app/comaps/comaps/c6ee674c1f68b4138b96582c1c7cfda7/screenshots/image-2_orig.png",
     "width": 1130,
     "height": 830,
     "caption": "Route from Scotland to Belgium"
    },
    {
-    "src": "https://dl.flathub.org/media/app/comaps/comaps/96b7db84b10da78747e4024aedeb8c4a/screenshots/image-3_orig.png",
+    "src": "https://dl.flathub.org/media/app/comaps/comaps/c6ee674c1f68b4138b96582c1c7cfda7/screenshots/image-3_orig.png",
     "width": 1130,
     "height": 830,
     "caption": "Canada Water area"
    },
    {
-    "src": "https://dl.flathub.org/media/app/comaps/comaps/96b7db84b10da78747e4024aedeb8c4a/screenshots/image-4_orig.png",
+    "src": "https://dl.flathub.org/media/app/comaps/comaps/c6ee674c1f68b4138b96582c1c7cfda7/screenshots/image-4_orig.png",
     "width": 1130,
     "height": 830,
     "caption": "Canada Water area"
    }
   ],
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2025-04-13",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
-   "tag": "2026.11.07",
-   "date": "2026-11-07",
+   "tag": "2026.12.27",
+   "date": "2026-12-27",
    "url": "https://flathub.org/apps/app.comaps.comaps"
   }
  },
  "comfyui": {
-  "stars": 153286,
-  "forks": 18514,
+  "stars": 153554,
+  "forks": 18557,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-01-17",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.47.0",
    "date": "2026-12-02",
@@ -796,14 +796,14 @@
   }
  },
  "coolify": {
-  "stars": 68727,
-  "forks": 6345,
+  "stars": 68789,
+  "forks": 6355,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-01-25",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.7.13",
    "date": "2026-12-19",
@@ -811,14 +811,14 @@
   }
  },
  "copyparty": {
-  "stars": 47753,
+  "stars": 47772,
   "forks": 1946,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-06",
   "createdAt": "2019-05-26",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.20.27",
    "date": "2026-11-22",
@@ -826,22 +826,22 @@
   }
  },
  "cryptomator": {
-  "stars": 16779,
-  "forks": 1426,
+  "stars": 16791,
+  "forks": 1427,
   "language": "Java",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2014-02-02",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.20.0",
    "date": "2026-12-17",
    "url": "https://flathub.org/apps/org.cryptomator.Cryptomator"
   },
   "flathub": {
-   "last30": 5887,
-   "monthlyBefore": 5237
+   "last30": 5929,
+   "monthlyBefore": 5227
   },
   "screenshots": [
    {
@@ -864,26 +864,26 @@
    }
   ],
   "brew": {
-   "last30": 3251
+   "last30": 3317
   }
  },
  "darktable": {
-  "stars": 13848,
-  "forks": 1572,
+  "stars": 13862,
+  "forks": 1574,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-03-21",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "5.8.0",
    "date": "2026-12-21",
    "url": "https://flathub.org/apps/org.darktable.Darktable"
   },
   "flathub": {
-   "last30": 7402,
-   "monthlyBefore": 128338
+   "last30": 7481,
+   "monthlyBefore": 128056
   },
   "screenshots": [
    {
@@ -913,22 +913,22 @@
   ]
  },
  "dbeaver": {
-  "stars": 52822,
-  "forks": 4530,
+  "stars": 52829,
+  "forks": 4529,
   "language": "Java",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-10-21",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "26.3.1",
    "date": "2026-12-20",
    "url": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.1"
   },
   "flathub": {
-   "last30": 10755,
-   "monthlyBefore": 13104
+   "last30": 10586,
+   "monthlyBefore": 13120
   },
   "screenshots": [
    {
@@ -957,7 +957,7 @@
    }
   ],
   "brew": {
-   "last30": 30162
+   "last30": 30797
   }
  },
  "debian": {
@@ -965,20 +965,20 @@
   "pushedAt": "2026-12-24",
   "createdAt": "2018-04-25",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "digikam": {
   "stars": 813,
   "forks": 117,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-04-21",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 5452,
-   "monthlyBefore": 4907
+   "last30": 5471,
+   "monthlyBefore": 4893
   },
   "screenshots": [
    {
@@ -1013,24 +1013,24 @@
   }
  },
  "discourse": {
-  "stars": 48233,
-  "forks": 9068,
+  "stars": 48236,
+  "forks": 9069,
   "language": "Ruby",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-01-12",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "docmost": {
-  "stars": 22748,
+  "stars": 22759,
   "forks": 1764,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-24",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-08-03",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.98.1",
    "date": "2026-12-02",
@@ -1038,14 +1038,14 @@
   }
  },
  "documenso": {
-  "stars": 16201,
-  "forks": 3655,
+  "stars": 16212,
+  "forks": 3658,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2023-03-12",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.23.1",
    "date": "2026-12-14",
@@ -1058,24 +1058,24 @@
    "date": "2026-07-10",
    "url": "https://github.com/meta/docusaurus/releases/tag/v3.10.2"
   },
-  "stars": 67008,
-  "forks": 10162,
+  "stars": 67015,
+  "forks": 10164,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-25",
   "createdAt": "2017-06-20",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "docuseal": {
-  "stars": 19413,
-  "forks": 2030,
+  "stars": 19423,
+  "forks": 2034,
   "language": "Ruby",
   "archived": false,
   "pushedAt": "2026-12-21",
   "createdAt": "2023-07-03",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "3.1.7",
    "date": "2026-08-03",
@@ -1083,14 +1083,14 @@
   }
  },
  "dokku": {
-  "stars": 32286,
-  "forks": 2103,
+  "stars": 32290,
+  "forks": 2104,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-06-08",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.38.34",
    "date": "2026-10-30",
@@ -1098,14 +1098,14 @@
   }
  },
  "dolibarr": {
-  "stars": 8015,
-  "forks": 3689,
+  "stars": 8019,
+  "forks": 3693,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2011-06-26",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "24.0.1",
    "date": "2026-09-07",
@@ -1113,22 +1113,22 @@
   }
  },
  "drawio": {
-  "stars": 64629,
-  "forks": 5819,
+  "stars": 64648,
+  "forks": 5822,
   "language": "JavaScript",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2017-05-25",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "33.0.9",
    "date": "2026-12-23",
    "url": "https://flathub.org/apps/com.jgraph.drawio.desktop"
   },
   "flathub": {
-   "last30": 7198,
-   "monthlyBefore": 8240
+   "last30": 7101,
+   "monthlyBefore": 8230
   },
   "screenshots": [
    {
@@ -1139,36 +1139,36 @@
    }
   ],
   "brew": {
-   "last30": 29808
+   "last30": 31022
   }
  },
  "duckdb": {
-  "stars": 44491,
-  "forks": 4433,
+  "stars": 44556,
+  "forks": 4443,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-24",
+  "pushedAt": "2026-12-28",
   "createdAt": "2018-06-26",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.0.1",
    "date": "2026-11-20",
    "url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.1"
   },
   "brew": {
-   "last30": 6118
+   "last30": 6191
   }
  },
  "easyappointments": {
-  "stars": 4573,
-  "forks": 1604,
+  "stars": 4577,
+  "forks": 1605,
   "language": "PHP",
   "archived": false,
   "pushedAt": "2026-12-21",
   "createdAt": "2014-11-26",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.6.1",
    "date": "2026-10-19",
@@ -1176,22 +1176,22 @@
   }
  },
  "element": {
-  "stars": 13729,
-  "forks": 2872,
+  "stars": 13737,
+  "forks": 2878,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-07-22",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.12.38",
    "date": "2026-12-17",
    "url": "https://github.com/element-hq/element-web/releases/tag/v1.12.38"
   },
   "flathub": {
-   "last30": 7214,
-   "monthlyBefore": 8351
+   "last30": 7175,
+   "monthlyBefore": 8346
   },
   "screenshots": [
    {
@@ -1202,7 +1202,7 @@
    }
   ],
   "brew": {
-   "last30": 2571
+   "last30": 2556
   }
  },
  "ente-auth": {
@@ -1212,8 +1212,8 @@
    "url": "https://flathub.org/apps/io.ente.auth"
   },
   "flathub": {
-   "last30": 3856,
-   "monthlyBefore": 3653
+   "last30": 3881,
+   "monthlyBefore": 3635
   },
   "screenshots": [
    {
@@ -1223,27 +1223,27 @@
     "caption": "Import codes and access your saved 2FA tokens across devices"
    }
   ],
-  "stars": 31391,
-  "forks": 2040,
+  "stars": 31412,
+  "forks": 2044,
   "language": "Dart",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-11-01",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
-   "last30": 488
+   "last30": 496
   }
  },
  "erpnext": {
-  "stars": 42530,
-  "forks": 13929,
+  "stars": 42572,
+  "forks": 13936,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2011-06-08",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v16.63.0",
    "date": "2026-12-09",
@@ -1251,32 +1251,32 @@
   }
  },
  "espanso": {
-  "stars": 15022,
-  "forks": 524,
+  "stars": 15032,
+  "forks": 526,
   "language": "Rust",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2019-08-30",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.4.1",
    "date": "2026-09-02",
    "url": "https://github.com/espanso/espanso/releases/tag/v2.4.1"
   },
   "brew": {
-   "last30": 910
+   "last30": 944
   }
  },
  "espocrm": {
-  "stars": 3756,
-  "forks": 1093,
+  "stars": 3761,
+  "forks": 1096,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-09-25",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "10.0.9",
    "date": "2026-09-29",
@@ -1284,14 +1284,14 @@
   }
  },
  "excalidraw": {
-  "stars": 138154,
-  "forks": 16769,
+  "stars": 138239,
+  "forks": 16789,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-01-02",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.17.3",
    "date": "2024-02-09",
@@ -1303,30 +1303,30 @@
   "pushedAt": "2026-12-26",
   "createdAt": "2014-03-18",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "ffmpeg": {
-  "stars": 70693,
-  "forks": 15224,
+  "stars": 70893,
+  "forks": 15263,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2011-04-14",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
-   "last30": 268930
+   "last30": 280181
   }
  },
  "firefly-iii": {
-  "stars": 25590,
-  "forks": 2420,
+  "stars": 25602,
+  "forks": 2421,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-06-28",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.7.15",
    "date": "2026-12-01",
@@ -1334,17 +1334,17 @@
   }
  },
  "firefox": {
-  "stars": 14255,
-  "forks": 1976,
+  "stars": 14267,
+  "forks": 1986,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2024-07-30",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 222690,
-   "monthlyBefore": 214635
+   "last30": 227104,
+   "monthlyBefore": 214329
   },
   "screenshots": [
    {
@@ -1372,26 +1372,26 @@
    "url": "https://flathub.org/apps/org.mozilla.firefox"
   },
   "brew": {
-   "last30": 73444
+   "last30": 74390
   }
  },
  "flameshot": {
-  "stars": 32028,
-  "forks": 2203,
+  "stars": 32030,
+  "forks": 2205,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2017-05-10",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v15.0.0",
    "date": "2026-11-07",
    "url": "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0"
   },
   "flathub": {
-   "last30": 11800,
-   "monthlyBefore": 12834
+   "last30": 11685,
+   "monthlyBefore": 12878
   },
   "screenshots": [
    {
@@ -1421,40 +1421,40 @@
   ]
  },
  "flutter": {
-  "stars": 181865,
-  "forks": 31538,
+  "stars": 181903,
+  "forks": 31542,
   "language": "Dart",
   "archived": false,
   "pushedAt": "2026-12-25",
   "createdAt": "2015-03-06",
   "detectedLicense": "BSD-3-Clause",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "3.19.0-0.1.pre",
    "date": "2024-01-11",
    "url": "https://github.com/flutter/flutter/releases/tag/3.19.0-0.1.pre"
   },
   "brew": {
-   "last30": 10125
+   "last30": 10391
   }
  },
  "fontforge": {
-  "stars": 8161,
+  "stars": 8166,
   "forks": 833,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-08-12",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "20251009",
    "date": "2025-10-09",
    "url": "https://github.com/fontforge/fontforge/releases/tag/20251009"
   },
   "flathub": {
-   "last30": 633,
-   "monthlyBefore": 582
+   "last30": 615,
+   "monthlyBefore": 589
   },
   "screenshots": [
    {
@@ -1465,24 +1465,24 @@
    }
   ],
   "brew": {
-   "last30": 1540
+   "last30": 1581
   }
  },
  "forgejo": {
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-11-06",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "formbricks": {
-  "stars": 13457,
+  "stars": 13459,
   "forks": 2688,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-06-06",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "6.3.1",
    "date": "2026-12-18",
@@ -1490,14 +1490,14 @@
   }
  },
  "frappe-hr": {
-  "stars": 9341,
-  "forks": 3027,
+  "stars": 9350,
+  "forks": 3029,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2022-06-08",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v15.64.5",
    "date": "2026-10-15",
@@ -1505,22 +1505,22 @@
   }
  },
  "freecad": {
-  "stars": 37023,
-  "forks": 6685,
+  "stars": 37087,
+  "forks": 6699,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-09-09",
   "detectedLicense": "LGPL-2.1",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "26.3.0",
    "date": "2026-12-03",
    "url": "https://flathub.org/apps/org.freecad.FreeCAD"
   },
   "flathub": {
-   "last30": 31145,
-   "monthlyBefore": 31985
+   "last30": 31359,
+   "monthlyBefore": 31886
   },
   "screenshots": [
    {
@@ -1549,21 +1549,21 @@
    }
   ],
   "brew": {
-   "last30": 9244
+   "last30": 9680
   }
  },
  "freetube": {
-  "stars": 22805,
-  "forks": 1669,
+  "stars": 22812,
+  "forks": 1671,
   "language": "Vue",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2018-02-28",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 38038,
-   "monthlyBefore": 37894
+   "last30": 38214,
+   "monthlyBefore": 37726
   },
   "screenshots": [
    {
@@ -1598,36 +1598,36 @@
   }
  },
  "freshrss": {
-  "stars": 16891,
-  "forks": 1451,
+  "stars": 16906,
+  "forks": 1456,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-10-21",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
-   "tag": "1.31.0",
-   "date": "2026-11-23",
-   "url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0"
+   "tag": "1.31.1",
+   "date": "2026-12-24",
+   "url": "https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1"
   }
  },
  "fzf": {
-  "stars": 85045,
-  "forks": 3123,
+  "stars": 85090,
+  "forks": 3128,
   "language": "Go",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2013-10-23",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.76.0",
    "date": "2026-12-14",
    "url": "https://github.com/junegunn/fzf/releases/tag/v0.76.0"
   },
   "brew": {
-   "last30": 84066
+   "last30": 103768
   }
  },
  "gcompris": {
@@ -1635,13 +1635,13 @@
   "forks": 28,
   "language": "QML",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-09-18",
   "detectedLicense": null,
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 5848,
-   "monthlyBefore": 4608
+   "last30": 5895,
+   "monthlyBefore": 4586
   },
   "screenshots": [
    {
@@ -1676,14 +1676,14 @@
   }
  },
  "ghost": {
-  "stars": 56104,
-  "forks": 12099,
+  "stars": 56107,
+  "forks": 12095,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-05-04",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.84.0",
    "date": "2026-12-14",
@@ -1691,14 +1691,14 @@
   }
  },
  "ghostfolio": {
-  "stars": 9910,
+  "stars": 9911,
   "forks": 1479,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-04-13",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "3.106.0",
    "date": "2026-12-16",
@@ -1706,30 +1706,30 @@
   }
  },
  "ghostty": {
-  "stars": 65496,
-  "forks": 4122,
+  "stars": 65519,
+  "forks": 4129,
   "language": "Zig",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-03-29",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
-   "last30": 21949
+   "last30": 22402
   }
  },
  "gimp": {
-  "stars": 6692,
+  "stars": 6695,
   "forks": 945,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-06-03",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 56476,
-   "monthlyBefore": 58036
+   "last30": 56490,
+   "monthlyBefore": 57815
   },
   "screenshots": [
    {
@@ -1763,62 +1763,62 @@
    "url": "https://flathub.org/apps/org.gimp.GIMP"
   },
   "brew": {
-   "last30": 9254
+   "last30": 9558
   }
  },
  "gitea": {
-  "stars": 59868,
-  "forks": 7587,
+  "stars": 59897,
+  "forks": 7595,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2016-11-01",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v28.4.0",
    "date": "2026-11-15",
    "url": "https://github.com/go-gitea/gitea/releases/tag/v28.4.0"
   },
   "brew": {
-   "last30": 598
+   "last30": 622
   }
  },
  "gitleaks": {
-  "stars": 32173,
-  "forks": 2520,
+  "stars": 32209,
+  "forks": 2526,
   "language": "Go",
   "archived": false,
   "pushedAt": "2026-12-09",
   "createdAt": "2018-01-27",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v8.30.1",
    "date": "2026-03-21",
    "url": "https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1"
   },
   "brew": {
-   "last30": 30856
+   "last30": 31596
   }
  },
  "gnucash": {
-  "stars": 4469,
-  "forks": 1021,
+  "stars": 4471,
+  "forks": 1023,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2013-02-01",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "5.18",
    "date": "2026-12-20",
    "url": "https://github.com/Gnucash/gnucash/releases/tag/5.18"
   },
   "flathub": {
-   "last30": 2014,
-   "monthlyBefore": 1876
+   "last30": 2018,
+   "monthlyBefore": 1884
   },
   "screenshots": [
    {
@@ -1841,26 +1841,26 @@
    }
   ],
   "brew": {
-   "last30": 730
+   "last30": 804
   }
  },
  "godot": {
-  "stars": 122943,
-  "forks": 28141,
+  "stars": 123056,
+  "forks": 28173,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-22",
+  "pushedAt": "2026-12-27",
   "createdAt": "2014-01-04",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "4.8-stable",
    "date": "2026-12-10",
    "url": "https://github.com/godotengine/godot/releases/tag/4.8-stable"
   },
   "flathub": {
-   "last30": 9474,
-   "monthlyBefore": 9277
+   "last30": 9555,
+   "monthlyBefore": 9244
   },
   "screenshots": [
    {
@@ -1883,36 +1883,36 @@
    }
   ],
   "brew": {
-   "last30": 16028
+   "last30": 17105
   }
  },
  "grafana": {
-  "stars": 78602,
-  "forks": 15128,
+  "stars": 78626,
+  "forks": 15134,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-12-11",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v13.4.0",
    "date": "2026-12-08",
    "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0"
   },
   "brew": {
-   "last30": 2329
+   "last30": 2402
   }
  },
  "grapesjs": {
-  "stars": 26550,
+  "stars": 26552,
   "forks": 4674,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2016-01-22",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.23.9",
    "date": "2026-11-03",
@@ -1920,14 +1920,14 @@
   }
  },
  "grist": {
-  "stars": 12255,
-  "forks": 718,
+  "stars": 12260,
+  "forks": 719,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-05-22",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.7.23",
    "date": "2026-11-28",
@@ -1935,22 +1935,22 @@
   }
  },
  "handbrake": {
-  "stars": 25587,
-  "forks": 1808,
+  "stars": 25614,
+  "forks": 1812,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-08-22",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.12.0",
    "date": "2026-12-20",
    "url": "https://flathub.org/apps/fr.handbrake.ghb"
   },
   "flathub": {
-   "last30": 24741,
-   "monthlyBefore": 24914
+   "last30": 24844,
+   "monthlyBefore": 24843
   },
   "screenshots": [
    {
@@ -1979,43 +1979,43 @@
    }
   ],
   "brew": {
-   "last30": 9366
+   "last30": 9986
   }
  },
  "handy": {
-  "stars": 44009,
-  "forks": 4286,
+  "stars": 44137,
+  "forks": 4311,
   "language": "Rust",
   "archived": false,
   "pushedAt": "2026-12-22",
   "createdAt": "2025-02-13",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.9.8",
    "date": "2026-10-03",
    "url": "https://github.com/cjpais/Handy/releases/tag/v0.9.8"
   },
   "brew": {
-   "last30": 6254
+   "last30": 6294
   }
  },
  "harper": {
-  "stars": 18634,
-  "forks": 975,
+  "stars": 18656,
+  "forks": 976,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-10-22",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.3.0",
    "date": "2026-11-18",
    "url": "https://github.com/Automattic/harper/releases/tag/v3.3.0"
   },
   "brew": {
-   "last30": 743
+   "last30": 720
   }
  },
  "heliboard": {
@@ -2024,50 +2024,50 @@
    "date": "2026-10-12",
    "url": "https://github.com/HeliBorg/HeliBoard/releases/tag/v4.2"
   },
-  "stars": 6933,
-  "forks": 829,
+  "stars": 6963,
+  "forks": 839,
   "language": "Kotlin",
   "archived": false,
   "pushedAt": "2026-11-15",
   "createdAt": "2022-03-09",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "helium": {
-  "stars": 24353,
-  "forks": 802,
+  "stars": 24402,
+  "forks": 801,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2025-02-15",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "0.18.2",
    "date": "2026-09-29",
    "url": "https://github.com/imputnet/helium/releases/tag/0.18.2"
   },
   "brew": {
-   "last30": 7634
+   "last30": 7296
   }
  },
  "helix": {
-  "stars": 47444,
+  "stars": 47465,
   "forks": 4034,
   "language": "Rust",
   "archived": false,
   "pushedAt": "2026-11-30",
   "createdAt": "2020-06-01",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "25.07.1",
    "date": "2025-07-18",
    "url": "https://github.com/helix-editor/helix/releases/tag/25.07.1"
   },
   "flathub": {
-   "last30": 651,
-   "monthlyBefore": 813
+   "last30": 653,
+   "monthlyBefore": 810
   },
   "screenshots": [
    {
@@ -2078,26 +2078,26 @@
    }
   ],
   "brew": {
-   "last30": 2507
+   "last30": 2550
   }
  },
  "heroic": {
-  "stars": 13011,
-  "forks": 737,
+  "stars": 13026,
+  "forks": 738,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2020-12-30",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.22.4",
    "date": "2026-10-15",
    "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/tag/v2.22.4"
   },
   "flathub": {
-   "last30": 95690,
-   "monthlyBefore": 90574
+   "last30": 96825,
+   "monthlyBefore": 90055
   },
   "screenshots": [
    {
@@ -2126,54 +2126,54 @@
    }
   ],
   "brew": {
-   "last30": 455
+   "last30": 485
   }
  },
  "home-assistant": {
-  "stars": 93317,
-  "forks": 39588,
+  "stars": 93381,
+  "forks": 39593,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-09-17",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2026.12.3",
    "date": "2026-12-19",
    "url": "https://github.com/home-assistant/core/releases/tag/2026.12.3"
   },
   "brew": {
-   "last30": 1074
+   "last30": 1107
   }
  },
  "hoppscotch": {
-  "stars": 81220,
-  "forks": 6345,
+  "stars": 81233,
+  "forks": 6353,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-14",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-08-21",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2026.11.1",
    "date": "2026-11-30",
    "url": "https://github.com/hoppscotch/hoppscotch/releases/tag/2026.11.1"
   },
   "brew": {
-   "last30": 753
+   "last30": 739
   }
  },
  "huginn": {
-  "stars": 50920,
-  "forks": 4402,
+  "stars": 50933,
+  "forks": 4407,
   "language": "Ruby",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2013-03-10",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2026.11.27",
    "date": "2026-11-26",
@@ -2181,32 +2181,32 @@
   }
  },
  "hugo": {
-  "stars": 91077,
-  "forks": 8495,
+  "stars": 91096,
+  "forks": 8496,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-07-04",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.173.1",
    "date": "2026-12-24",
    "url": "https://github.com/gohugoio/hugo/releases/tag/v0.173.1"
   },
   "brew": {
-   "last30": 31142
+   "last30": 32666
   }
  },
  "immich": {
-  "stars": 124356,
-  "forks": 8112,
+  "stars": 124588,
+  "forks": 8127,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-02-03",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.4.2",
    "date": "2026-11-18",
@@ -2215,8 +2215,8 @@
  },
  "inkscape": {
   "flathub": {
-   "last30": 21249,
-   "monthlyBefore": 21495
+   "last30": 21261,
+   "monthlyBefore": 21426
   },
   "screenshots": [
    {
@@ -2245,28 +2245,28 @@
    }
   ],
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2017-06-09",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.4.4",
    "date": "2026-05-06",
    "url": "https://flathub.org/apps/org.inkscape.Inkscape"
   },
   "brew": {
-   "last30": 6229
+   "last30": 6506
   }
  },
  "invokeai": {
-  "stars": 29507,
-  "forks": 3195,
+  "stars": 29518,
+  "forks": 3201,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-08-17",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v7.0.1",
    "date": "2026-12-19",
@@ -2278,12 +2278,12 @@
   "forks": 12,
   "language": "QML",
   "archived": false,
-  "pushedAt": "2026-12-24",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-12-01",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 1123,
+   "last30": 1117,
    "monthlyBefore": 1238
   },
   "screenshots": [
@@ -2312,26 +2312,26 @@
    "url": "https://flathub.org/apps/net.jami.Jami"
   },
   "brew": {
-   "last30": 57
+   "last30": 58
   }
  },
  "jan": {
-  "stars": 46915,
+  "stars": 46934,
   "forks": 3385,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-11-23",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-08-17",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.8.8",
    "date": "2026-10-28",
    "url": "https://github.com/janhq/jan/releases/tag/v0.8.8"
   },
   "flathub": {
-   "last30": 9587,
-   "monthlyBefore": 9605
+   "last30": 9451,
+   "monthlyBefore": 9643
   },
   "screenshots": [
    {
@@ -2360,26 +2360,26 @@
    }
   ],
   "brew": {
-   "last30": 345
+   "last30": 353
   }
  },
  "jasp": {
-  "stars": 1034,
+  "stars": 1035,
   "forks": 239,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2013-06-01",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.99.0",
    "date": "2026-10-21",
    "url": "https://github.com/jasp-stats/jasp-desktop/releases/tag/v0.99.0"
   },
   "flathub": {
-   "last30": 3064,
-   "monthlyBefore": 3180
+   "last30": 3081,
+   "monthlyBefore": 3177
   },
   "screenshots": [
    {
@@ -2390,26 +2390,26 @@
    }
   ],
   "brew": {
-   "last30": 60
+   "last30": 63
   }
  },
  "jellyfin": {
-  "stars": 60966,
-  "forks": 6060,
+  "stars": 61023,
+  "forks": 6073,
   "language": "C#",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-27",
   "createdAt": "2018-12-09",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "12.4",
    "date": "2026-10-26",
    "url": "https://flathub.org/apps/org.jellyfin.JellyfinServer"
   },
   "flathub": {
-   "last30": 7700,
-   "monthlyBefore": 9244
+   "last30": 7757,
+   "monthlyBefore": 9211
   },
   "screenshots": [
    {
@@ -2438,44 +2438,44 @@
    }
   ],
   "brew": {
-   "last30": 1642
+   "last30": 1770
   }
  },
  "jenkins": {
-  "stars": 26867,
-  "forks": 9882,
+  "stars": 26874,
+  "forks": 9890,
   "language": "Java",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2010-11-22",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "jenkins-2.566",
    "date": "2026-05-26",
    "url": "https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.566"
   },
   "brew": {
-   "last30": 632
+   "last30": 641
   }
  },
  "jitsi-meet": {
-  "stars": 30513,
-  "forks": 8250,
+  "stars": 30518,
+  "forks": 8251,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-12-16",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2026.12.1",
    "date": "2026-12-13",
    "url": "https://flathub.org/apps/org.jitsi.jitsi-meet"
   },
   "flathub": {
-   "last30": 1387,
-   "monthlyBefore": 1469
+   "last30": 1388,
+   "monthlyBefore": 1482
   },
   "screenshots": [
    {
@@ -2486,26 +2486,26 @@
    }
   ],
   "brew": {
-   "last30": 245
+   "last30": 250
   }
  },
  "joplin": {
-  "stars": 57843,
-  "forks": 6609,
+  "stars": 57863,
+  "forks": 6612,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2017-01-16",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "3.7.27",
    "date": "2026-12-20",
    "url": "https://flathub.org/apps/net.cozic.joplin_desktop"
   },
   "flathub": {
-   "last30": 7796,
-   "monthlyBefore": 9737
+   "last30": 7780,
+   "monthlyBefore": 9665
   },
   "screenshots": [
    {
@@ -2528,36 +2528,36 @@
    }
   ],
   "brew": {
-   "last30": 3010
+   "last30": 3133
   }
  },
  "jupyterlab": {
-  "stars": 15471,
-  "forks": 4257,
+  "stars": 15476,
+  "forks": 4258,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2016-06-03",
   "detectedLicense": "BSD-3-Clause",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.5.4",
    "date": "2026-02-11",
    "url": "https://github.com/jupyterlab/jupyterlab/releases/tag/v4.5.4"
   },
   "brew": {
-   "last30": 7362
+   "last30": 7558
   }
  },
  "kanboard": {
   "stars": 10027,
-  "forks": 2051,
+  "forks": 2054,
   "language": "PHP",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2014-01-25",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.2.58",
    "date": "2026-11-21",
@@ -2565,30 +2565,30 @@
   }
  },
  "kde-connect": {
-  "stars": 4300,
-  "forks": 347,
+  "stars": 4307,
+  "forks": 348,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-09-18",
   "detectedLicense": null,
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
-   "last30": 1775
+   "last30": 1910
   }
  },
  "kdenlive": {
-  "stars": 6419,
-  "forks": 638,
+  "stars": 6427,
+  "forks": 641,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-09-18",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 37317,
-   "monthlyBefore": 38731
+   "last30": 37385,
+   "monthlyBefore": 38550
   },
   "screenshots": [
    {
@@ -2622,18 +2622,18 @@
    "url": "https://flathub.org/apps/org.kde.kdenlive"
   },
   "brew": {
-   "last30": 1400
+   "last30": 1456
   }
  },
  "keepassdx": {
-  "stars": 7994,
-  "forks": 476,
+  "stars": 8001,
+  "forks": 479,
   "language": "Kotlin",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2017-10-17",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "4.6.2",
    "date": "2026-12-13",
@@ -2641,22 +2641,22 @@
   }
  },
  "keepassxc": {
-  "stars": 30892,
-  "forks": 2175,
+  "stars": 30921,
+  "forks": 2179,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2016-02-28",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.8.0",
    "date": "2026-10-21",
    "url": "https://flathub.org/apps/org.keepassxc.KeePassXC"
   },
   "flathub": {
-   "last30": 29245,
-   "monthlyBefore": 27757
+   "last30": 29480,
+   "monthlyBefore": 27774
   },
   "screenshots": [
    {
@@ -2685,18 +2685,18 @@
    }
   ],
   "brew": {
-   "last30": 5575
+   "last30": 5674
   }
  },
  "kestra": {
-  "stars": 30616,
-  "forks": 3546,
+  "stars": 30623,
+  "forks": 3550,
   "language": "Java",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-08-24",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.1.1",
    "date": "2026-12-15",
@@ -2704,14 +2704,14 @@
   }
  },
  "keycloak": {
-  "stars": 38766,
-  "forks": 9446,
+  "stars": 38781,
+  "forks": 9455,
   "language": "Java",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-07-02",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "26.8.2",
    "date": "2026-11-05",
@@ -2719,22 +2719,22 @@
   }
  },
  "kiwix": {
-  "stars": 1641,
-  "forks": 225,
+  "stars": 1643,
+  "forks": 227,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2017-12-03",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.5.1",
    "date": "2026-01-04",
    "url": "https://github.com/kiwix/kiwix-desktop/releases/tag/2.5.1"
   },
   "flathub": {
-   "last30": 3253,
-   "monthlyBefore": 2934
+   "last30": 3258,
+   "monthlyBefore": 2932
   },
   "screenshots": [
    {
@@ -2757,18 +2757,18 @@
    }
   ],
   "brew": {
-   "last30": 661
+   "last30": 691
   }
  },
  "koboldcpp": {
-  "stars": 12637,
-  "forks": 856,
+  "stars": 12647,
+  "forks": 857,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2023-03-16",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.107",
    "date": "2026-01-31",
@@ -2776,22 +2776,22 @@
   }
  },
  "kodi": {
-  "stars": 21679,
-  "forks": 6766,
+  "stars": 21693,
+  "forks": 6776,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2011-01-03",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "21.3-Omega",
    "date": "2025-10-31",
    "url": "https://github.com/xbmc/xbmc/releases/tag/21.3-Omega"
   },
   "flathub": {
-   "last30": 17914,
-   "monthlyBefore": 18056
+   "last30": 18014,
+   "monthlyBefore": 17995
   },
   "screenshots": [
    {
@@ -2820,18 +2820,18 @@
    }
   ],
   "brew": {
-   "last30": 213
+   "last30": 223
   }
  },
  "kolibri": {
-  "stars": 1222,
-  "forks": 1129,
+  "stars": 1225,
+  "forks": 1136,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2016-01-19",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.19.0",
    "date": "2025-12-10",
@@ -2839,32 +2839,32 @@
   }
  },
  "kopia": {
-  "stars": 15194,
+  "stars": 15212,
   "forks": 870,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-23",
+  "pushedAt": "2026-12-27",
   "createdAt": "2015-12-19",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.23.1",
    "date": "2026-06-16",
    "url": "https://github.com/kopia/kopia/releases/tag/v0.23.1"
   },
   "brew": {
-   "last30": 276
+   "last30": 282
   }
  },
  "koreader": {
-  "stars": 32083,
-  "forks": 2144,
+  "stars": 32117,
+  "forks": 2149,
   "language": "Lua",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-03-24",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2026.07.1",
    "date": "2026-08-01",
@@ -2872,17 +2872,17 @@
   }
  },
  "krita": {
-  "stars": 11076,
-  "forks": 982,
+  "stars": 11086,
+  "forks": 983,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2015-10-09",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 31664,
-   "monthlyBefore": 33837
+   "last30": 31888,
+   "monthlyBefore": 33711
   },
   "screenshots": [
    {
@@ -2916,18 +2916,18 @@
    "url": "https://flathub.org/apps/org.kde.krita"
   },
   "brew": {
-   "last30": 2611
+   "last30": 2595
   }
  },
  "label-studio": {
-  "stars": 28927,
-  "forks": 3839,
+  "stars": 28941,
+  "forks": 3843,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-06-19",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.23.2",
    "date": "2026-09-29",
@@ -2935,45 +2935,45 @@
   }
  },
  "languagetool": {
-  "stars": 15415,
-  "forks": 1629,
+  "stars": 15422,
+  "forks": 1632,
   "language": "Java",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-08-08",
   "detectedLicense": "LGPL-2.1",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
    "last30": 889
   }
  },
  "lazygit": {
-  "stars": 84729,
+  "stars": 84765,
   "forks": 3260,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-27",
   "createdAt": "2018-05-19",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.66.2",
    "date": "2026-10-16",
    "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.66.2"
   },
   "brew": {
-   "last30": 46441
+   "last30": 55983
   }
  },
  "leantime": {
-  "stars": 12267,
-  "forks": 1215,
+  "stars": 12272,
+  "forks": 1217,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-01-23",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.18.0",
    "date": "2026-12-13",
@@ -2986,27 +2986,27 @@
    "date": "2025-07-24",
    "url": "https://github.com/LibreChat-AI/LibreChat/releases/tag/librechat-1.8.9"
   },
-  "stars": 48641,
-  "forks": 10029,
+  "stars": 48682,
+  "forks": 10033,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-02-12",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "libreoffice": {
-  "stars": 4845,
+  "stars": 4852,
   "forks": 1075,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-10-31",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 59529,
-   "monthlyBefore": 61110
+   "last30": 59184,
+   "monthlyBefore": 61044
   },
   "screenshots": [
    {
@@ -3040,13 +3040,13 @@
    "url": "https://flathub.org/apps/org.libreoffice.LibreOffice"
   },
   "brew": {
-   "last30": 70233
+   "last30": 75363
   }
  },
  "librewolf": {
   "flathub": {
-   "last30": 50283,
-   "monthlyBefore": 51856
+   "last30": 49644,
+   "monthlyBefore": 52115
   },
   "screenshots": [
    {
@@ -3059,35 +3059,35 @@
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2023-08-17",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "162.0.1-1",
    "date": "2026-12-15",
    "url": "https://flathub.org/apps/io.gitlab.librewolf-community"
   },
   "brew": {
-   "last30": 2680
+   "last30": 2627
   }
  },
  "limesurvey": {
-  "stars": 3831,
+  "stars": 3832,
   "forks": 1130,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-01-30",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "linux-mint": {
   "stars": 5699,
-  "forks": 985,
+  "forks": 987,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-24",
+  "pushedAt": "2026-12-28",
   "createdAt": "2011-12-20",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "master.mint27",
    "date": "2026-11-02",
@@ -3095,14 +3095,14 @@
   }
  },
  "listmonk": {
-  "stars": 24870,
-  "forks": 2937,
+  "stars": 24889,
+  "forks": 2942,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-06-26",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.2.0",
    "date": "2026-06-26",
@@ -3110,27 +3110,27 @@
   }
  },
  "llama-cpp": {
-  "stars": 140900,
-  "forks": 27945,
+  "stars": 141044,
+  "forks": 28023,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-03-10",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
-   "last30": 40744
+   "last30": 40984
   }
  },
  "lmms": {
-  "stars": 10893,
-  "forks": 1374,
+  "stars": 10903,
+  "forks": 1376,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-21",
   "createdAt": "2014-01-09",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.2.2",
    "date": "2020-07-04",
@@ -3138,7 +3138,7 @@
   },
   "flathub": {
    "last30": 3484,
-   "monthlyBefore": 3534
+   "monthlyBefore": 3525
   },
   "screenshots": [
    {
@@ -3150,22 +3150,22 @@
   ]
  },
  "localsend": {
-  "stars": 106595,
-  "forks": 6277,
+  "stars": 106886,
+  "forks": 6294,
   "language": "Dart",
   "archived": false,
   "pushedAt": "2026-12-25",
   "createdAt": "2022-12-16",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.19.1",
    "date": "2026-12-12",
    "url": "https://flathub.org/apps/org.localsend.localsend_app"
   },
   "flathub": {
-   "last30": 77092,
-   "monthlyBefore": 71426
+   "last30": 77465,
+   "monthlyBefore": 71318
   },
   "screenshots": [
    {
@@ -3188,26 +3188,26 @@
    }
   ],
   "brew": {
-   "last30": 20806
+   "last30": 20958
   }
  },
  "logseq": {
-  "stars": 46090,
-  "forks": 2935,
+  "stars": 46111,
+  "forks": 2941,
   "language": "Clojure",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-05-23",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.0.4",
    "date": "2026-12-04",
    "url": "https://github.com/logseq/logseq/releases/tag/2.0.4"
   },
   "flathub": {
-   "last30": 15857,
-   "monthlyBefore": 12493
+   "last30": 15497,
+   "monthlyBefore": 12430
   },
   "screenshots": [
    {
@@ -3236,26 +3236,26 @@
    }
   ],
   "brew": {
-   "last30": 1715
+   "last30": 1757
   }
  },
  "losslesscut": {
-  "stars": 47642,
-  "forks": 2492,
+  "stars": 47710,
+  "forks": 2502,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-16",
   "createdAt": "2016-10-30",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.70.2",
    "date": "2026-10-28",
    "url": "https://github.com/mifi/lossless-cut/releases/tag/v3.70.2"
   },
   "flathub": {
-   "last30": 7478,
-   "monthlyBefore": 6937
+   "last30": 7463,
+   "monthlyBefore": 6950
   },
   "screenshots": [
    {
@@ -3266,26 +3266,26 @@
    }
   ],
   "brew": {
-   "last30": 1014
+   "last30": 1069
   }
  },
  "luanti": {
-  "stars": 14025,
-  "forks": 2582,
+  "stars": 14028,
+  "forks": 2585,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-22",
+  "pushedAt": "2026-12-27",
   "createdAt": "2011-08-07",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "5.18.1",
    "date": "2026-12-01",
    "url": "https://github.com/luanti-org/luanti/releases/tag/5.18.1"
   },
   "flathub": {
-   "last30": 6586,
-   "monthlyBefore": 5952
+   "last30": 6655,
+   "monthlyBefore": 5940
   },
   "screenshots": [
    {
@@ -3308,26 +3308,26 @@
    }
   ],
   "brew": {
-   "last30": 320
+   "last30": 336
   }
  },
  "lutris": {
-  "stars": 10496,
-  "forks": 916,
+  "stars": 10499,
+  "forks": 917,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2013-10-08",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "0.5.23",
    "date": "2026-11-16",
    "url": "https://flathub.org/apps/net.lutris.Lutris"
   },
   "flathub": {
-   "last30": 52875,
-   "monthlyBefore": 54432
+   "last30": 53056,
+   "monthlyBefore": 54090
   },
   "screenshots": [
    {
@@ -3339,32 +3339,32 @@
   ]
  },
  "mariadb": {
-  "stars": 8869,
-  "forks": 2325,
+  "stars": 8874,
+  "forks": 2328,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-05-15",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "mariadb-13.1.2",
    "date": "2026-11-21",
    "url": "https://github.com/MariaDB/server/releases/tag/mariadb-13.1.2"
   },
   "brew": {
-   "last30": 7330
+   "last30": 7553
   }
  },
  "mastodon": {
-  "stars": 50942,
-  "forks": 7591,
+  "stars": 50962,
+  "forks": 7592,
   "language": "Ruby",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2016-02-22",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.4.29",
    "date": "2026-11-19",
@@ -3372,22 +3372,22 @@
   }
  },
  "material-maker": {
-  "stars": 6762,
-  "forks": 501,
+  "stars": 6818,
+  "forks": 510,
   "language": "GDScript",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2018-07-22",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.8",
    "date": "2026-10-25",
    "url": "https://github.com/RodZill4/material-maker/releases/tag/1.8"
   },
   "flathub": {
-   "last30": 591,
-   "monthlyBefore": 526
+   "last30": 595,
+   "monthlyBefore": 529
   },
   "screenshots": [
    {
@@ -3398,18 +3398,18 @@
    }
   ],
   "brew": {
-   "last30": 245
+   "last30": 278
   }
  },
  "matomo": {
-  "stars": 22130,
-  "forks": 2958,
+  "stars": 22134,
+  "forks": 2960,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2011-03-30",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "6.0.1",
    "date": "2026-12-16",
@@ -3417,14 +3417,14 @@
   }
  },
  "mautic": {
-  "stars": 11290,
+  "stars": 11299,
   "forks": 3635,
   "language": "PHP",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2013-08-19",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "7.3.0",
    "date": "2026-12-10",
@@ -3432,14 +3432,14 @@
   }
  },
  "medusa": {
-  "stars": 37924,
-  "forks": 5684,
+  "stars": 37943,
+  "forks": 5690,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-01-18",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.21.2",
    "date": "2026-09-28",
@@ -3447,14 +3447,14 @@
   }
  },
  "memos": {
-  "stars": 65313,
-  "forks": 5120,
+  "stars": 65332,
+  "forks": 5128,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-12-08",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "26.11.3",
    "date": "2026-11-28",
@@ -3462,14 +3462,14 @@
   }
  },
  "metabase": {
-  "stars": 51141,
-  "forks": 7180,
+  "stars": 51159,
+  "forks": 7183,
   "language": "Clojure",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-02-02",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.58.46",
    "date": "2026-12-15",
@@ -3477,22 +3477,22 @@
   }
  },
  "mixxx": {
-  "stars": 7613,
-  "forks": 2220,
+  "stars": 7617,
+  "forks": 2228,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2013-05-17",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.5.6",
    "date": "2026-03-27",
    "url": "https://github.com/mixxxdj/mixxx/releases/tag/2.5.6"
   },
   "flathub": {
-   "last30": 5228,
-   "monthlyBefore": 4618
+   "last30": 5282,
+   "monthlyBefore": 4597
   },
   "screenshots": [
    {
@@ -3521,18 +3521,18 @@
    }
   ],
   "brew": {
-   "last30": 577
+   "last30": 617
   }
  },
  "mlflow": {
-  "stars": 30566,
-  "forks": 6863,
+  "stars": 30706,
+  "forks": 6874,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2018-06-05",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.18.0",
    "date": "2026-11-04",
@@ -3540,50 +3540,50 @@
   }
  },
  "mole": {
-  "stars": 79173,
-  "forks": 2923,
+  "stars": 79297,
+  "forks": 2933,
   "language": "Shell",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2025-09-23",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "V1.39.0-windows",
    "date": "2026-10-25",
    "url": "https://github.com/tw93/Mole/releases/tag/V1.39.0-windows"
   },
   "brew": {
-   "last30": 76977
+   "last30": 80366
   }
  },
  "moodle": {
-  "stars": 7744,
-  "forks": 7739,
+  "stars": 7746,
+  "forks": 7746,
   "language": "PHP",
   "archived": false,
   "pushedAt": "2026-12-15",
   "createdAt": "2009-12-16",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "mpv": {
-  "stars": 38800,
-  "forks": 3791,
+  "stars": 38833,
+  "forks": 3792,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2012-10-13",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.42.0",
    "date": "2026-11-05",
    "url": "https://github.com/mpv-player/mpv/releases/tag/v0.42.0"
   },
   "flathub": {
-   "last30": 12118,
-   "monthlyBefore": 11171
+   "last30": 12193,
+   "monthlyBefore": 11189
   },
   "screenshots": [
    {
@@ -3594,26 +3594,26 @@
    }
   ],
   "brew": {
-   "last30": 6509
+   "last30": 6748
   }
  },
  "mumble": {
-  "stars": 8499,
-  "forks": 1449,
+  "stars": 8501,
+  "forks": 1450,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2011-02-26",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.5.939",
    "date": "2026-10-11",
    "url": "https://github.com/mumble-voip/mumble/releases/tag/v1.5.939"
   },
   "flathub": {
-   "last30": 1221,
-   "monthlyBefore": 1331
+   "last30": 1225,
+   "monthlyBefore": 1323
   },
   "screenshots": [
    {
@@ -3625,22 +3625,22 @@
   ]
  },
  "musescore": {
-  "stars": 15687,
-  "forks": 3516,
+  "stars": 15705,
+  "forks": 3520,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-05-26",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.7.5",
    "date": "2026-09-08",
    "url": "https://github.com/musescore/MuseScore/releases/tag/v4.7.5"
   },
   "flathub": {
-   "last30": 4004,
-   "monthlyBefore": 4186
+   "last30": 3963,
+   "monthlyBefore": 4183
   },
   "screenshots": [
    {
@@ -3669,26 +3669,26 @@
    }
   ],
   "brew": {
-   "last30": 1990
+   "last30": 2026
   }
  },
  "mypaint": {
-  "stars": 3040,
+  "stars": 3049,
   "forks": 458,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-20",
   "createdAt": "2014-06-11",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.0.1",
    "date": "2020-05-29",
    "url": "https://github.com/mypaint/mypaint/releases/tag/v2.0.1"
   },
   "flathub": {
-   "last30": 1376,
-   "monthlyBefore": 1405
+   "last30": 1412,
+   "monthlyBefore": 1403
   },
   "screenshots": [
    {
@@ -3700,14 +3700,14 @@
   ]
  },
  "navidrome": {
-  "stars": 25578,
-  "forks": 1927,
+  "stars": 25619,
+  "forks": 1932,
   "language": "Go",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2016-02-24",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.65.0",
    "date": "2026-11-29",
@@ -3715,22 +3715,22 @@
   }
  },
  "neovim": {
-  "stars": 104598,
-  "forks": 7412,
+  "stars": 104633,
+  "forks": 7415,
   "language": "Vim Script",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-01-31",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "0.13.0",
    "date": "2026-12-09",
    "url": "https://flathub.org/apps/io.neovim.nvim"
   },
   "flathub": {
-   "last30": 1969,
-   "monthlyBefore": 2072
+   "last30": 1930,
+   "monthlyBefore": 2081
   },
   "screenshots": [
    {
@@ -3741,18 +3741,18 @@
    }
   ],
   "brew": {
-   "last30": 66409
+   "last30": 67725
   }
  },
  "netbird": {
-  "stars": 32197,
-  "forks": 1978,
+  "stars": 32279,
+  "forks": 1984,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-04-14",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.85.0",
    "date": "2026-12-07",
@@ -3760,37 +3760,37 @@
   }
  },
  "newpipe": {
-  "stars": 41649,
-  "forks": 4156,
+  "stars": 41683,
+  "forks": 4171,
   "language": "Java",
   "archived": false,
-  "pushedAt": "2026-12-22",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-09-03",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
-   "tag": "v0.29.0",
-   "date": "2026-07-22",
-   "url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.0"
+   "tag": "v0.29.3",
+   "date": "2026-11-10",
+   "url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3"
   }
  },
  "nextcloud": {
-  "stars": 38052,
-  "forks": 5548,
+  "stars": 38075,
+  "forks": 5554,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2016-06-02",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "35.0.7",
    "date": "2026-12-22",
    "url": "https://flathub.org/apps/com.nextcloud.desktopclient.nextcloud"
   },
   "flathub": {
-   "last30": 9211,
-   "monthlyBefore": 9751
+   "last30": 9188,
+   "monthlyBefore": 9759
   },
   "screenshots": [
    {
@@ -3801,18 +3801,18 @@
    }
   ],
   "brew": {
-   "last30": 2762
+   "last30": 2901
   }
  },
  "node-red": {
-  "stars": 24034,
-  "forks": 4004,
+  "stars": 24040,
+  "forks": 4007,
   "language": "JavaScript",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2013-09-05",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "4.1.16",
    "date": "2026-10-08",
@@ -3825,24 +3825,24 @@
    "date": "2026-11-30",
    "url": "https://github.com/saga-soft/novelWriter/releases/tag/v26.3"
   },
-  "stars": 3298,
-  "forks": 237,
+  "stars": 3300,
+  "forks": 235,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-22",
   "createdAt": "2018-09-22",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "nuclear": {
-  "stars": 19224,
-  "forks": 1366,
+  "stars": 19232,
+  "forks": 1365,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2016-09-22",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "player@1.59.0",
    "date": "2026-12-13",
@@ -3851,13 +3851,13 @@
  },
  "nvda": {
   "stars": 2717,
-  "forks": 901,
+  "forks": 902,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-11-10",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "release-2026.3.2",
    "date": "2026-12-02",
@@ -3865,22 +3865,22 @@
   }
  },
  "obs-studio": {
-  "stars": 81795,
-  "forks": 11736,
+  "stars": 81886,
+  "forks": 11750,
   "language": "C",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2013-10-01",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "33.0.3",
    "date": "2026-11-22",
    "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.3"
   },
   "flathub": {
-   "last30": 89690,
-   "monthlyBefore": 91717
+   "last30": 89557,
+   "monthlyBefore": 91537
   },
   "screenshots": [
    {
@@ -3891,26 +3891,26 @@
    }
   ],
   "brew": {
-   "last30": 11456
+   "last30": 11497
   }
  },
  "octave": {
-  "stars": 705,
+  "stars": 706,
   "forks": 113,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-09-16",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "release-11-3-0",
    "date": "2026-07-10",
    "url": "https://github.com/gnu-octave/octave/releases/tag/release-11-3-0"
   },
   "flathub": {
-   "last30": 1613,
-   "monthlyBefore": 2096
+   "last30": 1595,
+   "monthlyBefore": 2103
   },
   "screenshots": [
    {
@@ -3921,54 +3921,54 @@
    }
   ],
   "brew": {
-   "last30": 897
+   "last30": 909
   }
  },
  "odoo": {
-  "stars": 56703,
-  "forks": 34621,
+  "stars": 56725,
+  "forks": 34634,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-05-13",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "ollama": {
-  "stars": 191557,
-  "forks": 19920,
+  "stars": 191696,
+  "forks": 19952,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-06-26",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.40.18",
    "date": "2026-11-24",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18"
   },
   "brew": {
-   "last30": 89675
+   "last30": 99441
   }
  },
  "onlyoffice": {
-  "stars": 6061,
-  "forks": 611,
+  "stars": 6077,
+  "forks": 612,
   "language": null,
   "archived": false,
   "pushedAt": "2026-11-13",
   "createdAt": "2016-10-03",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "10.0.5",
    "date": "2026-12-25",
    "url": "https://flathub.org/apps/org.onlyoffice.desktopeditors"
   },
   "flathub": {
-   "last30": 75560,
-   "monthlyBefore": 84451
+   "last30": 75193,
+   "monthlyBefore": 84381
   },
   "screenshots": [
    {
@@ -3997,26 +3997,26 @@
    }
   ],
   "brew": {
-   "last30": 1254
+   "last30": 1289
   }
  },
  "openboard": {
-  "stars": 3148,
-  "forks": 552,
+  "stars": 3160,
+  "forks": 555,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-09",
   "createdAt": "2015-10-12",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.7.7",
    "date": "2026-03-31",
    "url": "https://flathub.org/apps/ch.openboard.OpenBoard"
   },
   "flathub": {
-   "last30": 4581,
-   "monthlyBefore": 3701
+   "last30": 4593,
+   "monthlyBefore": 3702
   },
   "screenshots": [
    {
@@ -4039,18 +4039,18 @@
    }
   ],
   "brew": {
-   "last30": 33
+   "last30": 31
   }
  },
  "openclaw": {
-  "stars": 396897,
-  "forks": 83307,
+  "stars": 396965,
+  "forks": 83310,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2025-11-24",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2026.12.12",
    "date": "2026-12-15",
@@ -4058,32 +4058,32 @@
   }
  },
  "opencode": {
-  "stars": 236689,
-  "forks": 32773,
+  "stars": 237109,
+  "forks": 32858,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2025-04-30",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.4.2",
    "date": "2026-11-26",
    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2"
   },
   "brew": {
-   "last30": 46080
+   "last30": 46327
   }
  },
  "opencut": {
-  "stars": 101168,
-  "forks": 10163,
+  "stars": 101233,
+  "forks": 10176,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-09-24",
   "createdAt": "2025-06-22",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.3.0",
    "date": "2026-04-15",
@@ -4091,32 +4091,32 @@
   }
  },
  "opencv": {
-  "stars": 92202,
-  "forks": 57204,
+  "stars": 92227,
+  "forks": 57210,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2012-07-19",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "5.1.0",
    "date": "2026-11-06",
    "url": "https://github.com/opencv/opencv/releases/tag/5.1.0"
   },
   "brew": {
-   "last30": 7288
+   "last30": 7693
   }
  },
  "openproject": {
-  "stars": 18608,
-  "forks": 4019,
+  "stars": 18635,
+  "forks": 4026,
   "language": "Ruby",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-11-28",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v18.0.2",
    "date": "2026-12-09",
@@ -4124,40 +4124,40 @@
   }
  },
  "openrefine": {
-  "stars": 12271,
-  "forks": 2255,
+  "stars": 12275,
+  "forks": 2257,
   "language": "Java",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2012-10-15",
   "detectedLicense": "BSD-3-Clause",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "3.10.1",
    "date": "2026-03-04",
    "url": "https://github.com/OpenRefine/OpenRefine/releases/tag/3.10.1"
   },
   "brew": {
-   "last30": 63
+   "last30": 66
   }
  },
  "openscad": {
-  "stars": 11020,
-  "forks": 1809,
+  "stars": 11039,
+  "forks": 1817,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2010-11-03",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "openscad-2021.01",
    "date": "2021-02-07",
    "url": "https://github.com/openscad/openscad/releases/tag/openscad-2021.01"
   },
   "flathub": {
-   "last30": 3730,
-   "monthlyBefore": 2990
+   "last30": 3758,
+   "monthlyBefore": 3004
   },
   "screenshots": [
    {
@@ -4175,22 +4175,22 @@
   ]
  },
  "openshot": {
-  "stars": 6986,
-  "forks": 891,
+  "stars": 6995,
+  "forks": 892,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-06-01",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "4.3.0",
    "date": "2026-11-26",
    "url": "https://flathub.org/apps/org.openshot.OpenShot"
   },
   "flathub": {
-   "last30": 6103,
-   "monthlyBefore": 6365
+   "last30": 6149,
+   "monthlyBefore": 6323
   },
   "screenshots": [
    {
@@ -4207,44 +4207,44 @@
    }
   ],
   "brew": {
-   "last30": 464
+   "last30": 483
   }
  },
  "opentofu": {
-  "stars": 31351,
-  "forks": 1492,
+  "stars": 31371,
+  "forks": 1494,
   "language": "Go",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2023-08-16",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.13.13",
    "date": "2026-12-22",
    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13"
   },
   "brew": {
-   "last30": 23093
+   "last30": 23698
   }
  },
  "openttd": {
-  "stars": 8635,
-  "forks": 1411,
+  "stars": 8638,
+  "forks": 1414,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2018-04-06",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "16.0",
    "date": "2026-12-19",
    "url": "https://flathub.org/apps/org.openttd.OpenTTD"
   },
   "flathub": {
-   "last30": 2447,
-   "monthlyBefore": 1698
+   "last30": 2468,
+   "monthlyBefore": 1700
   },
   "screenshots": [
    {
@@ -4273,18 +4273,18 @@
    }
   ],
   "brew": {
-   "last30": 461
+   "last30": 486
   }
  },
  "optikey": {
   "stars": 4440,
-  "forks": 509,
+  "forks": 510,
   "language": "C#",
   "archived": false,
   "pushedAt": "2026-09-03",
   "createdAt": "2014-07-14",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.1.1",
    "date": "2024-09-21",
@@ -4293,28 +4293,28 @@
  },
  "orca": {
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2018-05-25",
   "detectedLicense": "LGPL-2.1",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "organic-maps": {
-  "stars": 16458,
-  "forks": 1824,
+  "stars": 16483,
+  "forks": 1826,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-12-27",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2026.12.23-2",
    "date": "2026-12-23",
    "url": "https://flathub.org/apps/app.organicmaps.desktop"
   },
   "flathub": {
-   "last30": 4503,
-   "monthlyBefore": 4532
+   "last30": 4544,
+   "monthlyBefore": 4517
   },
   "screenshots": [
    {
@@ -4344,14 +4344,14 @@
   ]
  },
  "paperless-ngx": {
-  "stars": 49798,
-  "forks": 3601,
+  "stars": 49988,
+  "forks": 3621,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-02-12",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.6.3",
    "date": "2026-12-21",
@@ -4359,14 +4359,14 @@
   }
  },
  "payload": {
-  "stars": 46402,
-  "forks": 4661,
+  "stars": 46407,
+  "forks": 4666,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-22",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-01-05",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.96.0",
    "date": "2026-12-10",
@@ -4374,14 +4374,14 @@
   }
  },
  "pdfsam": {
-  "stars": 4722,
+  "stars": 4721,
   "forks": 416,
   "language": "Java",
   "archived": false,
   "pushedAt": "2026-12-17",
   "createdAt": "2013-09-24",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.0.6",
    "date": "2026-10-02",
@@ -4389,22 +4389,22 @@
   }
  },
  "peazip": {
-  "stars": 8348,
-  "forks": 437,
+  "stars": 8371,
+  "forks": 439,
   "language": "Pascal",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2010-11-13",
   "detectedLicense": "LGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "11.5.0",
    "date": "2026-12-05",
    "url": "https://flathub.org/apps/io.github.peazip.PeaZip"
   },
   "flathub": {
-   "last30": 29852,
-   "monthlyBefore": 32364
+   "last30": 29808,
+   "monthlyBefore": 32151
   },
   "screenshots": [
    {
@@ -4428,14 +4428,14 @@
   ]
  },
  "peertube": {
-  "stars": 15482,
-  "forks": 1848,
+  "stars": 15486,
+  "forks": 1849,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-22",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-10-29",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v9.0.1",
    "date": "2026-12-15",
@@ -4443,22 +4443,22 @@
   }
  },
  "pencil2d": {
-  "stars": 1998,
-  "forks": 356,
+  "stars": 2002,
+  "forks": 357,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-21",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-06-26",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.7.2",
    "date": "2026-03-13",
    "url": "https://github.com/pencil2d/pencil/releases/tag/v0.7.2"
   },
   "flathub": {
-   "last30": 922,
-   "monthlyBefore": 958
+   "last30": 930,
+   "monthlyBefore": 956
   },
   "screenshots": [
    {
@@ -4473,14 +4473,14 @@
   }
  },
  "penpot": {
-  "stars": 63810,
-  "forks": 4604,
+  "stars": 63861,
+  "forks": 4615,
   "language": "Clojure",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-12-29",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.19.5",
    "date": "2026-11-24",
@@ -4488,14 +4488,14 @@
   }
  },
  "photocraft": {
-  "stars": 86211,
-  "forks": 14879,
+  "stars": 86451,
+  "forks": 14888,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2026-09-30",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.24.6",
    "date": "2026-12-10",
@@ -4503,14 +4503,14 @@
   }
  },
  "photoprism": {
-  "stars": 40581,
-  "forks": 2357,
+  "stars": 40585,
+  "forks": 2358,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2018-01-27",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "261223-0b3d1d45a",
    "date": "2026-12-23",
@@ -4518,14 +4518,14 @@
   }
  },
  "pihole": {
-  "stars": 63059,
-  "forks": 3441,
+  "stars": 63128,
+  "forks": 3442,
   "language": "Shell",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2014-06-08",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.6",
    "date": "2026-11-11",
@@ -4533,22 +4533,22 @@
   }
  },
  "pixelorama": {
-  "stars": 11598,
-  "forks": 652,
+  "stars": 11617,
+  "forks": 655,
   "language": "GDScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2019-08-18",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.2.4",
    "date": "2026-11-03",
    "url": "https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.4"
   },
   "flathub": {
-   "last30": 2832,
-   "monthlyBefore": 2852
+   "last30": 2838,
+   "monthlyBefore": 2844
   },
   "screenshots": [
    {
@@ -4578,14 +4578,14 @@
   ]
  },
  "plane": {
-  "stars": 64715,
-  "forks": 6826,
+  "stars": 64760,
+  "forks": 6842,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-11-19",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.4.2",
    "date": "2026-08-23",
@@ -4593,14 +4593,14 @@
   }
  },
  "plausible": {
-  "stars": 30244,
-  "forks": 1991,
+  "stars": 30250,
+  "forks": 1992,
   "language": "Elixir",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2018-12-04",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.2.2",
    "date": "2026-11-23",
@@ -4608,14 +4608,14 @@
   }
  },
  "playwright": {
-  "stars": 103552,
-  "forks": 7328,
+  "stars": 103692,
+  "forks": 7347,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-11-15",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.65.1",
    "date": "2026-11-13",
@@ -4623,22 +4623,22 @@
   }
  },
  "podman-desktop": {
-  "stars": 8301,
+  "stars": 8302,
   "forks": 610,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-03-03",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.31.0",
    "date": "2026-11-18",
    "url": "https://github.com/podman-desktop/podman-desktop/releases/tag/v1.31.0"
   },
   "flathub": {
-   "last30": 9970,
-   "monthlyBefore": 12678
+   "last30": 9870,
+   "monthlyBefore": 12683
   },
   "screenshots": [
    {
@@ -4667,18 +4667,18 @@
    }
   ],
   "brew": {
-   "last30": 6292
+   "last30": 6137
   }
  },
  "polars": {
-  "stars": 40915,
-  "forks": 3353,
+  "stars": 40938,
+  "forks": 3359,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-05-13",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "polars-cli-0.10.0",
    "date": "2026-12-01",
@@ -4686,14 +4686,14 @@
   }
  },
  "portainer": {
-  "stars": 39073,
+  "stars": 39084,
   "forks": 2984,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2016-05-19",
   "detectedLicense": "Zlib",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.45.3",
    "date": "2026-10-21",
@@ -4701,24 +4701,24 @@
   }
  },
  "postgresql": {
-  "stars": 23366,
+  "stars": 23392,
   "forks": 6128,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2010-09-21",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "postiz": {
-  "stars": 44584,
-  "forks": 8681,
+  "stars": 44694,
+  "forks": 8701,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-07-08",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.31.0",
    "date": "2026-12-23",
@@ -4726,14 +4726,14 @@
   }
  },
  "powertoys": {
-  "stars": 143066,
-  "forks": 8803,
+  "stars": 143150,
+  "forks": 8811,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-05-01",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.102.3290",
    "date": "2026-12-01",
@@ -4741,14 +4741,14 @@
   }
  },
  "prestashop": {
-  "stars": 9305,
-  "forks": 5084,
+  "stars": 9311,
+  "forks": 5090,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-11-19",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "9.1.5",
    "date": "2026-08-18",
@@ -4756,22 +4756,22 @@
   }
  },
  "prusaslicer": {
-  "stars": 9608,
-  "forks": 2437,
+  "stars": 9616,
+  "forks": 2442,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-16",
   "createdAt": "2016-03-01",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.9.8",
    "date": "2026-12-09",
    "url": "https://flathub.org/apps/com.prusa3d.PrusaSlicer"
   },
   "flathub": {
-   "last30": 14033,
-   "monthlyBefore": 12238
+   "last30": 14158,
+   "monthlyBefore": 12189
   },
   "screenshots": [
    {
@@ -4800,18 +4800,18 @@
    }
   ],
   "brew": {
-   "last30": 2297
+   "last30": 2409
   }
  },
  "pytorch": {
-  "stars": 106441,
-  "forks": 30384,
+  "stars": 106515,
+  "forks": 30393,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2016-08-13",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.16.0",
    "date": "2026-12-17",
@@ -4819,22 +4819,22 @@
   }
  },
  "qgis": {
-  "stars": 15057,
-  "forks": 3632,
+  "stars": 15062,
+  "forks": 3631,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2011-05-02",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "final-3_44_16",
    "date": "2026-11-20",
    "url": "https://github.com/qgis/QGIS/releases/tag/final-3_44_16"
   },
   "flathub": {
-   "last30": 5194,
-   "monthlyBefore": 5194
+   "last30": 5118,
+   "monthlyBefore": 5227
   },
   "screenshots": [
    {
@@ -4857,18 +4857,18 @@
    }
   ],
   "brew": {
-   "last30": 2883
+   "last30": 2810
   }
  },
  "qutebrowser": {
-  "stars": 11816,
+  "stars": 11820,
   "forks": 1167,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-06-26",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.7.0",
    "date": "2026-04-03",
@@ -4906,14 +4906,14 @@
   ]
  },
  "rapidraw": {
-  "stars": 11724,
-  "forks": 748,
+  "stars": 11755,
+  "forks": 751,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2025-06-13",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.7.3",
    "date": "2026-12-08",
@@ -4921,22 +4921,22 @@
   }
  },
  "rawtherapee": {
-  "stars": 4361,
-  "forks": 448,
+  "stars": 4365,
+  "forks": 449,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-11-29",
   "createdAt": "2015-08-11",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "5.13",
    "date": "2026-07-26",
    "url": "https://github.com/RawTherapee/RawTherapee/releases/tag/5.13"
   },
   "flathub": {
-   "last30": 2092,
-   "monthlyBefore": 2164
+   "last30": 2104,
+   "monthlyBefore": 2147
   },
   "screenshots": [
    {
@@ -4965,7 +4965,7 @@
    }
   ],
   "brew": {
-   "last30": 384
+   "last30": 398
   }
  },
  "react-native": {
@@ -4974,68 +4974,68 @@
    "date": "2026-10-27",
    "url": "https://github.com/react/react-native/releases/tag/v0.88.1"
   },
-  "stars": 127248,
-  "forks": 25524,
+  "stars": 127256,
+  "forks": 25535,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-01-09",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "rectangle": {
-  "stars": 30569,
-  "forks": 1083,
+  "stars": 30578,
+  "forks": 1086,
   "language": "Swift",
   "archived": false,
-  "pushedAt": "2026-12-22",
+  "pushedAt": "2026-12-27",
   "createdAt": "2019-06-21",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.98",
    "date": "2026-07-15",
    "url": "https://github.com/rxhanson/Rectangle/releases/tag/v0.98"
   },
   "brew": {
-   "last30": 41701
+   "last30": 43430
   }
  },
  "restic": {
-  "stars": 38255,
-  "forks": 2075,
+  "stars": 38297,
+  "forks": 2079,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2014-04-27",
   "detectedLicense": "BSD-2-Clause",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.20.0",
    "date": "2026-11-19",
    "url": "https://github.com/restic/restic/releases/tag/v0.20.0"
   },
   "brew": {
-   "last30": 13261
+   "last30": 13795
   }
  },
  "retroarch": {
-  "stars": 14916,
-  "forks": 2439,
+  "stars": 14924,
+  "forks": 2444,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2010-05-27",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.22.2",
    "date": "2025-11-22",
    "url": "https://flathub.org/apps/org.libretro.RetroArch"
   },
   "flathub": {
-   "last30": 54318,
-   "monthlyBefore": 63849
+   "last30": 54992,
+   "monthlyBefore": 63417
   },
   "screenshots": [
    {
@@ -5064,36 +5064,36 @@
    }
   ],
   "brew": {
-   "last30": 222
+   "last30": 235
   }
  },
  "ripgrep": {
-  "stars": 71288,
-  "forks": 3131,
+  "stars": 71338,
+  "forks": 3134,
   "language": "Rust",
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2016-03-11",
   "detectedLicense": "Unlicense",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "15.2.0",
    "date": "2026-07-15",
    "url": "https://github.com/BurntSushi/ripgrep/releases/tag/15.2.0"
   },
   "brew": {
-   "last30": 73977
+   "last30": 74780
   }
  },
  "rufus": {
-  "stars": 38836,
-  "forks": 3245,
+  "stars": 38861,
+  "forks": 3246,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-17",
+  "pushedAt": "2026-12-27",
   "createdAt": "2011-11-19",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.15",
    "date": "2026-06-30",
@@ -5101,22 +5101,22 @@
   }
  },
  "rustdesk": {
-  "stars": 137810,
-  "forks": 22812,
+  "stars": 138103,
+  "forks": 22839,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-09-28",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.5.5",
    "date": "2026-12-08",
    "url": "https://flathub.org/apps/com.rustdesk.RustDesk"
   },
   "flathub": {
-   "last30": 33688,
-   "monthlyBefore": 34473
+   "last30": 33511,
+   "monthlyBefore": 34543
   },
   "screenshots": [
    {
@@ -5127,36 +5127,36 @@
    }
   ],
   "brew": {
-   "last30": 12423
+   "last30": 12677
   }
  },
  "sagemath": {
   "stars": 2687,
-  "forks": 1036,
+  "forks": 1039,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-06-08",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "10.10",
    "date": "2026-09-28",
    "url": "https://github.com/sagemath/sage/releases/tag/10.10"
   },
   "brew": {
-   "last30": 272
+   "last30": 293
   }
  },
  "saleor": {
-  "stars": 23687,
+  "stars": 23691,
   "forks": 6243,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-22",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-02-12",
   "detectedLicense": "BSD-3-Clause",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "3.23.50",
    "date": "2026-11-17",
@@ -5164,14 +5164,14 @@
   }
  },
  "scikit-learn": {
-  "stars": 68738,
-  "forks": 27860,
+  "stars": 68779,
+  "forks": 27862,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2010-08-17",
   "detectedLicense": "BSD-3-Clause",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.10.0",
    "date": "2026-12-10",
@@ -5180,38 +5180,38 @@
  },
  "scratch": {
   "stars": 342,
-  "forks": 359,
+  "forks": 362,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2023-06-07",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v16.1.0",
    "date": "2026-12-14",
    "url": "https://github.com/scratchfoundation/scratch-editor/releases/tag/v16.1.0"
   },
   "brew": {
-   "last30": 70
+   "last30": 74
   }
  },
  "scrcpy": {
-  "stars": 159287,
-  "forks": 14560,
+  "stars": 159440,
+  "forks": 14579,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-23",
+  "pushedAt": "2026-12-27",
   "createdAt": "2017-11-21",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v4.1",
    "date": "2026-07-12",
    "url": "https://github.com/Genymobile/scrcpy/releases/tag/v4.1"
   },
   "brew": {
-   "last30": 29222
+   "last30": 30825
   }
  },
  "scribus": {
@@ -5219,13 +5219,13 @@
   "forks": 156,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2015-05-09",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 3895,
-   "monthlyBefore": 3702
+   "last30": 3898,
+   "monthlyBefore": 3691
   },
   "screenshots": [
    {
@@ -5253,7 +5253,7 @@
    "url": "https://flathub.org/apps/net.scribus.Scribus"
   },
   "brew": {
-   "last30": 383
+   "last30": 401
   }
  },
  "seafile": {
@@ -5261,18 +5261,18 @@
   "forks": 253,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2016-08-18",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "9.0.20",
    "date": "2026-06-29",
    "url": "https://flathub.org/apps/com.seafile.Client"
   },
   "flathub": {
-   "last30": 407,
-   "monthlyBefore": 452
+   "last30": 411,
+   "monthlyBefore": 456
   },
   "screenshots": [
    {
@@ -5293,32 +5293,32 @@
   }
  },
  "seaweedfs": {
-  "stars": 36780,
-  "forks": 3196,
+  "stars": 36809,
+  "forks": 3205,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-07-14",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "4.58",
    "date": "2026-12-14",
    "url": "https://github.com/seaweedfs/seaweedfs/releases/tag/4.58"
   },
   "brew": {
-   "last30": 416
+   "last30": 434
   }
  },
  "servo": {
-  "stars": 39190,
-  "forks": 4012,
+  "stars": 39231,
+  "forks": 4017,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-02-08",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.8.0",
    "date": "2026-11-09",
@@ -5326,14 +5326,14 @@
   }
  },
  "sharex": {
-  "stars": 42731,
-  "forks": 4199,
+  "stars": 42779,
+  "forks": 4201,
   "language": "C#",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-10-08",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v21.0.0",
    "date": "2026-07-03",
@@ -5341,22 +5341,22 @@
   }
  },
  "shotcut": {
-  "stars": 16064,
-  "forks": 1638,
+  "stars": 16079,
+  "forks": 1640,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-04-23",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "26.11.15",
    "date": "2026-11-15",
    "url": "https://flathub.org/apps/org.shotcut.Shotcut"
   },
   "flathub": {
-   "last30": 15757,
-   "monthlyBefore": 15748
+   "last30": 15800,
+   "monthlyBefore": 15699
   },
   "screenshots": [
    {
@@ -5385,44 +5385,44 @@
    }
   ],
   "brew": {
-   "last30": 771
+   "last30": 806
   }
  },
  "signal": {
-  "stars": 29858,
-  "forks": 7004,
+  "stars": 29859,
+  "forks": 7008,
   "language": "Kotlin",
   "archived": false,
   "pushedAt": "2026-12-18",
   "createdAt": "2011-12-15",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v8.39.5",
    "date": "2026-12-16",
    "url": "https://github.com/signalapp/Signal-Android/releases/tag/v8.39.5"
   },
   "brew": {
-   "last30": 19489
+   "last30": 19752
   }
  },
  "siyuan": {
-  "stars": 47859,
-  "forks": 3184,
+  "stars": 47880,
+  "forks": 3190,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2020-08-30",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.9.1",
    "date": "2026-12-24",
    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1"
   },
   "flathub": {
-   "last30": 470,
-   "monthlyBefore": 536
+   "last30": 481,
+   "monthlyBefore": 535
   },
   "screenshots": [
    {
@@ -5451,18 +5451,18 @@
    }
   ],
   "brew": {
-   "last30": 354
+   "last30": 357
   }
  },
  "spotube": {
-  "stars": 51583,
-  "forks": 2489,
+  "stars": 51612,
+  "forks": 2495,
   "language": "Kotlin",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2021-02-14",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v6.1.0",
    "date": "2026-12-01",
@@ -5470,21 +5470,21 @@
   }
  },
  "sqlitebrowser": {
-  "stars": 24946,
-  "forks": 2404,
+  "stars": 24952,
+  "forks": 2402,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-05-04",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.13.1",
    "date": "2024-10-16",
    "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1"
   },
   "flathub": {
-   "last30": 2858,
+   "last30": 2847,
    "monthlyBefore": 3038
   },
   "screenshots": [
@@ -5514,62 +5514,62 @@
    }
   ],
   "brew": {
-   "last30": 2119
+   "last30": 2192
   }
  },
  "starship": {
-  "stars": 61434,
-  "forks": 2830,
+  "stars": 61462,
+  "forks": 2832,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-04-02",
   "detectedLicense": "ISC",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.28.0",
    "date": "2026-12-06",
    "url": "https://github.com/starship/starship/releases/tag/v1.28.0"
   },
   "brew": {
-   "last30": 80117
+   "last30": 82866
   }
  },
  "stats": {
-  "stars": 44264,
-  "forks": 1730,
+  "stars": 44302,
+  "forks": 1736,
   "language": "Swift",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2019-05-29",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.1.4",
    "date": "2026-12-13",
    "url": "https://github.com/exelban/stats/releases/tag/v3.1.4"
   },
   "brew": {
-   "last30": 47751
+   "last30": 51027
   }
  },
  "stellarium": {
-  "stars": 10280,
-  "forks": 1106,
+  "stars": 10282,
+  "forks": 1107,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-04-13",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v26.3",
    "date": "2026-09-28",
    "url": "https://github.com/Stellarium/stellarium/releases/tag/v26.3"
   },
   "flathub": {
-   "last30": 3911,
-   "monthlyBefore": 4185
+   "last30": 3948,
+   "monthlyBefore": 4161
   },
   "screenshots": [
    {
@@ -5598,18 +5598,18 @@
    }
   ],
   "brew": {
-   "last30": 133
+   "last30": 141
   }
  },
  "stoat": {
-  "stars": 3529,
-  "forks": 413,
+  "stars": 3528,
+  "forks": 414,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2021-06-15",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.16.5",
    "date": "2026-11-17",
@@ -5617,14 +5617,14 @@
   }
  },
  "storybook": {
-  "stars": 92107,
-  "forks": 10589,
+  "stars": 92112,
+  "forks": 10602,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2016-03-18",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v11.1.0",
    "date": "2026-12-22",
@@ -5632,14 +5632,14 @@
   }
  },
  "strapi": {
-  "stars": 73662,
-  "forks": 9981,
+  "stars": 73665,
+  "forks": 9980,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-09-30",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v5.60.0",
    "date": "2026-10-28",
@@ -5647,22 +5647,22 @@
   }
  },
  "strawberry": {
-  "stars": 4159,
-  "forks": 396,
+  "stars": 4160,
+  "forks": 397,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-20",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-12-29",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.2.31",
    "date": "2026-10-03",
    "url": "https://flathub.org/apps/org.strawberrymusicplayer.strawberry"
   },
   "flathub": {
-   "last30": 9637,
-   "monthlyBefore": 9294
+   "last30": 9631,
+   "monthlyBefore": 9250
   },
   "screenshots": [
    {
@@ -5680,14 +5680,14 @@
   ]
  },
  "strix": {
-  "stars": 82467,
-  "forks": 9717,
+  "stars": 82906,
+  "forks": 9791,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2025-08-05",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.7.0",
    "date": "2026-10-05",
@@ -5695,14 +5695,14 @@
   }
  },
  "sumatrapdf": {
-  "stars": 18361,
-  "forks": 2146,
+  "stars": 18381,
+  "forks": 2148,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-10-02",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "3.6.1rel",
    "date": "2026-04-06",
@@ -5710,14 +5710,14 @@
   }
  },
  "supabase": {
-  "stars": 116462,
-  "forks": 14813,
+  "stars": 116545,
+  "forks": 14828,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-10-12",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.26.08",
    "date": "2026-08-07",
@@ -5725,22 +5725,22 @@
   }
  },
  "super-productivity": {
-  "stars": 24960,
-  "forks": 2512,
+  "stars": 24985,
+  "forks": 2517,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2017-01-06",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v20.4.0",
    "date": "2026-12-18",
    "url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0"
   },
   "flathub": {
-   "last30": 4099,
-   "monthlyBefore": 4907
+   "last30": 4068,
+   "monthlyBefore": 4905
   },
   "screenshots": [
    {
@@ -5769,18 +5769,18 @@
    }
   ],
   "brew": {
-   "last30": 1325
+   "last30": 1339
   }
  },
  "superset": {
-  "stars": 76153,
-  "forks": 18772,
+  "stars": 76159,
+  "forks": 18781,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-07-21",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "superset-helm-chart-0.23.2",
    "date": "2026-12-20",
@@ -5788,22 +5788,22 @@
   }
  },
  "supertuxkart": {
-  "stars": 5553,
-  "forks": 1311,
+  "stars": 5554,
+  "forks": 1309,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-20",
   "createdAt": "2014-01-15",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.5",
    "date": "2025-10-20",
    "url": "https://github.com/supertuxkart/stk-code/releases/tag/1.5"
   },
   "flathub": {
-   "last30": 8026,
-   "monthlyBefore": 7308
+   "last30": 8120,
+   "monthlyBefore": 7303
   },
   "screenshots": [
    {
@@ -5826,18 +5826,18 @@
    }
   ],
   "brew": {
-   "last30": 92
+   "last30": 97
   }
  },
  "sure": {
-  "stars": 19763,
-  "forks": 1764,
+  "stars": 19779,
+  "forks": 1776,
   "language": "Ruby",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2025-07-23",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.7.6-hotfix.2",
    "date": "2026-11-21",
@@ -5845,40 +5845,40 @@
   }
  },
  "syncthing": {
-  "stars": 92209,
-  "forks": 5728,
+  "stars": 92268,
+  "forks": 5731,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-11-26",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.2.0",
    "date": "2026-12-08",
    "url": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0"
   },
   "brew": {
-   "last30": 8185
+   "last30": 8598
   }
  },
  "synfig": {
-  "stars": 2585,
-  "forks": 509,
+  "stars": 2586,
+  "forks": 508,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2011-05-02",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.5.5",
    "date": "2026-03-16",
    "url": "https://github.com/synfig/synfig/releases/tag/v1.5.5"
   },
   "flathub": {
-   "last30": 831,
-   "monthlyBefore": 937
+   "last30": 842,
+   "monthlyBefore": 927
   },
   "screenshots": [
    {
@@ -5915,17 +5915,17 @@
   "pushedAt": "2026-12-24",
   "createdAt": "2021-04-14",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27"
+  "checkedAt": "2026-12-28"
  },
  "tasks-org": {
-  "stars": 5909,
-  "forks": 703,
+  "stars": 5911,
+  "forks": 707,
   "language": "Kotlin",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2013-07-18",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "15.14.2",
    "date": "2026-11-30",
@@ -5933,14 +5933,14 @@
   }
  },
  "tauri": {
-  "stars": 114271,
-  "forks": 4347,
+  "stars": 114321,
+  "forks": 4348,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2019-07-13",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "tauri-cli-v2.12.6",
    "date": "2026-11-18",
@@ -5949,8 +5949,8 @@
  },
  "tenacity": {
   "flathub": {
-   "last30": 4170,
-   "monthlyBefore": 3797
+   "last30": 4179,
+   "monthlyBefore": 3784
   },
   "screenshots": [
    {
@@ -5963,7 +5963,7 @@
   "archived": false,
   "pushedAt": "2026-12-23",
   "createdAt": "2022-11-26",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.3.5",
    "date": "2026-07-05",
@@ -5975,13 +5975,13 @@
   "forks": 120,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-06-06",
   "detectedLicense": null,
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
    "last30": 236,
-   "monthlyBefore": 191
+   "monthlyBefore": 185
   },
   "screenshots": [
    {
@@ -6003,13 +6003,13 @@
    "url": "https://flathub.org/apps/org.mozilla.Thunderbird"
   },
   "brew": {
-   "last30": 5419
+   "last30": 5290
   }
  },
  "tor-browser": {
   "flathub": {
-   "last30": 30531,
-   "monthlyBefore": 34734
+   "last30": 30638,
+   "monthlyBefore": 34640
   },
   "screenshots": [
    {
@@ -6023,25 +6023,25 @@
   "pushedAt": "2026-12-26",
   "createdAt": "2020-06-15",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "0.3.9",
    "date": "2025-10-01",
    "url": "https://flathub.org/apps/org.torproject.torbrowser-launcher"
   },
   "brew": {
-   "last30": 6281
+   "last30": 6142
   }
  },
  "trilium": {
-  "stars": 39706,
-  "forks": 2714,
+  "stars": 39733,
+  "forks": 2722,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2017-05-23",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.108.1",
    "date": "2026-12-11",
@@ -6049,14 +6049,14 @@
   }
  },
  "twenty": {
-  "stars": 62787,
-  "forks": 10578,
+  "stars": 62864,
+  "forks": 10605,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-12-01",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "sdk/v2.68.0",
    "date": "2026-12-05",
@@ -6064,32 +6064,32 @@
   }
  },
  "typst": {
-  "stars": 58102,
-  "forks": 1863,
+  "stars": 58127,
+  "forks": 1865,
   "language": "Rust",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2019-09-24",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.15.1",
    "date": "2026-07-17",
    "url": "https://github.com/typst/typst/releases/tag/v0.15.1"
   },
   "brew": {
-   "last30": 4178
+   "last30": 4335
   }
  },
  "ublock-origin": {
-  "stars": 70580,
-  "forks": 4514,
+  "stars": 70623,
+  "forks": 4516,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-27",
   "createdAt": "2015-04-01",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.77.4",
    "date": "2026-11-27",
@@ -6097,14 +6097,14 @@
   }
  },
  "umami": {
-  "stars": 41068,
-  "forks": 8935,
+  "stars": 41102,
+  "forks": 8943,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2020-07-17",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v3.5.0",
    "date": "2026-11-12",
@@ -6112,14 +6112,14 @@
   }
  },
  "uptime-kuma": {
-  "stars": 95962,
-  "forks": 9000,
+  "stars": 96011,
+  "forks": 9008,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-07-03",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "2.5.12",
    "date": "2026-11-17",
@@ -6127,32 +6127,32 @@
   }
  },
  "valkey": {
-  "stars": 28175,
-  "forks": 1632,
+  "stars": 28183,
+  "forks": 1633,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2024-03-22",
   "detectedLicense": "BSD-3-Clause",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "9.0.6",
    "date": "2026-09-01",
    "url": "https://github.com/valkey-io/valkey/releases/tag/9.0.6"
   },
   "brew": {
-   "last30": 2326
+   "last30": 2264
   }
  },
  "vaultwarden": {
-  "stars": 73376,
-  "forks": 3704,
+  "stars": 73438,
+  "forks": 3705,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-24",
+  "pushedAt": "2026-12-27",
   "createdAt": "2018-02-17",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.37.5",
    "date": "2026-11-01",
@@ -6160,14 +6160,14 @@
   }
  },
  "ventoy": {
-  "stars": 82558,
-  "forks": 5193,
+  "stars": 82643,
+  "forks": 5196,
   "language": "C",
   "archived": false,
   "pushedAt": "2026-12-07",
   "createdAt": "2020-03-10",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.1.18",
    "date": "2026-10-09",
@@ -6175,32 +6175,32 @@
   }
  },
  "veracrypt": {
-  "stars": 12484,
-  "forks": 1447,
+  "stars": 12503,
+  "forks": 1450,
   "language": "C",
   "archived": false,
   "pushedAt": "2026-12-14",
   "createdAt": "2014-11-08",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "VeraCrypt_1.26.29",
    "date": "2026-06-12",
    "url": "https://github.com/veracrypt/VeraCrypt/releases/tag/VeraCrypt_1.26.29"
   },
   "brew": {
-   "last30": 964
+   "last30": 995
   }
  },
  "vikunja": {
-  "stars": 6491,
-  "forks": 952,
+  "stars": 6498,
+  "forks": 961,
   "language": "Go",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2018-11-28",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v2.9.1",
    "date": "2026-12-18",
@@ -6208,30 +6208,30 @@
   }
  },
  "virtualbox": {
-  "stars": 1772,
-  "forks": 436,
+  "stars": 1776,
+  "forks": 442,
   "language": "C",
   "archived": false,
   "pushedAt": "2026-12-24",
   "createdAt": "2025-05-16",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
-   "last30": 5961
+   "last30": 6221
   }
  },
  "vlc": {
-  "stars": 20965,
-  "forks": 6549,
+  "stars": 20989,
+  "forks": 6554,
   "language": "C",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2012-01-29",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 100293,
-   "monthlyBefore": 107892
+   "last30": 100773,
+   "monthlyBefore": 107425
   },
   "screenshots": [
    {
@@ -6259,18 +6259,18 @@
    "url": "https://flathub.org/apps/org.videolan.VLC"
   },
   "brew": {
-   "last30": 15696
+   "last30": 16384
   }
  },
  "voicebox": {
-  "stars": 63826,
-  "forks": 8113,
+  "stars": 63938,
+  "forks": 8135,
   "language": "Python",
   "archived": false,
   "pushedAt": "2026-12-16",
   "createdAt": "2026-01-25",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.7.3",
    "date": "2026-12-11",
@@ -6278,22 +6278,22 @@
   }
  },
  "vscodium": {
-  "stars": 34631,
+  "stars": 34637,
   "forks": 1973,
   "language": "Shell",
   "archived": false,
   "pushedAt": "2026-12-17",
   "createdAt": "2018-08-13",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.143.17232",
    "date": "2026-10-28",
    "url": "https://flathub.org/apps/com.vscodium.codium"
   },
   "flathub": {
-   "last30": 20020,
-   "monthlyBefore": 23581
+   "last30": 20115,
+   "monthlyBefore": 23526
   },
   "screenshots": [
    {
@@ -6322,36 +6322,36 @@
    }
   ],
   "brew": {
-   "last30": 2579
+   "last30": 2600
   }
  },
  "warp": {
-  "stars": 66443,
-  "forks": 5843,
+  "stars": 66457,
+  "forks": 5840,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-28",
   "createdAt": "2021-07-08",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v0.2026.06.03.09.49.stable_00",
    "date": "2026-06-03",
    "url": "https://github.com/warpdotdev/warp/releases/tag/v0.2026.06.03.09.49.stable_00"
   },
   "brew": {
-   "last30": 22376
+   "last30": 22771
   }
  },
  "webstudio": {
-  "stars": 9263,
-  "forks": 1643,
+  "stars": 9265,
+  "forks": 1645,
   "language": "TypeScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2022-03-13",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "0.317.0",
    "date": "2026-12-18",
@@ -6359,14 +6359,14 @@
   }
  },
  "wekan": {
-  "stars": 21204,
-  "forks": 3003,
+  "stars": 21203,
+  "forks": 3004,
   "language": "JavaScript",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2014-01-21",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v13.76",
    "date": "2026-12-21",
@@ -6374,14 +6374,14 @@
   }
  },
  "whisper-cpp": {
-  "stars": 56497,
-  "forks": 6469,
+  "stars": 56536,
+  "forks": 6478,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-11",
   "createdAt": "2022-09-25",
   "detectedLicense": "MIT",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.9.5",
    "date": "2026-10-06",
@@ -6389,27 +6389,27 @@
   }
  },
  "wireguard": {
-  "stars": 2109,
+  "stars": 2113,
   "forks": 323,
   "language": "C",
   "archived": false,
   "pushedAt": "2026-12-25",
   "createdAt": "2019-12-26",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
-   "last30": 4971
+   "last30": 5172
   }
  },
  "woocommerce": {
-  "stars": 10647,
-  "forks": 10674,
+  "stars": 10651,
+  "forks": 10676,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-27",
+  "pushedAt": "2026-12-28",
   "createdAt": "2011-08-09",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "11.4.1",
    "date": "2026-12-17",
@@ -6421,31 +6421,31 @@
   "forks": 12937,
   "language": "PHP",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2011-12-01",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "brew": {
-   "last30": 284
+   "last30": 286
   }
  },
  "xournalpp": {
-  "stars": 15881,
-  "forks": 1219,
+  "stars": 15891,
+  "forks": 1218,
   "language": "C++",
   "archived": false,
   "pushedAt": "2026-12-27",
   "createdAt": "2013-08-08",
   "detectedLicense": "GPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.3.8",
    "date": "2026-09-26",
    "url": "https://github.com/xournalpp/xournalpp/releases/tag/v1.3.8"
   },
   "flathub": {
-   "last30": 11019,
-   "monthlyBefore": 10382
+   "last30": 11096,
+   "monthlyBefore": 10329
   },
   "screenshots": [
    {
@@ -6469,14 +6469,14 @@
   ]
  },
  "yunohost": {
-  "stars": 3017,
+  "stars": 3016,
   "forks": 364,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2014-05-16",
   "detectedLicense": "AGPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "debian/12.1.41.2",
    "date": "2026-09-03",
@@ -6484,22 +6484,22 @@
   }
  },
  "zed": {
-  "stars": 97685,
-  "forks": 12255,
+  "stars": 97738,
+  "forks": 12273,
   "language": "Rust",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2021-02-20",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "v1.33.0",
    "date": "2026-12-16",
    "url": "https://flathub.org/apps/dev.zed.Zed"
   },
   "flathub": {
-   "last30": 9680,
-   "monthlyBefore": 10148
+   "last30": 9698,
+   "monthlyBefore": 10123
   },
   "screenshots": [
    {
@@ -6528,26 +6528,26 @@
    }
   ],
   "brew": {
-   "last30": 33835
+   "last30": 33387
   }
  },
  "zen-browser": {
-  "stars": 46629,
-  "forks": 2160,
+  "stars": 46651,
+  "forks": 2169,
   "language": "C++",
   "archived": false,
-  "pushedAt": "2026-12-26",
+  "pushedAt": "2026-12-27",
   "createdAt": "2024-03-28",
   "detectedLicense": "MPL-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "1.28b",
    "date": "2026-12-23",
    "url": "https://flathub.org/apps/app.zen_browser.zen"
   },
   "flathub": {
-   "last30": 45247,
-   "monthlyBefore": 55061
+   "last30": 45111,
+   "monthlyBefore": 54680
   },
   "screenshots": [
    {
@@ -6558,26 +6558,26 @@
    }
   ],
   "brew": {
-   "last30": 15012
+   "last30": 15434
   }
  },
  "zettlr": {
-  "stars": 14066,
+  "stars": 14076,
   "forks": 891,
   "language": "TypeScript",
   "archived": false,
   "pushedAt": "2026-12-25",
   "createdAt": "2017-12-26",
   "detectedLicense": "GPL-3.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "4.10.0",
    "date": "2026-11-13",
    "url": "https://flathub.org/apps/com.zettlr.Zettlr"
   },
   "flathub": {
-   "last30": 1901,
-   "monthlyBefore": 1878
+   "last30": 1888,
+   "monthlyBefore": 1877
   },
   "screenshots": [
    {
@@ -6600,21 +6600,21 @@
    }
   ],
   "brew": {
-   "last30": 1991
+   "last30": 1859
   }
  },
  "zotero": {
-  "stars": 16317,
-  "forks": 1225,
+  "stars": 16329,
+  "forks": 1227,
   "language": "JavaScript",
   "archived": false,
   "pushedAt": "2026-12-26",
   "createdAt": "2011-10-27",
   "detectedLicense": "NOASSERTION",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "flathub": {
-   "last30": 6110,
-   "monthlyBefore": 6949
+   "last30": 6028,
+   "monthlyBefore": 6965
   },
   "screenshots": [
    {
@@ -6648,26 +6648,26 @@
    "url": "https://flathub.org/apps/org.zotero.Zotero"
   },
   "brew": {
-   "last30": 11311
+   "last30": 11769
   }
  },
  "zulip": {
-  "stars": 26570,
-  "forks": 11002,
+  "stars": 26577,
+  "forks": 11015,
   "language": "Python",
   "archived": false,
-  "pushedAt": "2026-12-25",
+  "pushedAt": "2026-12-28",
   "createdAt": "2015-09-25",
   "detectedLicense": "Apache-2.0",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "release": {
    "tag": "5.14.3",
    "date": "2026-11-25",
    "url": "https://flathub.org/apps/org.zulip.Zulip"
   },
   "flathub": {
-   "last30": 573,
-   "monthlyBefore": 624
+   "last30": 538,
+   "monthlyBefore": 636
   },
   "screenshots": [
    {
@@ -6684,7 +6684,7 @@
    }
   ],
   "brew": {
-   "last30": 239
+   "last30": 214
   }
  }
 }
