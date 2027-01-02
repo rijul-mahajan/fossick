@@ -1,9 +1,4 @@
 {
- "checkedAt": "2027-01-01",
- "broken": {
-  "virtualbox": [
-   "website",
-   "docs"
-  ]
- }
+ "checkedAt": "2027-01-02",
+ "broken": {}
 }
